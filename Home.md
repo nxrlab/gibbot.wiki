@@ -24,9 +24,6 @@ While you can assume that the robot will have some netting or soft landing mater
 * magnet (normal) holding force > 70
 * batteries (x2): [LiFePO4 18650 Battery](http://www.batteryspace.com/Customize-LiFePO4-18650-Battery-22.4V-3000-mAh-67.2Wh-7A-rate-2Rx7.aspx)
 
-
-
-
 ##Vision System
 Build a vision system that can track the robot at all times.  Assuming a steel sheet that is about 6 ft x 8 ft, the camera needs to be calibrated so that it outputs real-world coordinates.  The major components of this project are:
 * calibration of a wide-angle lens, which can be fitted with a special color filter
