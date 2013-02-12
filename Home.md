@@ -19,7 +19,7 @@ While you can assume that the robot will have some netting or soft landing mater
 ### Specs:
 * motor specs 265 rpm, 20 Nm
 * mass (m) < 5 lbs max per link
-* link length (L): 12'' < L < 18
+* link length (L): 12'' < L < 18''
 * nominal parameters: a = 0.55, b = 0.28 (a * L is the distance from the elbow joint to the center of mass and b = I/(m*L^2), where I is moment of inertia about center of mass)
 * magnet (normal) holding force > 70
 * batteries (x2): [LiFePO4 18650 Battery](http://www.batteryspace.com/Customize-LiFePO4-18650-Battery-22.4V-3000-mAh-67.2Wh-7A-rate-2Rx7.aspx)
