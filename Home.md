@@ -16,6 +16,16 @@ We want to build a larger version of the Gibbot.  The links should be between 12
 * powering the magnets which have to be attached to the wall while the robot rotates about its pivot point; assume we are using electromagnets.
 While you can assume that the robot will have some netting or soft landing material underneath it in the event of a fall, the frame should still be strong.  The robot should be expected to tow up to 10 lbs, including its own frame.  The rest of the weight will come from the batteries, motor, and electronics.  With this load, the motor should be selected so that the robot can still swing uphill.  Is it possible to design a clutch mechanism?  For the winter term, we would like to see a base frame constructed with a motor and magnets fully operational.  We would also like to see the motor have its own PCB module.  The module should have an H-bridge, encoder and current sensing circuitry, and perform simple PID tracking of trajectories.
 
+### Specs:
+* motor specs 265 rpm, 20 Nm
+* 5 lbs max per link
+* nominal parameters a = 0.55, b = 0.28
+* magnet (normal) holding force > 70
+* batteries (x2): [LiFePO4 18650 Battery](http://www.batteryspace.com/Customize-LiFePO4-18650-Battery-22.4V-3000-mAh-67.2Wh-7A-rate-2Rx7.aspx)
+
+
+
+
 ##Vision System
 Build a vision system that can track the robot at all times.  Assuming a steel sheet that is about 6 ft x 8 ft, the camera needs to be calibrated so that it outputs real-world coordinates.  The major components of this project are:
 * calibration of a wide-angle lens, which can be fitted with a special color filter
