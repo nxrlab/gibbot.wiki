@@ -1,4 +1,5 @@
-Give a short summary of project and how your solution, e.g., 
+Give a short summary of project and your solution, e.g., 
+
 We have to recharge the robot's battery.  We plan on grabbing it with a hook that moves on a rail system.
 # End of term goal
 The goal is to robustly grab the robot assuming it is at a height x and carry it to the charging station.
