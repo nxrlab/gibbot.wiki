@@ -1,4 +1,4 @@
-_Give a short summary of project and your solution, e.g., _
+_Give a short summary of project and your solution, e.g.,_
 
 We have to recharge the robot's battery.  We plan on grabbing it with a hook that moves on a rail.
 # End of term goal
