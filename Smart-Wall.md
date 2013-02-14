@@ -2,7 +2,7 @@ _Give a short summary of your project and your solution, e.g.,_
 
 We have to recharge the robot's battery.  We plan on grabbing the robot with a hook that moves on a rail, then carrying the robot to the charging station.
 # End of term goal
-The goal is to robustly grab the robot assuming it is within a height x of the top of the wall and carry it to the charging station.
+The goal is to robustly grab the robot assuming it is within a height x of the top of the wall and carry it to the charging station.  Once in position, we will pass a current through the robot to show that the batteries can in principle be charged.
 # Weekly Schedule
 ## 2/20
 ## 2/27
