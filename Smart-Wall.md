@@ -1,4 +1,4 @@
-# Design
+# Design Solution
 
 # End of term goal
 
