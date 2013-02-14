@@ -1,4 +1,4 @@
-****
+
 # Design
 We have to recharge the robot's battery.  We plan on...
 # End of term goal
