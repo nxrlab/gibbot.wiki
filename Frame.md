@@ -2,7 +2,7 @@
 * motor specs 265 rpm, 20 Nm
 * mass (m) < 5 lbs max per link
 * link length (L): 12'' < L < 18''
-* nominal parameters: a = 0.55, b = 0.28 (a * L is the distance from the elbow joint to the center of mass and b = I/(m*L^2), where I is moment of inertia about center of mass); other options are shown in the plot below.
+* nominal parameters: a = 0.55, b = 0.28 (a * L is the distance from the elbow joint to the center of mass and b = I/(m*L^2), where I is moment of inertia about center of mass); other options are shown in the plot below.  The red dot is the nominal point.
 * magnet tangential holding force > 40 lbf (note that manufacturers list normal holding force)
 * batteries (x2): [LiFePO4 18650 Battery](http://www.batteryspace.com/Customize-LiFePO4-18650-Battery-22.4V-3000-mAh-67.2Wh-7A-rate-2Rx7.aspx)
 
