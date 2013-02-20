@@ -4,7 +4,7 @@ The vision system tracks the robot's state (position, orientation, velocity) whi
 
 * 30 Hz communication rate between PC & PIC (assuming 38400 baud, then >= 160 bytes can be sent each period;  this is more than enough for eight sensors)
 * Camera frame rate > 90 fps; we would like the camera to do some internal computations, like path planning, so on a typical swing 64 points can be captured at a 1.4 Hz switching rate.
-* Camera should have < 3 cm resolution when detecting objects.
+* Camera should have < 0.5 cm resolution when detecting objects.
 * Camera should never lose the object under normal operating conditions and variable lighting conditions.
 
 # End of winter goal
