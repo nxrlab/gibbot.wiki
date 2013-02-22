@@ -4,6 +4,7 @@ Sensors should detect
 * 11 Amps max through the motor
 * 1/4 degree resolution of rotary sensors
 * speeds of 200 rpm coming out of/going into encoders/decoders
+* 4g max accelerations
 
 ## Schedule
 Outline for the rest of the quarter:
