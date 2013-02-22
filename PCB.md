@@ -1,6 +1,6 @@
 ## Project Specs
 Sensors should detect
-* maximum angular velocity of 9.23 rad/s
+* maximum angular velocity of 9.3 rad/s
 * 11 Amps max through the motor
 * 1/4 degree resolution of rotary sensors
 * speeds of 200 rpm coming out of/going into encoders/decoders
