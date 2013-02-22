@@ -3,7 +3,7 @@ Sensors should detect
 * maximum angular velocity of 9.23 rad/s
 * 11 Amps max through the motor
 * 1/4 degree resolution of rotary sensors
-* Encoders/decoders should handle speeds of 200 rpm
+* speeds of 200 rpm coming out of/going into encoders/decoders
 
 ## Schedule
 Outline for the rest of the quarter:
@@ -15,6 +15,5 @@ Outline for the rest of the quarter:
 3/15 - Fully assemble board and test code
 
 3/22 - Demonstrate working code and data from sensors
-
 
 
