@@ -1,3 +1,7 @@
+## Project Specs
+
+
+## Schedule
 Outline for the rest of the quarter:
 
 2/22 - Order breakout board and parts
