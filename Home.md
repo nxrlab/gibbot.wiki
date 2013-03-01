@@ -1,6 +1,6 @@
 Welcome to the gibbot wiki!
 
-## [Smart Wall](Smart Wall)
+## [Smart Wall](Smart-Wall)
 We need an alternative form of position sensing for the robot beyond a camera.  An alternative that we believe would work is to wire LEDs (1- or 2-inches apart) on the steel sheet.  The robot would then pick up a pulse-encoded signal from the LED telling the robot where it is.  Constructing the smart wall isn't a problem, it's maintaining it.  If we look at 2-inch spacing, then for a 48 sq. ft. wall we are looking at 1,728 LEDs.  If one burns out, how will an MSI employee find the LED and replace it with ease?  If this problem is intractable because of scaling, can you come up with a better design for a backup sensor that does not rely on conventional wireless communication?
 
 We also need to be able to recharge the robot.  We need to build the charging station consisting of two metal pads, electrically isolated, with a smart charger on the back side of the wall.  The design challenge is in robustly delivering the power to the robot.  A few ideas are:
