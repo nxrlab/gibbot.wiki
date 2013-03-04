@@ -11,6 +11,19 @@ The vision system tracks the robot's state (position, orientation, velocity) whi
 
 Reliably track the robot's state and communicate that info wirelessly from the vision system to the robot.
 
+# Weekly Goals
+
+**3/7/2013**
+Set up the a 6 by 8 environment complete with active lighting.
+Set up active lighting on the accryl-o-bot.
+
+**3/14/2013**
+Track the accryl-o-bots positioning (velocity?) and be able to differentiate each of our 3 points of interest.
+Measure our frame rate and error.
+
+**3/21/2013**
+Transmit the tracking data wirelessly using the XBee.
+
 # People
 
 * Jimmy Paul
