@@ -8,6 +8,8 @@ Sensors should detect
 
 For encoders we will be using the 1800 CPR [E3 encoder](http://www.usdigital.com/products/e3) from US Digital and the 4096 CPR [MILE encoder](http://www.maxonmotorusa.com/medias/sys_master/8805180440606/12_263_EN.pdf) for the EC60 flat from Maxon Motor.
 
+The batteries are the [A123](http://www.batteryspace.com/A123-System-Nanophosphate-LiFePO4-26650-Rechargeable-Cell-3.2V-2500-mAh.aspx) cell batteries.
+
 ## Schedule
 Outline for the rest of the quarter:
 
