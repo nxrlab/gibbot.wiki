@@ -6,7 +6,7 @@ Sensors should detect
 * speeds of 200 rpm coming out of/going into encoders/decoders
 * 4g max accelerations
 
-For encoders we will be using the 1800 CPR [E3 encoder](http://www.usdigital.com/products/e3) from US Digital and the 4096 CPR [built-in encoder](http://www.maxonmotorusa.com/medias/sys_master/8805180440606/12_263_EN.pdf) for the EC60 flat from Maxon Motor.
+For encoders we will be using the 1800 CPR [E3 encoder](http://www.usdigital.com/products/e3) from US Digital and the 4096 CPR [MILE encoder](http://www.maxonmotorusa.com/medias/sys_master/8805180440606/12_263_EN.pdf) for the EC60 flat from Maxon Motor.
 
 ## Schedule
 Outline for the rest of the quarter:
