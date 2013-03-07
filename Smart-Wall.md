@@ -1,5 +1,3 @@
-_Give a short summary of your project and your solution, e.g.,_
-
 The Smart Wall is a wall designed to robustly charge the robot and keep track of the robot's position. To charge the robot, we plan on grabbing the robot with a hook that moves on a rail and then carrying the robot to the charging station.
 
 # Project Specs
