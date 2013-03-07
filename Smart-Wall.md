@@ -4,7 +4,7 @@ The Smart Wall is a wall designed to robustly charge the robot and keep track of
 * Robustly charge the robot using wall power; robot should be able to shut itself off while charging.
 * Charging circuit must be able to charge robot from either link (SOLVED: [diode bridge](http://en.wikipedia.org/wiki/Diode_bridge))
 * Show charge indicator while charging robot
-* The wall should expect the robot to get into a general region.  After reaching the desired region, the wall is responsible for charging and not dropping the robot. (SOLVED: the robot will transparently switch between power supplies without involving the PIC32 with [two diodes in parallel](http://www.edn.com/file/25055-54596.pdf).  The magnets stay on while the batteries are charging.  When wall power is achieved, an opto-isolator will interrupt the PIC32.)
+* The wall should expect the robot to get into a general region.  After reaching the desired region, the wall is responsible for charging and not dropping the robot. (SOLVED: the robot will switch between power supplies without involving the PIC32 with [two diodes in parallel](http://www.edn.com/file/25055-54596.pdf).  The magnets stay on while the batteries are charging.  When wall power is achieved, an opto-isolator will interrupt the PIC32.)
 
 # End of term goal
 Our goal for the end of the quarter is to be able to sense the robot on the wall and bring it to the charging position. 
