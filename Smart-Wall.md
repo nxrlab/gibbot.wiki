@@ -1,5 +1,5 @@
 # Wish List
-** Add some sort of (passive) mechanism that will lift the robot up a certain height once it comes into contact with it and then retract itself back to its original height.  At the very least we can add a lip to the bottom of the top plate, so that the robot can slide down the plate (by decreasing the voltage across the magnets) if the wall power is not functioning.  Ideally, the lip would also lift the robot up to a reasonable height, so it can continue the show.
+* Add some sort of (passive) mechanism that will lift the robot up a certain height once it comes into contact with it and then retract itself back to its original height.  At the very least we can add a lip to the bottom of the top plate, so that the robot can slide down the plate (by decreasing the voltage across the magnets) if the wall power is not functioning.  Ideally, the lip would also lift the robot up to a reasonable height, so it can continue the show.
 
 The Smart Wall is a wall designed to robustly charge the robot and keep track of the robot's position. To charge the robot, we plan on grabbing the robot with a hook that moves on a rail and then carrying the robot to the charging station.
 
