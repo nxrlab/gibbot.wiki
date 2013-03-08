@@ -1,3 +1,6 @@
+## Wish list
+* Heat sink motor to extend continuous region.
+
 ## Project Specs
 * motor specs 133 rpm, 10 Nm (safety factor 1.5)
 * mass (m) < 5 lbs max per link
