@@ -1,3 +1,6 @@
+## PCB Design Rules
+We will be using [KiCad](http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite) for laying out PCBs.
+
 ## Project Specs
 A battery charger capable of charging 15 single cell batteries.  More info. to come later.
 
