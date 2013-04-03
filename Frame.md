@@ -15,4 +15,4 @@
 * EC60 Maxon Motor
 
 ## CAD Drawing
-![Gibbot Frame](GibbotAssm.tif)
+![Gibbot Frame](GibbotAssm.TIF)
