@@ -14,3 +14,5 @@
 ## Parts list
 * EC60 Maxon Motor
 
+## CAD Drawing
+![Gibbot Frame](Gibbot_Assm.tif)
