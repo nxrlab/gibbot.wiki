@@ -2,7 +2,7 @@
 We will be using [KiCad](http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite) for laying out PCBs.
 
 ## Project Specs
-A battery charger capable of charging 15 single cell batteries.  More info. to come later.
+A battery charger capable of charging 16-cell battery pack.  More info. to come later.
 
 Sensors should detect
 * maximum angular velocity of 9.3 rad/s
