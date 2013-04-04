@@ -1,3 +1,6 @@
+## Wishlist
+* Data logger
+
 ## PCB Design Rules
 We will be using [KiCad](http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite) for laying out PCBs.
 
