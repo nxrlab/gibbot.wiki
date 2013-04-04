@@ -4,6 +4,15 @@
 ## PCB Design Rules
 We will be using [KiCad](http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite) for laying out PCBs.
 
+Rules:
+* Include all pins of each IC in the schematic
+* If there are a large amount of pins, make multiple parts of the component. This is done by changing the "Number of Units" property in the Component Library Editor
+* Group pins together by functionality in the schematic
+* Do not use only labels for connecting pins together. Labels should be used to clarify the connection, or to provide a connection to a hierarchical page.
+* When using hierarchical pages, group components by functionality
+
+
+
 ## Project Specs
 A battery charger capable of charging 16-cell battery pack.  More info. to come later.
 
