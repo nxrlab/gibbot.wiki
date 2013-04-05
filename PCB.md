@@ -10,7 +10,7 @@ Rules:
 * Group pins together by functionality in the schematic
 * Do not use only labels for connecting pins together. Labels should be used to clarify the connection, or to provide a connection to a hierarchical page.
 * When using hierarchical pages, group components by functionality
-
+* Decouple all power pins of each component, and each connector, with a 0.1uF capacitor
 
 
 ## Project Specs
