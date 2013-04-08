@@ -11,6 +11,7 @@ Rules:
 * Do not use only labels for connecting pins together. Labels should be used to clarify the connection, or to provide a connection to a hierarchical page.
 * When using hierarchical pages, group components by functionality
 * Decouple all power pins of each component, and each connector, with a 0.1uF capacitor
+* BSC is short for "Basic Spacing between Centers" and indicates that there are no tolerances. If the units are in mm and a dimension is given as 7.00 BSC it just simply means it is 7 mm, with no tolerances.
 
 
 ## Project Specs
