@@ -19,7 +19,7 @@ A battery charger capable of charging 16-cell battery pack.  More info. to come 
 
 Sensors should detect
 * maximum angular velocity of 9.3 rad/s
-* 11 Amps max through the motor
+* 25 Amps max through the motor (the chip we currently have has a pin-compatible 25 A version.)
 * 1/4 degree resolution of rotary sensors
 * speeds of 200 rpm coming out of/going into encoders/decoders
 * 4g max accelerations
