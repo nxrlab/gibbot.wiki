@@ -24,6 +24,6 @@ Sensors should detect
 * speeds of 200 rpm coming out of/going into encoders/decoders
 * 4g max accelerations
 
-For encoders we will be using the 1800 CPR [E3 encoder](http://www.usdigital.com/products/e3) from US Digital and the 4096 CPR [MILE encoder](http://www.maxonmotorusa.com/medias/sys_master/8805180440606/12_263_EN.pdf) for the [EC60 flat](http://www.maxonmotorusa.com/medias/sys_master/8800989970462/12_198_EN.pdf) from Maxon Motor.
+For encoders we will be using the 1800 CPR [E3 encoder](http://www.usdigital.com/products/e3) from US Digital for the magnets and [EC60 flat](http://www.maxonmotorusa.com/medias/sys_master/8800989970462/12_198_EN.pdf) from Maxon Motor.
 
 The batteries are the [A123](http://www.batteryspace.com/A123-System-Nanophosphate-LiFePO4-18650-Rechargeable-Cell-3.2V-1100mAh.aspx) cell batteries, but our design should accommodate a variety of 18650 cells.
