@@ -12,7 +12,8 @@
 * Heat sink motor to extend continuous region.
 
 ## Parts list
-* EC60 Maxon Motor
+* [EC 60 Maxon motor](http://www.maxonmotorusa.com/medias/sys_master/8800989970462/12_198_EN.pdf)
+* [APW Magnets](http://catalog.apwcompany.com/Asset/6489.pdf)
 
 ## CAD Drawing
 ![Gibbot Frame](GibbotAssm.png)
