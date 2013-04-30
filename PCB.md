@@ -29,8 +29,6 @@ For encoders we will be using the 1800 CPR [E3 encoder](http://www.usdigital.com
 The batteries are the [A123](http://www.batteryspace.com/A123-System-Nanophosphate-LiFePO4-18650-Rechargeable-Cell-3.2V-1100mAh.aspx) cell batteries, but our design should accommodate a variety of 18650 cells.
 
 ## BLDC Motor
-The first 3 pages of this app note is helpful: http://ww1.microchip.com/downloads/en/AppNotes/00857B.pdf.  More useful information at the Microchip website: http://www.microchip.com/pagehandler/en-us/technology/motorcontrol/motortypes/bldc.html.
-
-BLDC code in the Gibbot GitHub rep: https://github.com/nxrlab/gibbot/tree/master/PCB/BLDC.  It's called bldc.c.
-
-Motor modeling and control: http://hades.mech.northwestern.edu/index.php/Setup,_Use,_and_Modeling_of_Harmonic_Drive_Motors_with_Junus_Amps.  The motor might be different, but the concepts are the same.
+* The first 3 pages of this app note is helpful: http://ww1.microchip.com/downloads/en/AppNotes/00857B.pdf.  * More useful information at the Microchip website: http://www.microchip.com/pagehandler/en-us/technology/motorcontrol/motortypes/bldc.html.
+* BLDC code in the Gibbot GitHub rep: https://github.com/nxrlab/gibbot/tree/master/PCB/BLDC.  It's called bldc.c.
+* Motor modeling and control: http://hades.mech.northwestern.edu/index.php/Setup,_Use,_and_Modeling_of_Harmonic_Drive_Motors_with_Junus_Amps.  The motor might be different, but the concepts are the same.
