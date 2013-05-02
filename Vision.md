@@ -9,6 +9,9 @@ Robots don't have eyes so we have to see for them.
 * 5/13 - Motion planning
 * 5/20 - Transfer to production robot
 
+# Calibration
+* We are currently following the [opencv tutorial](http://docs.opencv.org/doc/tutorials/calib3d/camera_calibration/camera_calibration.html).  We'll post a final report here once the calibration is done.
+
 # People
 
 * Neal Ehardt
