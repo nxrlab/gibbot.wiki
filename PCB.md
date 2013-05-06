@@ -33,3 +33,29 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 * More useful information can be found at the Microchip [BLDC page](http://www.microchip.com/pagehandler/en-us/technology/motorcontrol/motortypes/bldc.html).
 * BLDC sample code is in the [repo](https://github.com/nxrlab/gibbot/tree/master/PCB/BLDC).  It's called bldc.c.
 * Motor modeling and control can be found on the [NU Mechatronics wiki](http://hades.mech.northwestern.edu/index.php/Setup,_Use,_and_Modeling_of_Harmonic_Drive_Motors_with_Junus_Amps).  The motor might be different, but the concepts are the same.
+
+## Main PCB
+### Chips
+* Accel x2
+* Gyro x2
+* Magnets x2
+* H-bridge x3
+* Current sensor x3
+* BM
+* BC
+* Xbee
+* Encoders x3
+* Status LEDs x4
+
+### Pin count:
+* SPI - 3 pins + 8 CS (DIO)
+* DIO - 16
+* AI - 3
+* UART - 2 pins
+* PWM - 4 pins
+
+36 total pins + 10 additional = 46
+
+### Miscellaneous
+* Replace PIC32 with dsPIC30F4011 
+* Want to use the BM thermistors for the motor, make sure that the battery's wont shut down if it gets too hot.
