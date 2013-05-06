@@ -54,7 +54,7 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 * UART - 2 pins
 * PWM - 4 pins
 
-36 total pins + 10 additional = 46
+**36 total pins + 10 additional = 46**
 
 ### Miscellaneous
 * Replace PIC32 with dsPIC30F4011 
