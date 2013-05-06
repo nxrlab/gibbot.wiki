@@ -35,12 +35,12 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 * Motor modeling and control can be found on the [NU Mechatronics wiki](http://hades.mech.northwestern.edu/index.php/Setup,_Use,_and_Modeling_of_Harmonic_Drive_Motors_with_Junus_Amps).  The motor might be different, but the concepts are the same.
 
 ## Main PCB
-### Chips
-* Accel x2
-* Gyro x2
-* Magnets x2
+### Chips (1 A budget)
+* Accel x2 (450 uA x2)
+* Gyro x2 (7 mA x2)
+* Magnets x2 (230 mA x2)
 * H-bridge x3
-* Current sensor x3
+* Current sensor x3 (11 mA x3)
 * BM
 * BC
 * Xbee
