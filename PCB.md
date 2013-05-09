@@ -63,7 +63,15 @@ The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) battery charge
 * battery current control when the battery is charging and trickle charging
 * battery voltage control, and
 * output voltage control.
-These feedback loops require the selection of a resistor voltage divider circuit so that the relevant values above are not exceeded.  Unfortunately, we will need to fix these values depending on the specific batteries being charged.  The following example is based on the a 54 V battery pack composed of 15 [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)](http://www.all-battery.com/datasheet/30072-0_datasheet.pdf) cell batteries.
+
+These feedback loops require the selection of a resistor voltage divider circuit so that the relevant values above are not exceeded.  Unfortunately, we will need to fix these values depending on the specific batteries being charged.  The following example is based on the a 54 V battery pack composed of 15 [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)](http://www.all-battery.com/datasheet/30072-0_datasheet.pdf) cell batteries.  These batteries have the following features
+* Standard charging method: CC/CV = 0.55 A/3.6 V
+* Quick charge current max = 1.5 A
+* Charge termination at end current = 20 mA +/- 5 mA
+* Charging temperature of a cell is between -10 Celsius and 70 Celsius.
+
+
+While discharging the microcontroller must make sure that the voltage does not fall below 2 V per cell or 30 V (15 cells * 2 V) for the pack, discharge current does not exceed 25 A, and temperature of the cells are between -20 Celsius and 70 Celsius.  We should have enough of a safety factor built-in to make sure the robot shuts off when nearing these absolute ratings.
 
 ## Wishlist
 * Data logger
