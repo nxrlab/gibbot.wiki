@@ -78,7 +78,9 @@ The LTC4000 references 3 voltages---VFLOAT, VOUT, and VOUT(INST_ON).  The minimu
 
 The resistor network for regulating VFLOAT and VOUT/VOUT(INST_ON) satisfy
 * VFLOAT: (R1 + R2)/R2 = 47.5352
-* VOUT/VOUT(INST_ON): (R1 + R2)/R2 = 49.2875.
+* VOUT/VOUT(INST_ON): (R1 + R2)/R2 = 49.2875,
+
+where R1 is the "top" resistor connected to the CSP pin and R2 is the "bottom" resistor connected to the FBG pin.
 
 ### Discharging
 While discharging the microcontroller must make sure that
