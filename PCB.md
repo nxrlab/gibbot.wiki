@@ -60,10 +60,10 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 ## Battery Charger
 The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) battery charger has 4 regulation loops for
 * input current control
-* battery current control when the battery is charging
+* battery current control when the battery is charging and trickle charging
 * battery voltage control, and
 * output voltage control.
-
+These feedback loops require the selection of a resistor voltage divider circuit so that the relevant values above are not exceeded.  Unfortunately, we will need to fix these values depending on the specific batteries being charged.  The following example is based on the a 54 V battery pack composed of 15 [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)](http://www.all-battery.com/datasheet/30072-0_datasheet.pdf) cell batteries.
 
 ## Wishlist
 * Data logger
