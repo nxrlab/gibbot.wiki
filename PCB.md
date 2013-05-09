@@ -57,7 +57,8 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 * Replace PIC32 with dsPIC30F4011 
 * Want to use the BM thermistors for the motor, make sure that the battery's wont shut down if it gets too hot.
 
-## Battery Charger
+## Battery Pack
+### Charging
 The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) battery charger has 4 regulation loops for
 * input current control
 * battery current control when the battery is charging and trickle charging
@@ -79,7 +80,7 @@ The resistor network for regulating VFLOAT and VOUT/VOUT(INST_ON) satisfy
 * VFLOAT: (R1 + R2)/R2 = 47.5352
 * VOUT/VOUT(INST_ON): (R1 + R2)/R2 = 49.2875
 
-
+### Discharging
 While discharging the microcontroller must make sure that the voltage does not fall below 2 V per cell or 30 V (15 cells * 2 V) for the pack, discharge current does not exceed 25 A, and temperature of the cells are between -20 Celsius and 70 Celsius.  We should have enough of a safety factor built-in to make sure the robot shuts off when nearing these absolute ratings; the system should be designed so that the magnets can always be safely turned on.
 
 ## Wishlist
