@@ -72,8 +72,8 @@ These feedback loops require the selection of a resistor voltage divider circuit
 
 The LTC4000 references 3 voltages---VFLOAT, VOUT, and VOUT(INST_ON).  The minimum values are VOUT >= 1.05*VFLOAT and VOUT(INST_ON) >= 0.86*VFLOAT.  VOUT and VOUT(INST_ON) are not independent, VOUT = 1.225*VOUT(INST_ON).  For a battery pack that is 48 V under load and 54 V when fully charged, we will use 
 * VFLOAT = 54 V (15 cells * 3.6 V)
-* VOUT = 1.08 * VFLOAT =  (DC/DC converter can only output VOUT <= 60 V)
-* 
+* VOUT(INST_ON) = 0.89 * VFLOAT = 48 V
+* VOUT = 1.225 * VOUT(INST_ON) = 58.8 V (DC/DC converter can only output VOUT <= 60 V)
 
 
 While discharging the microcontroller must make sure that the voltage does not fall below 2 V per cell or 30 V (15 cells * 2 V) for the pack, discharge current does not exceed 25 A, and temperature of the cells are between -20 Celsius and 70 Celsius.  We should have enough of a safety factor built-in to make sure the robot shuts off when nearing these absolute ratings; the system should be designed so that the magnets can always be safely turned on.
