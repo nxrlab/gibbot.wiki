@@ -62,7 +62,7 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) battery charger has 4 regulation loops for
 * input current control
 * battery current control when the battery is charging and trickle charging
-* battery voltage control, and
+* battery voltage control
 * output voltage control.
 
 These feedback loops require the selection of a resistor voltage divider circuit so that the relevant values above are not exceeded.  Unfortunately, we will need to fix these values depending on the specific batteries being charged.  The following example is based on the a 48 V battery pack composed of 15 [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)](http://www.all-battery.com/datasheet/30072-0_datasheet.pdf) cell batteries.  These batteries have the following features
@@ -78,10 +78,15 @@ The LTC4000 references 3 voltages---VFLOAT, VOUT, and VOUT(INST_ON).  The minimu
 
 The resistor network for regulating VFLOAT and VOUT/VOUT(INST_ON) satisfy
 * VFLOAT: (R1 + R2)/R2 = 47.5352
-* VOUT/VOUT(INST_ON): (R1 + R2)/R2 = 49.2875
+* VOUT/VOUT(INST_ON): (R1 + R2)/R2 = 49.2875.
 
 ### Discharging
-While discharging the microcontroller must make sure that the voltage does not fall below 2 V per cell or 30 V (15 cells * 2 V) for the pack, discharge current does not exceed 25 A, and temperature of the cells are between -20 Celsius and 70 Celsius.  We should have enough of a safety factor built-in to make sure the robot shuts off when nearing these absolute ratings; the system should be designed so that the magnets can always be safely turned on.
+While discharging the microcontroller must make sure that
+* The voltage does not fall below 2 V per cell or 30 V (15 cells * 2 V) for the pack
+* Discharge current does not exceed 25 A
+* Temperature of the cells are between -20 Celsius and 70 Celsius.
+
+We should have enough of a safety factor built-in to make sure the robot shuts off when nearing these absolute ratings; the system should be designed so that the magnets can always be safely turned on.
 
 ## Wishlist
 * Data logger
