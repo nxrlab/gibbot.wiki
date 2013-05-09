@@ -1,6 +1,3 @@
-## Wishlist
-* Data logger
-
 ## PCB Design Rules
 We will be using [KiCad](http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite) for laying out PCBs.
 
@@ -59,3 +56,14 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 ### Miscellaneous
 * Replace PIC32 with dsPIC30F4011 
 * Want to use the BM thermistors for the motor, make sure that the battery's wont shut down if it gets too hot.
+
+## Battery Charger
+The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) battery charger has 4 regulation loops for
+* input current control
+* battery current control when the battery is charging
+* battery voltage control, and
+* output voltage control.
+
+
+## Wishlist
+* Data logger
