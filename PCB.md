@@ -84,7 +84,7 @@ where R1 is the "top" resistor connected to the CSP pin and R2 is the "bottom" r
 
 For the IGAIT p-mosfet, we need
 * Ids > 5 A (Ids based on 1 A budget for Main PCB + 4 A charge current for [A123 batteries](http://www.buya123batteries.com/ANR26650_Lithium_Ion_Cylindrical_Cell_p/apr18650m1a.htm))
-* BVds > -54 V
+* BVds > -VOUT  = -58.8 V
 * Vgs > 15 V
 * [Power dissipation](http://www.mcmanis.com/chuck/Robotics/projects/esc2/FET-power.html) > max(Rds(on) * Ids^2, Vf * Ids)
 
