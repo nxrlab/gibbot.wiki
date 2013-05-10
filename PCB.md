@@ -82,6 +82,11 @@ The resistor network for regulating VFLOAT and VOUT/VOUT(INST_ON) satisfy
 
 where R1 is the "top" resistor connected to the CSP pin and R2 is the "bottom" resistor connected to the FBG pin.
 
+We will use the same p-mosfets for the IGATE and BGATE drivers.  Given our charging needs, we will need a mosfet with
+* BVds > -54 V
+* Power dissipation > RDS(on) * 5 A
+* Ids > 5 A (Ids based on current budget in Main PCB section)
+
 ### Discharging
 While discharging the microcontroller must make sure that
 * The voltage does not fall below 2 V per cell or 30 V (15 cells * 2 V) for the pack
