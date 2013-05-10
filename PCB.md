@@ -85,7 +85,7 @@ where R1 is the "top" resistor connected to the CSP pin and R2 is the "bottom" r
 We will use the same p-mosfets for the IGATE and BGATE drivers.  Given our charging needs, we will need a mosfet with
 * Ids > 5 A (Ids based on 1 A budget for Main PCB + 4 A charge current for [A123 batteries](http://www.buya123batteries.com/ANR26650_Lithium_Ion_Cylindrical_Cell_p/apr18650m1a.htm))
 * BVds > -54 V
-* [Power dissipation](http://www.mcmanis.com/chuck/Robotics/projects/esc2/FET-power.html) > max(Rds(on) * Ids^2, Vf * Ids^2) = max(270 W, ) = 
+* [Power dissipation](http://www.mcmanis.com/chuck/Robotics/projects/esc2/FET-power.html) > max(Rds(on) * Ids^2, Vf * Ids, 0.86 * VFLOAT * Ids / 10, (0.86 * VFLOAT - 0.68 * VFLOAT) * Ids)
 
 ### Discharging
 While discharging the microcontroller must make sure that
