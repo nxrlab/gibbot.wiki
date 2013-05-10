@@ -86,7 +86,7 @@ For the IGAIT p-mosfet, we need
 * Ids > 5 A (Ids based on 1 A budget for Main PCB + 4 A charge current for [A123 batteries](http://www.buya123batteries.com/ANR26650_Lithium_Ion_Cylindrical_Cell_p/apr18650m1a.htm))
 * BVds > -VOUT  = -58.8 V
 * Vgs > 15 V
-* [Power dissipation](http://www.mcmanis.com/chuck/Robotics/projects/esc2/FET-power.html) > max(Rds(on) * Ids^2, Vsd * Ids) (if Vsd <= 1.5 V, then Rds(on) <= 0.3 Ohms; select mosfet with lowest Qg)
+* [Power dissipation](http://www.mcmanis.com/chuck/Robotics/projects/esc2/FET-power.html) > max(Rds(on) * Ids^2, Vsd * Ids) > 7.5 W (if Vsd <= 1.5 V, then Rds(on) <= 0.3 Ohms; select mosfet with lowest Qg)
 
 For the BGAIT p-mosfet, we need
 * Ids > 25 A (max battery discharge current)
@@ -94,7 +94,7 @@ For the BGAIT p-mosfet, we need
 * Vgs > 15 V
 * [Power dissipation](http://www.mcmanis.com/chuck/Robotics/projects/esc2/FET-power.html) > max(Rds(on) * Ids^2, Vsd * Ids, VOUT(INST_ON) * Ids / 10, (VOUT(INST_ON) - VLOBAT) * Ids)
 
-A [reasonable assumption](http://powerelectronics.com/discrete-power-semis/power-management-101-power-mosfet-charactertics) for the forward voltage drop of the body diode Vsd  of a mosfet is about 1.6 V.  We set the value at 1.5 V for the mosfet at IGAIT.
+A [reasonable assumption](http://powerelectronics.com/discrete-power-semis/power-management-101-power-mosfet-charactertics) for the forward voltage drop of the body diode Vsd  of a mosfet is about 1.6 V for power mosfets.  We set the value at 1.5 V for the mosfet at IGAIT based on digikey mosfet searches.
 
 ### Discharging
 While discharging the microcontroller must make sure that
