@@ -90,7 +90,7 @@ For the IGAIT p-mosfet, we need
 For the BGAIT p-mosfet, we need
 * Ids > 25 A (max battery discharge current)
 * BVds > -54 V
-* [Power dissipation](http://www.mcmanis.com/chuck/Robotics/projects/esc2/FET-power.html) > max(Rds(on) * Ids^2, Vf * Ids, VOUT(INST_ON) * Ids / 10, (VOUT(INST_ON) - VLOBAT) * Ids = 0.18 * VFLOAT * Ids)
+* [Power dissipation](http://www.mcmanis.com/chuck/Robotics/projects/esc2/FET-power.html) > max(Rds(on) * Ids^2, Vf * Ids, VOUT(INST_ON) * Ids / 10, (VOUT(INST_ON) - VLOBAT) * Ids)
 
 
 ### Discharging
