@@ -94,6 +94,7 @@ For the BGAIT p-mosfet, we need
 * Vgs > 15 V
 * [Power dissipation](http://www.mcmanis.com/chuck/Robotics/projects/esc2/FET-power.html) > max(Rds(on) * Ids^2, Vf * Ids, VOUT(INST_ON) * Ids / 10, (VOUT(INST_ON) - VLOBAT) * Ids)
 
+A [reasonable assumption](http://powerelectronics.com/discrete-power-semis/power-management-101-power-mosfet-charactertics) for the forward voltage drop of the body diode Vf  of a mosfet is about 1.6 V.  We set the value at 1.5 V.
 
 ### Discharging
 While discharging the microcontroller must make sure that
