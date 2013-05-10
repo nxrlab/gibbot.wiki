@@ -94,7 +94,7 @@ For the BGAIT p-mosfet, we need
 * Vgs > 15 V
 * [Power dissipation](http://www.mcmanis.com/chuck/Robotics/projects/esc2/FET-power.html) > max(Rds(on) * Ids^2, Vsd * Ids, VOUT(INST_ON) * Ids / 10, (VOUT(INST_ON) - VLOBAT) * Ids)
 
-A [reasonable assumption](http://powerelectronics.com/discrete-power-semis/power-management-101-power-mosfet-charactertics) for the forward voltage drop of the body diode Vsd  of a mosfet is about 1.6 V for power mosfets.  We set the value at 1.5 V for the mosfet at IGAIT based on digikey mosfet searches.
+A [reasonable assumption](http://powerelectronics.com/discrete-power-semis/power-management-101-power-mosfet-charactertics) for the forward voltage drop of the body diode Vsd  of a mosfet is about 1.6 V for power mosfets.  We set the value at 1.5 V for the mosfet at IGAIT based on digikey mosfet searches.  Two good options for the BGAIT mosfet are [IRF9530](http://www.vishay.com/docs/91076/91076.pdf) and [IXTA18P10T](http://ixdev.ixys.com/DataSheet/DS99966C(IXTA-TP-TY18P10T).pdf).
 
 ### Discharging
 While discharging the microcontroller must make sure that
