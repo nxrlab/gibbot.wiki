@@ -97,6 +97,15 @@ For the BGAIT p-mosfet, we need
 
 A [reasonable assumption](http://powerelectronics.com/discrete-power-semis/power-management-101-power-mosfet-charactertics) for the forward voltage drop of the body diode Vsd  of a mosfet is about 1.6 V for power mosfets.  We set the value at 1.5 V for the mosfet at IGAIT based on digikey mosfet searches.  A good option for the BGAIT mosfet is [Vishay's SUD50P08](http://www.vishay.com/docs/73443/sud50p08.pdf) (Vsd*Ids = 6 W, Rds(on) should not exceed (Tj(max) - Tc)/Rjc/Ids(max)^2 = 0.055 Ohms for Tc = 25 and Tc = 70).  We'll use this for the IGAIT mosfet too, although when Ta = 40 degrees Celcius, the maximum current is 11.7 A.
 
+The input current is based on the power supply, which has to supply > 270 W (54 V * 5 A) of power into the system.  We'll limit the current to 5 A.  For current regulation RIS and RIL are used.  We will not use RIL to simplify the circuit.  The same logic holds for the charge current, which uses RCS and RCL in the same capacity.  The maximum current we want for charging is 4 A.
+* RIL = RCL = 0
+* RIS = 50 mV / 5 A = 10 mOhms
+* RCS = 50 mV / 4 A = 12.5 mOhms
+
+For now assume that a cap is not needed on IBMON, CSP, IIMON or CLN.  This is to avoid messing with the input current control loop.
+
+
+
 ### Discharging
 While discharging the microcontroller must make sure that
 * The voltage does not fall below 2 V per cell or 30 V (15 cells * 2 V) for the pack
