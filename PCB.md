@@ -107,8 +107,9 @@ For now assume that a cap is not needed on IBMON, CSP, IIMON or CLN.  This is to
 We will not use the timer feature of the charger and instead monitor a dead battery condition from the microcontroller using the battery measurement unit.  We will use automatic charge termination and set the threshold at when the charge falls below 20 mA.
 * TMR = BIAS (connect these pins directly)
 * RCX = ICX * RCS/ (0.25 uA) + 0.5 mV =  1000.0005 Ohms (/FLT and /CHRG pins go high at termination)
+* CCX = 100*CBGATE > 470 nF (safely resume termination charge after charging is suspended)
 
-
+The only capacitance on BGATE is due to the mosfet, which only reports a typical value of 4.7 nF.  We'll use 1 uF cap at the CX pin.
 
 ### Discharging
 While discharging the microcontroller must make sure that
