@@ -68,7 +68,7 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 * RCX = 1 kOhm, CCX = 1 uF => stop charging when charge current < 20 mA
 * VOUT = 58.8 / VOUT(INST_ON) = 48 V => ROFB1/ROFB2 = 48.2875
 * RNTC = 10 kOhm @ 25 degress Celcius, R3 = 10 kOhm
-* RVM1/RVM2 = 21.6320
+* RVM1/RVM2 = 21.6320 => VM_RST = 27 V
 
 #### Detailed Design
 The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) battery charger has 4 regulation loops for
