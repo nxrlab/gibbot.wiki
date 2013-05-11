@@ -72,6 +72,7 @@ The [input power supply](http://www.digikey.com/product-detail/en/SWS600L-60/285
 * IGAIT and BGAIT pmosfet is [Vishay's SUD50P08](http://www.vishay.com/docs/73443/sud50p08.pdf)
 * RIS = 10 mOhms (btw IN and CLN ), RCS = 40 mOhms (btw CSP and CSN) => ILIM(MAX) = 5 A, ICLIM(MAX) = 1.25 A, ICLIM(TRKL) = 1.25/10 A
 * At OFB pin, ROFB1/ROFB2 = 48.2875 => VOUT = 58.8 / VOUT(INST_ON) = 48 V
+* Pins not listed can be wired as desired
 
 
 ## IGNORE CALCULATIONS BELOW!!!!!!!!!!!!!!!!!!!! DO NOT USE IN DESIGN.  DC/DC converter will not work.
