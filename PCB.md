@@ -91,7 +91,7 @@ For the IGAIT p-mosfet, we need
 For the BGAIT p-mosfet, we need
 * Ids > 25 A (max battery discharge current)
 * BVds > -(VOUT - 15 cells * 2 V) = 28.8 V (assuming battery pack doesn't fall below max discharge voltage)
-* Vds > VOUT = 54 V (assuming battery pack doesn't fall below max discharge voltage)
+* Vds > VOUT = 54 V (assuming fully charged battery pack)
 * Vgs > 15 V
 * [Power dissipation](http://www.mcmanis.com/chuck/Robotics/projects/esc2/FET-power.html) > max(Rds(on) * Ids^2, Vsd * Ids, VOUT(INST_ON) * Ids / 10, (VOUT(INST_ON) - VLOBAT) * Ids)
 
