@@ -70,7 +70,7 @@ The [input power supply](http://www.digikey.com/product-detail/en/SWS600L-60/285
 * At NTC, place output of resistor divider with R3 = 10 kOhm and RNTC = 10 kOhm @ 25 degress Celcius
 * At BFB pin, RBFB1/RBFB2 = 46.5352 => VFLOAT = 54 V
 * IGAIT and BGAIT pmosfet is [Vishay's SUD50P08](http://www.vishay.com/docs/73443/sud50p08.pdf)
-* RIS = 10 mOhms (btw IN and CLN ), RCS = 12.5 mOhms (btw CSP and CSN) => ILIM(MAX) = 5 A, ICLIM(MAX) = 4 A, ICLIM(TRKL) = 4/10 A
+* RIS = 10 mOhms (btw IN and CLN ), RCS = 40 mOhms (btw CSP and CSN) => ILIM(MAX) = 5 A, ICLIM(MAX) = 1.25 A, ICLIM(TRKL) = 1.25/10 A
 * At OFB pin, ROFB1/ROFB2 = 48.2875 => VOUT = 58.8 / VOUT(INST_ON) = 48 V
 
 
