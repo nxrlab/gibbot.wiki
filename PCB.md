@@ -111,6 +111,12 @@ We will not use the timer feature of the charger and instead monitor a dead batt
 
 The only capacitance on BGATE is due to the mosfet, which only reports a typical value of 4.7 nF.  We'll use 1 uF cap at the CX pin.
 
+For temperature qualified charging, we will use the suggested values from the datasheet
+* RNTC = Vishay Curve 2 NTC thermistor
+* R3 = RNTC
+
+The battery will stop charging if it falls outside the range of 0.1 and 41.5 degrees Celsius.
+
 ### Discharging
 While discharging the microcontroller must make sure that
 * The voltage does not fall below 2 V per cell or 30 V (15 cells * 2 V) for the pack
