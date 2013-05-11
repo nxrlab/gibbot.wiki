@@ -115,7 +115,7 @@ For temperature qualified charging, we will use the suggested values from the da
 * RNTC = Vishay Curve 2 NTC thermistor
 * R3 = RNTC
 
-The battery will stop charging if it falls outside the range of 0.1 and 41.5 degrees Celsius.
+The battery will stop charging if its temperature falls outside the range of 0.1 and 41.5 degrees Celsius.
 
 ### Discharging
 While discharging the microcontroller must make sure that
