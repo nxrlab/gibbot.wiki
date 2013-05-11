@@ -60,7 +60,7 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 ## Battery Pack
 ### Charging
 The [input power supply](http://www.digikey.com/product-detail/en/SWS600L-60/285-1792-ND/1918803) from the wall is capable of outputting 600 W.  This simplifies  the design of the [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) battery charger.
-* Connect VM to BIAS and /RST pin to GND, **do not use** RVM1 or RVM2 or list as DNI  => Disables voltage monitoring; we can't shutoff the power supply.
+* Connect VM to BIAS and /RST pin to GND, **do not use** RVM1 or RVM2 or list as DNI  => Disables voltage monitoring; we can't shutoff the power supply so the functionality is useless.
 * Allow for cap between IIMON and GND, IBMON and GND (values TBD)
 * IL and CL leave open, **do not use** RIL, RCL or list as DNI => max input and charge currents
 * ENC connect to PIC DIO pin
