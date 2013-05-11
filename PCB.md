@@ -59,6 +59,32 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 
 ## Battery Pack
 ### Charging
+
+#### Summary
+* VFLOAT = 54 V (15 cells * 3.6 V)
+* VOUT(INST_ON) = 0.889 * VFLOAT = 48 V
+* VOUT = 1.225 * VOUT(INST_ON) = 58.8 V (DC/DC converter can only output VOUT <= 60 V).
+* VFLOAT: R1/R2 = 46.5352
+* VOUT/VOUT(INST_ON): R1/R2 = 48.2875
+* Ids > 5 A (Ids based on 1 A budget for Main PCB + 4 A charge current for [A123 batteries](http://www.buya123batteries.com/ANR26650_Lithium_Ion_Cylindrical_Cell_p/apr18650m1a.htm))
+* BVds > -VOUT  = -58.8 V
+* Vgs > 15 V
+* [Power dissipation](http://www.mcmanis.com/chuck/Robotics/projects/esc2/FET-power.html) > max(Rds(on) * Ids^2, Vsd * Ids); We select a mosfet based on Ta = 40 degrees Celcius, Tj(max) = 175 degrees Celcius, and Pd = Vsd*Ids = 7.5 W (Vsd <= 1.5 V and Rds(on) <= 0.3 Ohms).  This implies that Rja < 18 Celcius/W.
+* Ids > 25 A (max battery discharge current)
+* BVds > -(VOUT - 15 cells * 2 V) = 28.8 V (assuming battery pack doesn't fall below max discharge voltage)
+* Vds > VOUT = 54 V (assuming fully charged battery pack)
+* Vgs > 15 V
+* [Power dissipation](http://www.mcmanis.com/chuck/Robotics/projects/esc2/FET-power.html) > max(Rds(on) * Ids^2, Vsd * Ids, VOUT(INST_ON) * Ids / 10, (VOUT(INST_ON) - VLOBAT) * Ids)
+* RIL = RCL = 0
+* RIS = 50 mV / 5 A = 10 mOhms
+* RCS = 50 mV / 4 A = 12.5 mOhms
+* TMR = BIAS (connect these pins directly)
+* RCX = ICX * RCS/ (0.25 uA) + 0.5 mV =  1000.0005 Ohms (/FLT and /CHRG pins go high at termination)
+* CCX = 100*CBGATE > 470 nF (safely resume termination charge after charging is suspended)
+* RNTC = Vishay Curve 2 NTC thermistor (NTHS0603 or N02N1002J) = 10 kOhm @ 25 degress Celcius
+* R3 = RNTC
+
+#### Detailed Design
 The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) battery charger has 4 regulation loops for
 * input current control
 * battery current control when the battery is charging and trickle charging
