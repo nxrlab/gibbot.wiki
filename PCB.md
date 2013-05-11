@@ -61,13 +61,14 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 ### Charging
 
 #### Summary
-* VFLOAT = 54 V => RBFB1/RBFB2 = 46.5352
-* VOUT = 58.8 / VOUT(INST_ON) = 48 V => ROFB1/ROFB2 = 48.2875
 * IGAIT and BGAIT pmosfet is [Vishay's SUD50P08](http://www.vishay.com/docs/73443/sud50p08.pdf)
-* RIL = infinity, RIS = 10 mOhms, RCL = infinity, RCS = 12.5 mOhms
-* VTMR = VBIAS
-* RCX = 1 kOhm, CCX = 1 uF
-* RNTC = 10 kOhm @ 25 degress Celcius, R3 = RNTC
+* RIL = infinity, RIS = 10 mOhms, RCL = infinity, RCS = 12.5 mOhms => ILIM(MAX) = 5 A, ICLIM(MAX) = 4 A, ICLIM(TRKL) = 4/10 A
+* VFLOAT = 54 V => RBFB1/RBFB2 = 46.5352
+* VTMR = VBIAS, CBIAS = 1 uF (low ESR) => disable dead battery and termination charge timers
+* RCX = 1 kOhm, CCX = 1 uF => stop charging when charge current < 20 mA
+* VOUT = 58.8 / VOUT(INST_ON) = 48 V => ROFB1/ROFB2 = 48.2875
+* RNTC = 10 kOhm @ 25 degress Celcius, R3 = 10 kOhm
+* RVM1/RVM2 = 21.6320
 
 #### Detailed Design
 The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) battery charger has 4 regulation loops for
@@ -127,6 +128,9 @@ For temperature qualified charging, we will use the suggested values from the da
 * R3 = RNTC
 
 The battery will stop charging if its temperature falls outside the range of 0.1 and 41.5 degrees Celsius.
+
+If the input power supply voltage (voltage coming from the wall) falls below half of VOUT, shut off the DC/DC converter.
+* R1/R2 = VOUT/2/1.193 - 1 = 21.632
 
 ### Discharging
 While discharging the microcontroller must make sure that
