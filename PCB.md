@@ -82,7 +82,7 @@ Using the recommended voltage limits from the LTC4000 datasheet to keep the DC/D
 * Vout = 1.225*Voutinst = 56.889 V
 * Vdcdc = 1.1*Vout = 62.5779 V
 
-The maximum rated voltage at SW for the LTC3873 is 60 V.  This limits the maximum output voltage to 60 V as well.
+The maximum rated voltage at SW for the LTC3873 is 60 V.  This limits the maximum output voltage to 60 V as well.  The situation is only slightly better when using r = rmin = 0.816 but not worth the risk of voltage spikes exceeding 60 V.
 
 #### Summary
 * IGAIT and BGAIT pmosfet is [Vishay's SUD50P08](http://www.vishay.com/docs/73443/sud50p08.pdf)
