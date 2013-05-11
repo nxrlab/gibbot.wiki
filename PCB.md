@@ -102,7 +102,11 @@ The input current is based on the power supply, which has to supply > 270 W (54 
 * RIS = 50 mV / 5 A = 10 mOhms
 * RCS = 50 mV / 4 A = 12.5 mOhms
 
-For now assume that a cap is not needed on IBMON, CSP, IIMON or CLN.  This is to avoid messing with the input current control loop.
+For now assume that a cap is not needed on IBMON, CSP, IIMON or CLN.  This is to avoid messing with the input current control loop and simplifying design.  The end result being that the programmed limits are inclusive of the range of current values possible.
+
+We will not use the timer feature of the charger and instead monitor a dead battery condition from the microcontroller using the battery measurement unit.  We will use automatic charge termination and set the threshold at when the charge falls below 20 mA.
+* TMR = BIAS (connect these pins directly)
+* RCX = ICX * RCS/ (0.25 uA) + 0.5 mV =  1000.0005 Ohms (/FLT and /CHRG pins go high at termination)
 
 
 
