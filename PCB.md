@@ -86,7 +86,7 @@ For the IGAIT p-mosfet, we need
 * Ids > 5 A (Ids based on 1 A budget for Main PCB + 4 A charge current for [A123 batteries](http://www.buya123batteries.com/ANR26650_Lithium_Ion_Cylindrical_Cell_p/apr18650m1a.htm))
 * BVds > -VOUT  = -58.8 V
 * Vgs > 15 V
-* [Power dissipation](http://www.mcmanis.com/chuck/Robotics/projects/esc2/FET-power.html) > max(Rds(on) * Ids^2, Vsd * Ids); We select a mosfet based on Ta = 40 Celcius, Tj(max) = 175 Celcius, and Pd = Vsd*Ids = 7.5 W (Vsd <= 1.5 V and Rds(on) <= 0.3 Ohms).  This implies that Rja < 18 Celcius/W.
+* [Power dissipation](http://www.mcmanis.com/chuck/Robotics/projects/esc2/FET-power.html) > max(Rds(on) * Ids^2, Vsd * Ids); We select a mosfet based on Ta = 40 degrees Celcius, Tj(max) = 175 degrees Celcius, and Pd = Vsd*Ids = 7.5 W (Vsd <= 1.5 V and Rds(on) <= 0.3 Ohms).  This implies that Rja < 18 Celcius/W.
 
 For the BGAIT p-mosfet, we need
 * Ids > 25 A (max battery discharge current)
@@ -95,7 +95,7 @@ For the BGAIT p-mosfet, we need
 * Vgs > 15 V
 * [Power dissipation](http://www.mcmanis.com/chuck/Robotics/projects/esc2/FET-power.html) > max(Rds(on) * Ids^2, Vsd * Ids, VOUT(INST_ON) * Ids / 10, (VOUT(INST_ON) - VLOBAT) * Ids)
 
-A [reasonable assumption](http://powerelectronics.com/discrete-power-semis/power-management-101-power-mosfet-charactertics) for the forward voltage drop of the body diode Vsd  of a mosfet is about 1.6 V for power mosfets.  We set the value at 1.5 V for the mosfet at IGAIT based on digikey mosfet searches.  A good option for the BGAIT mosfet is [Vishay's SUD50P08](http://www.vishay.com/docs/73443/sud50p08.pdf) (Vsd*Ids = 6 W, Rds(on) should not exceed 0.055 Ohms over the entire temperature range of the mosfet).  We'll use this for the IGAIT mosfet too, although when Ta = 40 degrees centigrade, the maximum current is 11.7 A.
+A [reasonable assumption](http://powerelectronics.com/discrete-power-semis/power-management-101-power-mosfet-charactertics) for the forward voltage drop of the body diode Vsd  of a mosfet is about 1.6 V for power mosfets.  We set the value at 1.5 V for the mosfet at IGAIT based on digikey mosfet searches.  A good option for the BGAIT mosfet is [Vishay's SUD50P08](http://www.vishay.com/docs/73443/sud50p08.pdf) (Vsd*Ids = 6 W, Rds(on) should not exceed (Tj(max) - Tc)/Rjc/Ids(max)^2 = 0.055 Ohms for 25 <= Tc <= 70).  We'll use this for the IGAIT mosfet too, although when Ta = 40 degrees Celcius, the maximum current is 11.7 A.
 
 ### Discharging
 While discharging the microcontroller must make sure that
