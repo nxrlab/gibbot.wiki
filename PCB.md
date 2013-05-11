@@ -64,7 +64,7 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 * VFLOAT = 54 V => RBFB1/RBFB2 = 46.5352
 * VOUT = 58.8 / VOUT(INST_ON) = 48 V => ROFB1/ROFB2 = 48.2875
 * IGAIT and BGAIT pmosfet is [Vishay's SUD50P08](http://www.vishay.com/docs/73443/sud50p08.pdf)
-* RIL = 0, RIS = 10 mOhms, RCL = 0, RCS = 12.5 mOhms
+* RIL = infinity, RIS = 10 mOhms, RCL = infinity, RCS = 12.5 mOhms
 * VTMR = VBIAS
 * RCX = 1 kOhm, CCX = 1 uF
 * RNTC = 10 kOhm @ 25 degress Celcius, R3 = RNTC
@@ -109,7 +109,7 @@ For the BGAIT p-mosfet, we need
 A [reasonable assumption](http://powerelectronics.com/discrete-power-semis/power-management-101-power-mosfet-charactertics) for the forward voltage drop of the body diode Vsd  of a mosfet is about 1.6 V for power mosfets.  We set the value at 1.5 V for the mosfet at IGAIT based on digikey mosfet searches.  A good option for the BGAIT mosfet is [Vishay's SUD50P08](http://www.vishay.com/docs/73443/sud50p08.pdf) (Vsd*Ids = 6 W, Rds(on) should not exceed (Tj(max) - Tc)/Rjc/Ids(max)^2 = 0.055 Ohms for Tc = 25 and Tc = 70).  We'll use this for the IGAIT mosfet too, although when Ta = 40 degrees Celcius, the maximum current is 11.7 A.
 
 The input current is based on the power supply, which has to supply > 270 W (54 V * 5 A) of power into the system.  We'll limit the current to 5 A.  For current regulation RIS and RIL are used.  We will not use RIL to simplify the circuit.  The same logic holds for the charge current, which uses RCS and RCL in the same capacity.  The maximum current we want for charging is 4 A.
-* RIL = RCL = 0
+* RIL = RCL = infinity
 * RIS = 50 mV / 5 A = 10 mOhms
 * RCS = 50 mV / 4 A = 12.5 mOhms
 
