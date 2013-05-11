@@ -75,6 +75,15 @@ The [input power supply](http://www.digikey.com/product-detail/en/SWS600L-60/285
 
 
 ## IGNORE CALCULATIONS BELOW!!!!!!!!!!!!!!!!!!!! DO NOT USE IN DESIGN.  DC/DC converter will not work.
+#### Why can't we use the DC/DC + LTC4000 design?
+Using the recommended voltage limits from the LTC4000 datasheet to keep from the DC/DC converter from using its own voltage regulation control loop, we would need
+* Vfloat = 3.6*15, r = 0.86
+* Voutinst = r*Vfloat = 46.44 V
+* Vout = 1.225*Voutinst = 56.889 V
+* Vdcdc = 1.1*Vout = 62.5779 V
+
+The maximum rated voltage at SW for the LTC3873 is 60 V.  This limits the maximum output voltage to 60 V as well.
+
 #### Summary
 * IGAIT and BGAIT pmosfet is [Vishay's SUD50P08](http://www.vishay.com/docs/73443/sud50p08.pdf)
 * RIL = infinity, RIS = 10 mOhms, RCL = infinity, RCS = 12.5 mOhms => ILIM(MAX) = 5 A, ICLIM(MAX) = 4 A, ICLIM(TRKL) = 4/10 A
