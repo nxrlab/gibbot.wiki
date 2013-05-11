@@ -76,7 +76,7 @@ The [input power supply](http://www.digikey.com/product-detail/en/SWS600L-60/285
 
 ## IGNORE CALCULATIONS BELOW!!!!!!!!!!!!!!!!!!!! DO NOT USE IN DESIGN.  DC/DC converter will not work.
 #### Why can't we use the DC/DC + LTC4000 design?
-Using the recommended voltage limits from the LTC4000 datasheet to keep from the DC/DC converter from using its own voltage regulation control loop, we would need
+Using the recommended voltage limits from the LTC4000 datasheet to keep the DC/DC converter from using its own voltage regulation control loop, we would need
 * Vfloat = 3.6*15, r = 0.86
 * Voutinst = r*Vfloat = 46.44 V
 * Vout = 1.225*Voutinst = 56.889 V
