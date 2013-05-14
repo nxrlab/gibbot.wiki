@@ -11,11 +11,11 @@ Robots don't have eyes so we have to see for them.
 
 #Undergraduates' Schedule
 
-* 4/12 - Integrate Optitrack with OpenCV and Begin Calibration
-* 4/19 - Test calibration: create an error plot
-* 4/26 - Improve fit and speed test the system
-* 5/2 - Integrate with robot
-* 5/9 -  Create a predictive filter
+* 5/12 - Integrate Optitrack with OpenCV and Begin Calibration
+* 5/19 - Test calibration: create an error plot
+* 5/26 - Improve fit and speed test the system
+* 6/2 - Integrate with robot
+* 6/9 -  Create a predictive filter
 
 # Calibration
 * We are currently following the [opencv tutorial](http://docs.opencv.org/doc/tutorials/calib3d/camera_calibration/camera_calibration.html).  We'll post a final report here once the calibration is done.
