@@ -12,7 +12,7 @@ Robots don't have eyes so we have to see for them.
 #Undergraduates' Schedule
 
 * 5/12 - Integrate Optitrack with OpenCV and Begin Calibration
-* 5/19 - Test calibration: create an error plot
+* 5/19 - Calibrate Camera & Test calibration: create an error plot
 * 5/26 - Improve fit and speed test the system
 * 6/2 - Integrate with robot
 * 6/9 -  Create a predictive filter
