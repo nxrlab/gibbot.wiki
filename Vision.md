@@ -2,12 +2,12 @@ Robots don't have eyes so we have to see for them.
 
 # Schedule
 
-* 4/15 - Simulate swing-up algorithm
-* 4/22 - Interface vision code with gibbot
-* 4/29 - Hardware swing-up algorithm
-* 5/6 - Implement horizontal primitive
-* 5/13 - Motion planning
-* 5/20 - Transfer to production robot
+* 5/17 - Simulate swing-up/balance algorithm for any parameters
+* 5/21 - Inertial parameters of old Gibbot
+* 5/28 - Gibbot Swing Up
+* 6/4 - Gibbot Swing Up
+* 6/11 - Gibbot Swing Up
+* 6/14 - Reports
 
 #Undergraduates' Schedule
 
