@@ -18,7 +18,7 @@ Robots don't have eyes so we have to see for them.
 * 6/9 -  Create a predictive filter
 
 ## Calibration Specs
-The maximum error should be less than 6 mm at a distance of 9 ft away from the way.
+The maximum error should be less than 6 mm at a distance of 9 ft away from the wall.
 # Calibration
 * We are currently following the [opencv tutorial](http://docs.opencv.org/doc/tutorials/calib3d/camera_calibration/camera_calibration.html).  We'll post a final report here once the calibration is done.
 
