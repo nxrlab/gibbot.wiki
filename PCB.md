@@ -59,32 +59,6 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 
 ## Battery Pack
 ### Charging
-The [input power supply](http://www.digikey.com/product-detail/en/SWS600L-60/285-1792-ND/1918803) from the wall is capable of outputting 600 W.  This simplifies  the design of the [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) battery charger.
-* Connect VM to BIAS and /RST pin to GND, **do not use** RVM1 or RVM2 or list as DNI  => Disables voltage monitoring; we can't shutoff the power supply so the functionality is useless.
-* Allow for cap between IIMON and GND, IBMON and GND (values TBD)
-* IL and CL leave open, **do not use** RIL, RCL or list as DNI => max input and charge currents limited by RCS and RIS
-* ENC connect to PIC DIO pin
-* At CX pin, in parallel to GND, connect RCX = 1 kOhm, CCX = 1 uF => stop charging when charge current < 20 mA
-* Connect TMR to BIAS => disable dead battery and termination charge timers, use current termination as determined by CX pin
-* Add cap between BIAS and GND, CBIAS = 1 uF (low ESR) => recommended by datasheet
-* At NTC, place output of resistor divider with R3 = 10 kOhm and RNTC = 10 kOhm @ 25 degress Celcius
-* At BFB pin, RBFB1/RBFB2 = 46.5352 => VFLOAT = 54 V
-* IGAIT and BGAIT pmosfet is [Vishay's SUD50P08](http://www.vishay.com/docs/73443/sud50p08.pdf)
-* RIS = 10 mOhms (btw IN and CLN ), RCS = 40 mOhms (btw CSP and CSN) => ILIM(MAX) = 5 A, ICLIM(MAX) = 1.25 A, ICLIM(TRKL) = 1.25/10 A
-* At OFB pin, ROFB1/ROFB2 = 48.2875 => VOUT = 58.8 / VOUT(INST_ON) = 48 V
-* Pins not listed can be wired as desired
-
-
-## IGNORE CALCULATIONS BELOW!!!!!!!!!!!!!!!!!!!! DO NOT USE IN DESIGN.  DC/DC converter will not work.
-#### Why can't we use the DC/DC + LTC4000 design?
-Using the recommended voltage limits from the LTC4000 datasheet to keep the DC/DC converter from using its own voltage regulation control loop (which would interfere with the LTC4000 control loop), we would need
-* Vfloat = 3.6*15, r = 0.86
-* Voutinst = r*Vfloat = 46.44 V
-* Vout = 1.225*Voutinst = 56.889 V
-* Vdcdc = 1.1*Vout = 62.5779 V
-
-The maximum rated voltage at SW for the LTC3873 is 60 V.  This limits the maximum output voltage to 60 V as well.  The situation is only slightly better when using r = rmin = 0.816 but not worth the risk of voltage spikes exceeding 60 V.
-
 #### Summary
 * IGAIT and BGAIT pmosfet is [Vishay's SUD50P08](http://www.vishay.com/docs/73443/sud50p08.pdf)
 * RIL = infinity, RIS = 10 mOhms, RCL = infinity, RCS = 12.5 mOhms => ILIM(MAX) = 5 A, ICLIM(MAX) = 4 A, ICLIM(TRKL) = 4/10 A
@@ -112,6 +86,14 @@ The LTC4000 references 3 voltages---VFLOAT, VOUT, and VOUT(INST_ON).  The minimu
 * VFLOAT = 54 V (15 cells * 3.6 V)
 * VOUT(INST_ON) = 0.889 * VFLOAT = 48 V
 * VOUT = 1.225 * VOUT(INST_ON) = 58.8 V (DC/DC converter can only output VOUT <= 60 V).
+
+Using the recommended voltage limits from the LTC4000 datasheet to keep the DC/DC converter from using its own voltage regulation control loop (which would interfere with the LTC4000 control loop), we would need
+* Vfloat = 3.6*15, r = 0.86
+* Voutinst = r*Vfloat = 46.44 V
+* Vout = 1.225*Voutinst = 56.889 V
+* Vdcdc = 1.1*Vout = 62.5779 V
+
+The maximum rated voltage at SW for the LTC3873 is 60 V.  This limits the maximum output voltage to 60 V as well.  The situation is only slightly better when using r = rmin = 0.816 but not worth the risk of voltage spikes exceeding 60 V.
 
 The resistor network for regulating VFLOAT and VOUT/VOUT(INST_ON) satisfy
 * VFLOAT: R1/R2 = 46.5352
