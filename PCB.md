@@ -33,25 +33,25 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 
 ## Main PCB
 ### Chips (1 A budget, values are taken from datasheet; a few are typical values.)
-* Accel x2 (450 uA x2)
-* Gyro x2 (7 mA x2)
-* Magnets x2 (230 mA x2)
-* H-bridge x3
-* Current sensor x3 (11 mA x3)
-* BM (15 mA x3)
-* BC (450 uA x1)
-* Xbee (50 mA x1)
-* Encoders x3 (450 uA x3)
-* Status LEDs x4
+* Accel x2 (450 uA x2) -- SPI bus + 2 CS
+* Gyro x2 (7 mA x2) -- SPI bus + 2 CS
+* Magnets x2 (230 mA x2) -- 2 DIO
+* H-bridge x3 -- 6 PWM
+* Current sensor x3 (11 mA x3) -- 3 AI
+* BM (15 mA x3) -- SPI bus + 3 CS
+* BC (450 uA x1) -- 3 DIO (ENC, /FLT, /CHRG; could also read IBMON & IIMON => 2 AI, not included in budget)
+* Xbee (50 mA x1) -- 1 UART w/ CTS/RTS (essentially 2 UART modules)
+* Encoders x3 (450 uA x3) -- SPI bus + 3 CS
+* Status LEDs x4 -- 4 DIO pins
 
 ### Pin count:
-* SPI - 3 pins + 8 CS (DIO)
-* DIO - 16
+* SPI - 3 pins (CLK/MISO/MOSI) + 10 CS (DIO)
+* DIO - 9 (4 LEDs + 2 Magnets + 3 BC)
 * AI - 3
-* UART - 2 pins
-* PWM - 4 pins
+* UART - 4 pins
+* PWM - 6 pins
 
-**36 total pins + 10 additional = 46**
+**35 total pins + 10 additional = 45**
 
 ### Miscellaneous
 * Replace PIC32 with dsPIC30F4011 
