@@ -61,7 +61,7 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 ### Charging
 #### Summary
 * IGAIT and BGAIT pmosfet is [Vishay's SUD50P08](http://www.vishay.com/docs/73443/sud50p08.pdf)
-* RIL = infinity, RIS = 10 mOhms, RCL = infinity, RCS = 12.5 mOhms => ILIM(MAX) = 5 A, ICLIM(MAX) = 4 A, ICLIM(TRKL) = 4/10 A
+* RIL = infinity, [RIS](http://www.digikey.com/product-detail/en/MCS1632R010FER/MCS1632R010FERCT-ND/2003872) = 10 mOhms, RCL = infinity, RCS = 12.5 mOhms => ILIM(MAX) = 5 A, ICLIM(MAX) = 4 A, ICLIM(TRKL) = 4/10 A
 * VFLOAT = 54 V => RBFB1/RBFB2 = 46.5352
 * VTMR = VBIAS, CBIAS = 1 uF (low ESR) => disable dead battery and termination charge timers
 * RCX = 1 kOhm, CCX = 1 uF => stop charging when charge current < 20 mA
