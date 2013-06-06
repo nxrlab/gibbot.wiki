@@ -16,4 +16,7 @@
 * [APW Magnets](http://catalog.apwcompany.com/Asset/6489.pdf)
 
 ## CAD Drawing
+* Main assembly file: Gibbot_Assm.sldasm. All other parts can be accessed from this assembly file.
+* Inertia_calcs has all the specs of the current version of the Gibbot.
+
 ![Gibbot Frame](GibbotAssm.png)
