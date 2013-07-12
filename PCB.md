@@ -1,4 +1,4 @@
-## PCB Design Rules
+# PCB Design Rules
 We will be using [KiCad](http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite) for laying out PCBs.
 
 Rules:
@@ -11,7 +11,61 @@ Rules:
 * BSC is short for "Basic Spacing between Centers" and indicates that there are no tolerances. If the units are in mm and a dimension is given as 7.00 BSC it just simply means it is 7 mm, with no tolerances.
 
 
-## Project Specs
+# KiCad
+KiCad is available for download at no cost at this [link] (http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite). The most useful guides and tutorials are: 1) [the KiCad documentation] (http://www.kicad-pcb.org/display/KICAD/KiCad+Documentation) (especially the getting started guide), 2) at [Teho Labs] (http://teholabs.com/knowledge/kicad.html), and 3) [Curious Inventor KiCad tutorial] (http://store.curiousinventor.com/guides/kicad) (Curious inventor explains a previous version of KiCad, so there are some differences to the current one).
+
+## Quick Overview of Using KiCad to Design a PCB
+To create a new project, click File -> New -> Blank, and give it a name.
+
+####Creating the Schematic
+1. Click on EeSchema (the first of the main 5 buttons on the project window) to start your schematic. (A pop-up window will appear saying that the file was not found, click ok)
+2. To save your project, click File -> Save Whole Schematic Project.
+3. To add a component to your schematic, click on the third icon on the right hand column of icons, and browse through the pre-existing libraries.
+4. To add your library, click Preferences -> Library -> Add, and choose your library, which has been automatically created when you saved the project in step 3. It starts with the name of your project.
+5. It is likely that the pre-existing libraries will not have all the components you will need, so to create your own component, open the library editor by clicking on the icon at the top of the pen and book.
+6. Click on the second icon at the top to select the library you want to work in. You can click File -> Save Current Library As to save it as a new library.
+7. Now, you can load a component from another library, and then click the 7th icon above to use it as a starting point to create your new component, making sure you give it a different name.
+8. The icons on the right are the editing tools. To add a pin, click on the second icon on the right and then click where you want to add it. Fill out the name and number fields, and select an orientation such that the empty circle, to which any traces must connect, points away from the component.
+9. When you are done, click on the first icon above to save the current library.
+10. Now you can close the library editor window, and add the component you just made to the schematic.
+11. Create and/or add any other components you need to your schematic (Resistors, capacitors, diodes, etc are in the existing devices library). You can move components around, rotate them and edit them by right-clicking on them.
+12. After placing your desired components on the schematic, click on the 5th icon on the right to add a trace. Click on where you want to start the trace, then click again once whenever you want to turn, and double-click on the ending point.
+13. To add a ground or power port, click on the 4th icon on the right and select your desired element.
+14. Make sure that everything is connected as necessary.
+
+###### Suggestions
+* Instead of making all the necessary connections with wires on the schematic, which can get confusing if there are too many of them, you can click on the second to last icon on the right to create a net name, which you can place at whatever points you want to be connected. If you want 3 different pins to be connected together, you can place the same net name on all these pins, making sure that the small square to the bottom left of the name is on the pin.
+* To create a plain text label, create a net name as described in the previous point, and then right click on it and change its type to text.
+
+####Converting your Schematic into a Layout of a PCB
+1. In the schematic window, click the ".net" icon above, then click "Netlist" on the window that appears, and save it in your project folder. A window may appear asking you to annotate the schematic, click yes and then "Annotation" and then ok. Now close the annotation window.
+2. Click on the third to last icon above that says "Run CvPcb" to associate footprints to the components on your schematic.
+3. An error message will pop up the first time you do this in a project. This is normal. Click ok. All your components are listed on the left, and all the available footprints in pre-existing libraries are listed on the right. To add your own library, click Preferences -> Libraries -> Add.
+4. Select each component on the left and double-click the corresponding footprint on the right. (Surface mounts start with SM). You can preview the footprint by selecting it and clicking the fourth icon above. 
+5. If the footprint for any of the components is not available, select a similar footprint for now. You will get the chance to edit it and make the exact footprint later. It is a good idea to choose a footprint that have more than the number of pads that you need.
+6. When you are done, press File -> Save, and close the window.
+7. Go back to the schematic file. Click on the second to last icon above to run Pcbnew. The window for the layout of the PCB will appear.
+8. Click the ".net" icon above, browse to the netlist file you saved previously, and read it.
+9. Now all the footprints of your components have appeared, with grey lines indicating where connections need to be made. (these are suggested connections based on where your components are located, so you do not need to follow them exactly; there are many more possible ways to make the connections)
+10. Move the components into the working area so that they are not all on top of each other.
+
+####Creating the PCB Layout
+1. It is now time to make the footprints for any components that did not have pre-existing footprints.
+2. Click on the 5th icon above to start the Module Editor.
+3. Click on the 6th icon above to create a new module/footprint.
+4. You can choose an active library (first icon above) if you already have one, otherwise click on the third icon above to save the module into a new library.
+5. Now start making the module.....--To be continued--.....
+
+
+
+
+
+
+
+
+
+
+# Project Specs
 A battery charger capable of charging 16-cell battery pack.  More info. to come later.
 
 Sensors should detect
@@ -25,13 +79,13 @@ For encoders we will be using the 1800 CPR [E3 encoder](http://www.usdigital.com
 
 The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)](http://www.all-battery.com/datasheet/30072-0_datasheet.pdf) cell batteries, but our design should accommodate a variety of 18650 cells with different capacities and discharge/charge rates.  The ideal cell battery is the [A123](http://www.batteryspace.com/A123-System-Nanophosphate-LiFePO4-18650-Rechargeable-Cell-3.2V-1100mAh.aspx) 18650 cell, but they are not easy to come by.
 
-## BLDC Motor
+# BLDC Motor
 * The first 3 pages of this [app note](http://ww1.microchip.com/downloads/en/AppNotes/00857B.pdf) is helpful.  
 * More useful information can be found at the Microchip [BLDC page](http://www.microchip.com/pagehandler/en-us/technology/motorcontrol/motortypes/bldc.html).
 * BLDC sample code is in the [repo](https://github.com/nxrlab/gibbot/tree/master/PCB/BLDC).  It's called bldc.c.
 * Motor modeling and control can be found on the [NU Mechatronics wiki](http://hades.mech.northwestern.edu/index.php/Setup,_Use,_and_Modeling_of_Harmonic_Drive_Motors_with_Junus_Amps).  The motor might be different, but the concepts are the same.
 
-## Main PCB
+# Main PCB
 ### Chips (1 A budget, values are taken from datasheet; a few are typical values.)
 * Accel x2 (450 uA x2) -- SPI bus + 2 CS
 * Gyro x2 (7 mA x2) -- SPI bus + 2 CS
@@ -57,7 +111,7 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 * Replace PIC32 with dsPIC30F4011 
 * Want to use the BM thermistors for the motor, make sure that the battery's wont shut down if it gets too hot.
 
-## Battery Pack
+# Battery Pack
 
 ### DC/DC Converter
 * [400 uF cap](http://www.digikey.com/product-detail/en/KHD101E107M99C0B00/565-3287-ND/2095901)
@@ -153,5 +207,5 @@ While discharging the microcontroller must make sure that
 
 We should have enough of a safety factor built-in to make sure the robot shuts off when nearing these absolute ratings; the system should be designed so that the magnets can always be safely turned on.
 
-## Wishlist
+# Wishlist
 * Data logger
