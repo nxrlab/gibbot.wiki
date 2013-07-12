@@ -39,22 +39,7 @@ To create a new project, click File -> New -> Blank, and give it a name.
 
 ####Converting your Schematic into a Layout of a PCB
 1. In the schematic window, click the ".net" icon above, then click "Netlist" on the window that appears, and save it in your project folder. A window may appear asking you to annotate the schematic, click yes and then "Annotation" and then ok. Now close the annotation window.
-2. Click on the third to last icon above that says "Run CvPcb" to associate footprints to the components on your schematic.
-3. An error message will pop up the first time you do this in a project. This is normal. Click ok. All your components are listed on the left, and all the available footprints in pre-existing libraries are listed on the right. To add your own library, click Preferences -> Libraries -> Add.
-4. Select each component on the left and double-click the corresponding footprint on the right. (Surface mounts start with SM). You can preview the footprint by selecting it and clicking the fourth icon above. 
-5. If the footprint for any of the components is not available, select a similar footprint for now. You will get the chance to edit it and make the exact footprint later. It is a good idea to choose a footprint that have more than the number of pads that you need.
-6. When you are done, press File -> Save, and close the window.
-7. Go back to the schematic file. Click on the second to last icon above to run Pcbnew. The window for the layout of the PCB will appear.
-8. Click the ".net" icon above, browse to the netlist file you saved previously, and read it.
-9. Now all the footprints of your components have appeared, with grey lines indicating where connections need to be made. (these are suggested connections based on where your components are located, so you do not need to follow them exactly; there are many more possible ways to make the connections)
-10. Move the components into the working area so that they are not all on top of each other.
-
-####Creating the PCB Layout
-1. It is now time to make the footprints for any components that did not have pre-existing footprints.
-2. Click on the 5th icon above to start the Module Editor.
-3. Click on the 6th icon above to create a new module/footprint.
-4. You can choose an active library (first icon above) if you already have one, otherwise click on the third icon above to save the module into a new library.
-5. Now start making the module.....--To be continued--.....
+2. Click on the third to last icon above that says "Run CvPcb" to associate footprints to the components on your schematic.....--To be continued--.....
 
 
 
