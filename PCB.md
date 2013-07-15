@@ -14,7 +14,7 @@ Rules:
 # KiCad
 KiCad is available for download at no cost at this [link] (http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite). The most useful guides and tutorials are: 1) [the KiCad documentation] (http://www.kicad-pcb.org/display/KICAD/KiCad+Documentation) (especially the getting started guide), 2) at [Teho Labs] (http://teholabs.com/knowledge/kicad.html), and 3) [Curious Inventor KiCad tutorial] (http://store.curiousinventor.com/guides/kicad) (Curious inventor explains a previous version of KiCad, so there are some differences to the current one).
 
-## Quick Overview of Using KiCad to Design a PCB
+## **Quick Overview of Using KiCad to Design a PCB**
 To create a new project, click File -> New -> Blank, and give it a name.
 
 ####Creating the Schematic
@@ -39,16 +39,49 @@ To create a new project, click File -> New -> Blank, and give it a name.
 
 ####Converting your Schematic into a Layout of a PCB
 1. In the schematic window, click the ".net" icon above, then click "Netlist" on the window that appears, and save it in your project folder. A window may appear asking you to annotate the schematic, click yes and then "Annotation" and then ok. Now close the annotation window.
-2. Click on the third to last icon above that says "Run CvPcb" to associate footprints to the components on your schematic.....--To be continued--.....
+2. Click on the third to last icon above that says "Run CvPcb" to associate footprints to the components on your schematic.
+3. An error message will pop up the first time you do this in a project. This is normal. Click ok. All your components are listed on the left, and all the available footprints in pre-existing libraries are listed on the right. To add your own library, click Preferences -> Libraries -> Add.
+4. Select each component on the left and double-click the corresponding footprint on the right. (Surface mounts start with SM). You can preview the footprint by selecting it and clicking the fourth icon above. 
+5. If the footprint for any of the components is not available, select a similar footprint for now. You will get the chance to edit it and make the exact footprint later. It is a good idea to choose a footprint that have more than the number of pads that you need.
+6. When you are done, press File -> Save, and close the window.
+7. Go back to the schematic file. Click on the second to last icon above to run Pcbnew. The window for the layout of the PCB will appear.
+8. Click the ".net" icon above, browse to the netlist file you saved previously, and read it.
+9. Now all the footprints of your components have appeared, with grey lines indicating where connections need to be made. (these are suggested connections based on where your components are located, so you do not need to follow them exactly; there are many more possible ways to make the connections)
+10. Move the components into the working area so that they are not all on top of each other.
 
+####Creating the PCB Layout
+1. It is now time to make the footprints for any components that did not have pre-existing footprints.
+2. Click on the 5th icon above to start the Module Editor.
+3. Click on the 6th icon above to create a new module/footprint.
+4. You can choose an active library (first icon above) if you already have one, otherwise click on the third icon above to save the module into a new library.
+5. Now start making the module. If there is a similar module available in a pre-existing library, load it into the module editor, and make any necessary adjustments. Using the graphic lines/shapes on the right for any outlines, and add all the necessary pads using the second icon on the right. Use the right-click to access any necessary settings, including pad sizes/shapes.
+6. When you are done making the footprint, make sure you have named and labeled it correctly, and save it into the active library. You can now close the module editor.
+7. Back in the layout editor window, click on Preferences -> Library -> Add to add the new library that you have created in the module editor.
+8. Now, right-click on the footprint that needs updating and click on Footprint -> Edit Parameters -> Change Module(s) -> Browse, and select the footprint you made. Press ok in the exchange module window. You should get a message saying that the change was ok. Now click close. The footprint will have been updated. It is a good idea to read the netlist again to ensure that the pads are still connected the way you want them to be.
+9. Once you have all the footprints you need, it is time to make the connections.
+10. Place and orient the footprints in the approximate way that you want them.
+11. Click on the "Add traces/vias" icon on the right, and connect all the pads that should be connected. You will only be able to draw traces between pads if and only if the pads are connected in your schematic. If you need to update your schematic, go back to the schematic window, make any necessary changes, create the netlist again, and read the netlist from the layout window.
+12. When drawing traces, click on the pad that you want to start from, then click once for whenever you want to make a 45 degree angle to turn, and click once at the ending pad. KiCad will neither let you cross traces that are on the same level of the board nor let you cross vias. Try to keep traces as short as possible, and it is good practice to only have 45 degree angles.
+13. To create a via in order to continue in another level of the board, start a trace and right-click wherever you want to create the via. This will cause the trace to continue in another layer of the board so that you can cross traces that were made in other layers.
+14. The number of connections remaining to be made is visible below, under "Unconnected". Also, you can use the second icon on the right to click on something and light up everything that should be connected to it.
+15. When you have made all the connections and added all the labels that you want, choose the "Edge Cuts" layer and draw the outline for your PCB.
+16. Now, click on the icon above with the ladybug to perform a check based on the design rules, and click on start DRC. Fix any errors that appear.
 
+###### Suggestions and Additional Points
 
+* You can change the size of the tracks and the vias by clicking Design Rules -> Design Rules above. You should make the trace width any smaller than 0.007 inches.
+* All the layers are visible on the right. The layer you are currently working on has a blue arrow to its left. To start a trace from another layer simply click on that layer before starting the trace.
+* Try to use as few layers as possible, ideally no more than two copper layers, and, whenever possible, keep all components on a single layer. To change the layer of a component, right-click it and click Edit Parameters.
+* You can prevent text from appearing in your final design by right-clicking on it, selecting edit and changing the display setting to invisible. You can also change the orientation in this way.
 
+####Acquiring the Gerber Files
+1. Click on File -> Plot, choose your output directory, select all the layers that you have used that you want on your board, and click Plot. This will convert your design into the Gerber files needed by the manufacturer.
+2. Now click Generate Drill File, choose your output directory, and click drill.
+3. You now have all the files that you need to send to your manufacturer to build your PCB.
 
+###### Suggestions and Additional Points
 
-
-
-
+* Advanced Circuits will manufacture a 2-layer PCB for 33$ and a 4-layer PCB for 66$. (student deal)
 
 # Project Specs
 A battery charger capable of charging 16-cell battery pack.  More info. to come later.
