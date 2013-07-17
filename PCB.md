@@ -69,7 +69,7 @@ To create a new project, click File -> New -> Blank, and give it a name.
 
 ###### Suggestions and Additional Points
 
-* You can change the size of the tracks and the vias by clicking Design Rules -> Design Rules above. You should make the trace width any smaller than 0.007 inches.
+* You can change the size of the tracks and the vias by clicking Design Rules -> Design Rules above. You should not make the trace width any smaller than 0.007 inches.
 * All the layers are visible on the right. The layer you are currently working on has a blue arrow to its left. To start a trace from another layer simply click on that layer before starting the trace.
 * Try to use as few layers as possible, ideally no more than two copper layers, and, whenever possible, keep all components on a single layer. To change the layer of a component, right-click it and click Edit Parameters.
 * You can prevent text from appearing in your final design by right-clicking on it, selecting edit and changing the display setting to invisible. You can also change the orientation in this way.
