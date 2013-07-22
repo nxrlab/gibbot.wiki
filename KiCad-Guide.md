@@ -70,4 +70,4 @@ To create a new project, click File -> New -> Blank, and give it a name.
 
 ###### Suggestions and Additional Points
 
-* Advanced Circuits will manufacture a 2-layer PCB for 33$ and a 4-layer PCB for 66$. (student deal)
+* Advanced Circuits will manufacture a 2-layer PCB for 33$ and a 4-layer PCB for 66$. ([student deal](http://www.4pcb.com/pcb-student-discount.html))
