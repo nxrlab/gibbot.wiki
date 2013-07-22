@@ -1,0 +1,4 @@
+## Introduction ##
+The motor that is being used at the Gibbot's joint is the [Maxon EC60 Flat BLDC motor](http://www.aviton.spb.ru/files/doc/pdf/maxon/ec_60_flat_en.pdf). A BLDC motor is different from a DC motor in that the motor is not automatically commutated as it rotates. The motor must be commutated by changing the polarity of it's windings based on it's rotational location. The rotational location of the motor is detected using three Hall Effect Sensors. For more information on the commutation pattern of the [Maxon EC60 Flat BLDC motor](http://www.aviton.spb.ru/files/doc/pdf/maxon/ec_60_flat_en.pdf) see [Maxon's E-Paper Catalog, page 32](https://www.etracker.de/rdirect.php?et=S59r6m&et_cid=27&et_lid=29).
+## HIP4086 BLDC Driver ##
+[HIP 4086 Demo Board User Guide](http://www.intersil.com/content/dam/Intersil/documents/an18/an1829.pdf)
