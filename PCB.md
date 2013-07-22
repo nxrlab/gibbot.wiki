@@ -12,7 +12,7 @@ Rules:
 
 
 # KiCad
-KiCad is available for download at no cost at this [link] (http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite). The most useful guides and tutorials are: 1) [the KiCad documentation] (http://www.kicad-pcb.org/display/KICAD/KiCad+Documentation) (especially the getting started guide), 2) at [Teho Labs] (http://teholabs.com/knowledge/kicad.html), and 3) [Curious Inventor KiCad tutorial] (http://store.curiousinventor.com/guides/kicad) (Curious inventor explains a previous version of KiCad, so there are some differences to the current one).
+KiCad is available for download at no cost at this [link] (http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite). The most useful guides and tutorials are: 1) [the KiCad documentation] (http://www.kicad-pcb.org/display/KICAD/KiCad+Documentation) (especially the getting started guide), 2) at [Teho Labs] (http://teholabs.com/knowledge/kicad.html), and 3) [Curious Inventor KiCad tutorial] (http://store.curiousinventor.com/guides/kicad) (Curious inventor explains a previous version of KiCad, so there are some differences to the current one). Advanced Circuits will manufacture a 2-layer PCB for 33$ and a 4-layer PCB for 66$. ([student deal](http://www.4pcb.com/pcb-student-discount.html))
 
 ## **Quick Overview of Using KiCad to Design a PCB**
 To create a new project, click File -> New -> Blank, and give it a name.
@@ -83,7 +83,7 @@ To create a new project, click File -> New -> Blank, and give it a name.
 
 ###### Suggestions and Additional Points
 
-* Advanced Circuits will manufacture a 2-layer PCB for 33$ and a 4-layer PCB for 66$. (student deal)
+* Advanced Circuits will manufacture a 2-layer PCB for 33$ and a 4-layer PCB for 66$. ([student deal](http://www.4pcb.com/pcb-student-discount.html))
 
 
 # Project Specs
