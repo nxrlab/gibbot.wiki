@@ -7,6 +7,41 @@ In the setup on the Gibbot's BLDC driver circuit a PIC microcontroller reads the
 The [HIP4086](http://www.intersil.com/content/dam/Intersil/documents/fn42/fn4220.pdf) is specifically targeted for PWM control of BLDC motors. It has built in charge pumps that allow for indefinitely long 
 on times for the high-side drivers. A gate driver solves two issues with driving a MOSFET Half Bridge, these are: stepping up the drive voltage from the microcontroller's logic level 3.3V to the 12V that is necessary to turn on the MOSFET's quickly as well as stepping up the high side MOSFET's gate drive voltage to the motor supply voltage plus 12V. The gate driver accomplishes this through the use of a [bootstrap capacitor](http://www.fairchildsemi.com/an/AN/AN-6076.pdf). 
 
+### Bootstrap Capacitor Values ###
+The boot capacitor value is chosen not only to supply the internal bias current of the high-side driver but also, and more significantly, to provide the gate charge of the driven FET without causing the boot voltage to sag excessively. In practice, the boot capacitor should have a total charge that is about 20 times the gate charge of the driven power FET for approximately a 5% drop in voltage after charge has been transferred from the boot capacitor to the gate capacitance.
+
+Qtotal = Qgate + Period * (I_HB + I_GateLeak)
+
+Where:
+Qgate = Gate Charge of the MOSFET
+Period = On time of the high side MOSFET
+I_HB = Worst case high side current through the xHB pin of the HIP4086
+I_GateLeak = Leakage current of the MOSFET gate
+
+Qtotal = 18nC + (1/20,000Hz)*(100uA + 100 nA)
+       = 23nC
+
+Cboot = Qtotal/(Ripple Voltage)
+
+Ripple Voltage = Decrease in voltage on the bootstrap capacitor. The IP4086 datasheet recommends not more than 5% of VDD. Intersil Application note 9405, which is referenced by the datasheet uses a 1V drop in voltage. Using both of these values: 
+
+Cboot = 23nC / 1V = 23 nF
+Cboot = 23nC / 0.6V = 38 nF
+
+The standardized capacitor value of .033 uF seems like a good compromise between these two values. 
+
+## Bootstrap Resistor ##
+
+When the external bootstrap resistor is used, the resistance, Rboot, introduces an additional voltage drop: 
+
+VRboot = (Icharge * Rboot) / tcharge
+
+where: 
+Icharge = Bootstrap capacitor charging current;
+Rboot = Bootstrap resistance; and
+tcharge = Bootstrap capacitor charging time (the low-side turn-on time). 
+Do not exceed the ohms (typically 5~10Ω) that increase the VBS time constant. This voltage drop of bootstrap diode must be taken into account when the maximum allowable voltage drop (VBOOT) is calculated. If this drop is too high or the circuit topology does not allow a sufficient charging time, a fast recovery or ultra-fast recovery diode can be used.
+
 ### Clamping Diodes ###
 When the high-side bridge FET turns off, because of the inductive characteristics of a motor load, the current that was flowing in the high-side FET (blue) must rapidly commutate to flow through the low-side FET (red). The amplitude of the negative transient impressed on the xHS node is (di/dt x L) where L is the total parasitic inductance of the low-side FET drain-source path and di/ddt is the rate at which the high-side FET is turned off. With the increasing power levels of new generation motor drives, clamping this transient becomes more and more significant for the proper operation of the HIP4086. 
 
