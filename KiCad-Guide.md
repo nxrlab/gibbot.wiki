@@ -71,3 +71,4 @@ To create a new project, click File -> New -> Blank, and give it a name.
 ###### Suggestions and Additional Points
 
 * Advanced Circuits will manufacture a 2-layer PCB for 33$ and a 4-layer PCB for 66$. ([student deal](http://www.4pcb.com/pcb-student-discount.html))
+* Before submitting your order, it is a good idea to use the free PCB design file check that Advanced Circuits provides at this [link] (https://www.my4pcb.com/net35/FreeDFMNet/FreeDFMHome.aspx). They will email you back with the results, listing any problems; some problems are permanent and need your attention, while others are automatically fixed.
