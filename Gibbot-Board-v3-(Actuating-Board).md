@@ -10,7 +10,7 @@ Board](http://www.intersil.com/content/dam/Intersil/documents/an18/an1829.pdf) f
 * 1A clamping diodes
 * Encoder input for magnet encoder.
 * Connect the XBee to the dsPIC with CTS and RTS hardware flow control pins. 
-* Include logicl level MOSFETs for driving both magnets.
+* Include logicl level MOSFETs for driving both magnets [SSM3K329R,LF](http://www.digikey.com/product-detail/en/SSM3K329R,LF/SSM3K329RLFTR-ND/3522374).
 * Include holes for 4-40 stand off screws.
 * Status LEDS
 * On/Off Switch
