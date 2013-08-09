@@ -2,10 +2,11 @@ The Gibbot Board v3 will attempt to fix the issues in the v2 board and add addit
 * Use the layout from the [HIP4086 3-phase BLDC Motor Drive Demonstration 
 Board](http://www.intersil.com/content/dam/Intersil/documents/an18/an1829.pdf) for the MOSFET H-bridge circuit. 
 * Use only one current sensor to measure the overall current consumption instead of a sensor to measure the current on each of the three legs of the BLDC motor circuit.
+  * Use the X6BB version of the [ACS716 Current Sensors](http://www.allegromicro.com/~/media/Files/Datasheets/ACS716-Datasheet.ashx) for more accurate sensing.
 * Use the [dsPIC33EP512MC806](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en557367) for more pins and functionality. 
 * Include a 0.1uF decoupling capacitor between each of the 3.3V and GND pins on the dsPIC as well as a 10uF ceramic through hole decoupling capacitor on at least one pair of pins.
 * A [MPU9150 9-Axis IMU](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/IMU/PS-MPU-9150A.pdf).
-* Use the X6BB version of the [ACS716 Current Sensors](http://www.allegromicro.com/~/media/Files/Datasheets/ACS716-Datasheet.ashx) for more accurate sensing. 
+ 
 * Order 0.02 uF boot strap capacitors instead of stacking two 0.01 uF capacitors.
 * 1A clamping diodes
 * Encoder input for magnet encoder.
