@@ -7,12 +7,18 @@ Board](http://www.intersil.com/content/dam/Intersil/documents/an18/an1829.pdf) f
 * A [MPU9150 9-Axis IMU](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/IMU/PS-MPU-9150A.pdf).
 * Use the X6BB version of the [ACS716 Current Sensors](http://www.allegromicro.com/~/media/Files/Datasheets/ACS716-Datasheet.ashx) for more accurate sensing. 
 * Order 0.02 uF boot strap capacitors instead of stacking two 0.01 uF capacitors.
+* 1A clamping diodes
 * Encoder input for magnet encoder.
 * Connect the XBee to the dsPIC with CTS and RTS hardware flow control pins. 
 * Include logicl level MOSFETs for driving both magnets.
 * Include holes for 4-40 stand off screws.
-* Include a modular 48V to 24V, 24V to 12V and 12V to 5V buck converter circuit board with redundant screw terminal inputs in case the buck converter board does not work. 
-
+* Status LEDS
+* On/Off Switch
+* 6 IR LED outputs
+* User Button
+* Reset Button
+* Plug in connectors instead of Screw Terminals
+* Include a modular 48V to 24V, 24V to 12V and 12V to 5V buck converter circuit board with redundant  inputs in case the buck converter board does not work. 
 * Include a separate modular board for the second arm of the robot. This board will have only 4 inputs to minimize the number of wires through the link, these are: 24V, GND, SDA and SCLK (or possibly RX and TX). This board will have: 
   * [dsPIC33EP512MC806](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en557367)
   * [MPU9150 9-Axis IMU](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/IMU/PS-MPU-9150A.pdf)
