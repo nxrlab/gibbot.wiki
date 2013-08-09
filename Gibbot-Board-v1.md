@@ -6,7 +6,7 @@ The first iteration of the Gibbot Board was intended to fully drive every aspect
 + Stepped down supply voltage from 24V to 5V using [LT1976-5 Fixed 5V Buck Converter](http://cds.linear.com/docs/en/datasheet/1074fds.pdf)  
 + Stepped down supply voltage from 5V to 3.3V using [TLV1117 Linear Rectifier](http://www.ti.com/lit/ds/slvs561k/slvs561k.pdf)  
 + MOSFET H-bridge circuit for driving the BLDC motor using NPN transistors to drive the MOSFET gates  
-+ [ACS716 Current Sensors](www.allegromicro.com/~/media/Files/.../ACS716-Datasheet.ashx) on each of the 3 BLDC output legs  
++ [ACS716 Current Sensors](http://www.allegromicro.com/~/media/Files/Datasheets/ACS716-Datasheet.ashx) on each of the 3 BLDC output legs  
 + Inputs for 2 1800 CPR, No Index [E3 Encoders](http://www.usdigital.com/products/e3) from US Digital  
 + 5 Debug LED outputs  
 + 6 IR LED outputs  
