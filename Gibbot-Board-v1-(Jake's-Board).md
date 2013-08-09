@@ -12,3 +12,12 @@ The first iteration of the Gibbot Board was intended to fully drive every aspect
 + 6 IR LED outputs  
 + User input button  
 + Reset button  
+
+## Issues ##
+
+The board was never fully implemented because of a few issues that became apparent during soldering. These are:  
++ Short between power and ground planes - all of the vias next to test point pads were unintentionally connected to both power and ground planes causing a short. The vias were eventually drilled out.
++ Inefficient h-bridge drive circuit - The use of NPN transistors to drive the MOSFET gates resulted in a significant loss in the maximum duty cycle as detailed in the [BLDC Driver](https://github.com/nxrlab/gibbot/wiki/BLDC-Driver) page. 
++ Buck converter capacitors were too large - the typical application notes for the buck converter recommended 22uF and 510 uF high voltage capacitors which were 1" long and 1/2" diameter. Which were much too large for the space constraints limiting the board.
++ Improper buck converter installation - the 48V to 24V buck converter circuit overheated after initial installation. 
++ Sensor soldering issues - both the accelerometer and the gyroscope came in very small packages. During debugging it became difficult to prove that the sensors were soldered correctly with reliable connections. 
