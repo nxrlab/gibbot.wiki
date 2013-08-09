@@ -6,9 +6,10 @@ Board](http://www.intersil.com/content/dam/Intersil/documents/an18/an1829.pdf) f
 * Use the [dsPIC33EP512MC806](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en557367) for more pins and functionality. 
 * Include a 0.1uF decoupling capacitor between each of the 3.3V and GND pins on the dsPIC as well as a 10uF ceramic through hole decoupling capacitor on at least one pair of pins.
 * A [MPU9150 9-Axis IMU](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/IMU/PS-MPU-9150A.pdf).
-* Order 0.02 uF boot strap capacitors instead of stacking two 0.01 uF capacitors.
-* 1A clamping diodes
-* Encoder input for magnet encoder.
+* Order 0.033 uF boot strap capacitors instead of stacking two 0.01 uF capacitors.
+* 1A boostrap diodes [SL04](http://www.digikey.com/product-detail/en/SL04-GS08/SL04-GS08CT-ND/3104495) 40V Reverse Voltage, 10ns reverse recovery time
+* 1A clamping diodes [ES1B](http://www.digikey.com/product-detail/en/ES1B-E3%2F61T/ES1B-E3%2F61TGICT-ND/3025874), 100V reverse voltage, 25ns reverse recovery time
+* Encoder input for magnet encoder [JST SH 5 pin](https://www.sparkfun.com/products/10360)
 * Connect the XBee to the dsPIC with CTS and RTS hardware flow control pins. 
 * Include logicl level MOSFETs for driving both magnets [SSM3K329R,LF](http://www.digikey.com/product-detail/en/SSM3K329R,LF/SSM3K329RLFTR-ND/3522374).
 * Include holes for 4-40 stand off screws.
@@ -24,7 +25,7 @@ Board](http://www.intersil.com/content/dam/Intersil/documents/an18/an1829.pdf) f
   * [MPU9150 9-Axis IMU](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/IMU/PS-MPU-9150A.pdf)
   * Logic level MOSFET driver circuit for controlling the magnet at 24V [SSM3K329R,LF](http://www.digikey.com/product-detail/en/SSM3K329R,LF/SSM3K329RLFTR-ND/3522374)
   * Buck converter circuit from 24V to 5V for driving the encoder on the magnet and on the motor
-  * Two encoder inputs
+  * Two encoder inputs [JST SH 5 pin](https://www.sparkfun.com/products/10360)
   * [TLV1117 Linear Rectifier](http://www.ti.com/lit/ds/slvs561k/slvs561k.pdf) to step down from 5V to 3.3V to power the dsPIC and IMU. 
   * Status LEDs
   * Input button
