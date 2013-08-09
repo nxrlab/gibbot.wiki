@@ -1,5 +1,5 @@
 The first iteration of the Gibbot Board was intended to fully drive every aspect of the Gibbot except for the battery management circuitry. This includes:
-dsPIC33EP512MC806 microprocessor*
+*dsPIC33EP512MC806 microprocessor*
 *[AIS3280Q 3 axis accelerometer](http://www.st.com/web/en/resource/technical/document/datasheet/CD00289364.pdf) 
 *[A3G425OD 3-axis digital output gyroscope](http://www.st.com/web/en/resource/technical/document/datasheet/DM00047823.pdf)
 *Stepped down supply voltage from 48V to 24V using [LT1976 Buck Converter](http://cds.linear.com/docs/en/datasheet/1074fds.pdf).
