@@ -2,9 +2,25 @@ The Gibbot Board v3 will attempt to fix the issues in the v2 board and add addit
 * Use the layout from the [HIP4086 3-phase BLDC Motor Drive Demonstration 
 Board](http://www.intersil.com/content/dam/Intersil/documents/an18/an1829.pdf) for the MOSFET H-bridge circuit. 
 * Use only one current sensor to measure the overall current consumption instead of a sensor to measure the current on each of the three legs of the BLDC motor circuit.
-* Use the dsPIC33EP512MC806 for more pins and functionality. 
+* Use the [dsPIC33EP512MC806](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en557367) for more pins and functionality. 
 * Include a 0.1uF decoupling capacitor between each of the 3.3V and GND pins on the dsPIC as well as a 10uF ceramic through hole decoupling capacitor on at least one pair of pins.
-* Use the 
+* A [MPU9150 9-Axis IMU](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/IMU/PS-MPU-9150A.pdf).
+* Use the X6BB version of the [ACS716 Current Sensors](http://www.allegromicro.com/~/media/Files/Datasheets/ACS716-Datasheet.ashx) for more accurate sensing. 
+* Order 0.02 uF boot strap capacitors instead of stacking two 0.01 uF capacitors.
+* Encoder input for magnet encoder.
 * Connect the XBee to the dsPIC with CTS and RTS hardware flow control pins. 
-* Include holes for 4-40 stand of screws.
+* Include logicl level MOSFETs for driving both magnets.
+* Include holes for 4-40 stand off screws.
+* Include a modular 48V to 24V, 24V to 12V and 12V to 5V buck converter circuit board with redundant screw terminal inputs in case the buck converter board does not work. 
 
+* Include a separate modular board for the second arm of the robot. This board will have only 4 inputs to minimize the number of wires through the link, these are: 24V, GND, SDA and SCLK (or possibly RX and TX). This board will have: 
+  * [dsPIC33EP512MC806](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en557367)
+  * [MPU9150 9-Axis IMU](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/IMU/PS-MPU-9150A.pdf)
+  * Logic level MOSFET driver circuit for controlling the magnet at 24V
+  * Buck converter circuit from 24V to 5V for driving the encoder on the magnet and on the motor
+  * Two encoder inputs
+  * [TLV1117 Linear Rectifier](http://www.ti.com/lit/ds/slvs561k/slvs561k.pdf) to step down from 5V to 3.3V to power the dsPIC and IMU. 
+  * Status LEDs
+  * Input button
+  * Reset Button
+  * Programming Interface
