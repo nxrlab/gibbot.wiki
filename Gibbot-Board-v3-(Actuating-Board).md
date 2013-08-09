@@ -6,7 +6,6 @@ Board](http://www.intersil.com/content/dam/Intersil/documents/an18/an1829.pdf) f
 * Use the [dsPIC33EP512MC806](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en557367) for more pins and functionality. 
 * Include a 0.1uF decoupling capacitor between each of the 3.3V and GND pins on the dsPIC as well as a 10uF ceramic through hole decoupling capacitor on at least one pair of pins.
 * A [MPU9150 9-Axis IMU](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/IMU/PS-MPU-9150A.pdf).
- 
 * Order 0.02 uF boot strap capacitors instead of stacking two 0.01 uF capacitors.
 * 1A clamping diodes
 * Encoder input for magnet encoder.
@@ -23,7 +22,7 @@ Board](http://www.intersil.com/content/dam/Intersil/documents/an18/an1829.pdf) f
 * Include a separate modular board for the second arm of the robot. This board will have only 4 inputs to minimize the number of wires through the link, these are: 24V, GND, SDA and SCLK (or possibly RX and TX). This board will have: 
   * [dsPIC33EP512MC806](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en557367)
   * [MPU9150 9-Axis IMU](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/IMU/PS-MPU-9150A.pdf)
-  * Logic level MOSFET driver circuit for controlling the magnet at 24V
+  * Logic level MOSFET driver circuit for controlling the magnet at 24V [SSM3K329R,LF](http://www.digikey.com/product-detail/en/SSM3K329R,LF/SSM3K329RLFTR-ND/3522374)
   * Buck converter circuit from 24V to 5V for driving the encoder on the magnet and on the motor
   * Two encoder inputs
   * [TLV1117 Linear Rectifier](http://www.ti.com/lit/ds/slvs561k/slvs561k.pdf) to step down from 5V to 3.3V to power the dsPIC and IMU. 
