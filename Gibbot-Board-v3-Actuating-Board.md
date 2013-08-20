@@ -52,12 +52,11 @@ IR LEDs | 10mA x 6 | 60 mA | 3.3V  and 330 ohm resistor
 Component | Current per unit | Total Component | Value Source
 ----|------|----|----
 HIP4086 |  | 23mA | 11mA VDD operating current + 2mA x 3 xHB + 2mA x 3 Bootstrap current (Experimental value < 40mA)
-12V - 5V Converter | | 754mA | From above
-**Total** | | **777mA** |   
 ### 24V ###
 
 Component | Current per unit | Total Component | Value Source
 ----|------|----|----
 Magnets | 230mA x 2 | 460mA | [APW Magnets datasheet](http://catalog.apwcompany.com/Asset/6489.pdf)
-24V to 12V Converter | | 777mA | From above
+24V to 12V Converter | | 23mA | From above
+24V to 5V Converter | 754 /.82 | 919mA
 **Total** | | **1.237 A** | 
