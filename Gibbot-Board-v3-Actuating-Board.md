@@ -58,5 +58,5 @@ Component | Current per unit | Total Component | Value Source
 ----|------|----|----
 Magnets | 230mA x 2 | 460mA | [APW Magnets datasheet](http://catalog.apwcompany.com/Asset/6489.pdf)
 24V to 12V Converter | | 23mA | From above
-24V to 5V Converter | 754 /.82 | 919mA
+24V to 5V Converter | 754 / 82% | 919mA
 **Total** | | **1.237 A** | 
