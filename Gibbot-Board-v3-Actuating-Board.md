@@ -31,3 +31,29 @@ Board](http://www.intersil.com/content/dam/Intersil/documents/an18/an1829.pdf) f
   * Input button
   * Reset Button
   * Programming Interface
+
+## Current Consumption ##
+
+### 5V ###
+
+Component | Current per unit | Total Component | Value Source
+----|------|----|----
+dsPIC | | 320mA | [dsPIC33EP512MC806 datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/70616g.pdf), absolute maximum rating current from VSS
+Status LEDs | 3.3mA x 6 | 20mA | Assuming 3.3V and 1k resistor
+Motor Hall Effect Sensors | 5mA x 3 | 15mA | Assuming 5V and 1k resistor, worst case all three on
+3 Encoders | 78mA x 3 | 234mA | [E3 1600 CPR product page](http://www.usdigital.com/products/e3) 62mA maximum no load current + 8mA x 2 maximum output current
+IMU | | 10mA | [MPU-9150 datasheet](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/IMU/PS-MPU-9150A.pdf) 3.9mA gyro + 6mA magnetometer
+XBee | | 95mA | [Series 1 XBee Datasheet](https://www.sparkfun.com/datasheets/Wireless/Zigbee/XBee-Datasheet.pdf) 45mA transmit current + 50mA recieve current
+IR LEDs | 10mA x 6 | 60 mA | 3.3V  and 330 ohm resistor
+**Total** | | **754mA** | 
+
+### 12V ###
+
+Component | Current per unit | Total Component | Value Source
+----|------|----|----
+
+### 24V ###
+
+Component | Current per unit | Total Component | Value Source
+----|------|----|----
+Magnets | 230mA x 2 | 460mA | [APW Magnets datasheet](http://catalog.apwcompany.com/Asset/6489.pdf)
