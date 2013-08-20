@@ -32,6 +32,7 @@ Board](http://www.intersil.com/content/dam/Intersil/documents/an18/an1829.pdf) f
   * Reset Button
   * Programming Interface
 
+Maximum Height = 0.8 inches
 ## Current Consumption ##
 
 ### 5V ###
@@ -51,12 +52,12 @@ IR LEDs | 10mA x 6 | 60 mA | 3.3V  and 330 ohm resistor
 
 Component | Current per unit | Total Component | Value Source
 ----|------|----|----
-HIP4086 |  | 23mA | 11mA VDD operating current + 2mA x 3 xHB + 2mA x 3 Bootstrap current (Experimental value < 40mA)
+HIP4086 |  | 40mA | 11mA VDD operating current + 2mA x 3 xHB + 2mA x 3 Bootstrap current (Experimental value < 40mA)
 ### 24V ###
 
 Component | Current per unit | Total Component | Value Source
 ----|------|----|----
 Magnets | 230mA x 2 | 460mA | [APW Magnets datasheet](http://catalog.apwcompany.com/Asset/6489.pdf)
-24V to 12V Converter | | 23mA | From above
+24V to 12V Converter | 40mA / 40% | 100mA | From above
 24V to 5V Converter | 754 / 82% | 919mA
-**Total** | | **1.237 A** | 
+**Total** | | **1.479 A** | 
