@@ -65,9 +65,13 @@ Magnets | 230mA x 2 | 460mA | [APW Magnets datasheet](http://catalog.apwcompany.
 ## Secondary Board ##
 
 ## 5V ##
+
+----|------|----|----
 2 Encoders | 78mA x 2 | 156mA | [E3 1600 CPR product page](http://www.usdigital.com/products/e3) 62mA maximum no load current + 8mA x 2 maximum output current
 
 ## 3.3V ##
+
+----|------|----|----
 dsPIC | | 320mA | [dsPIC33EP512MC806 datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/70616g.pdf), absolute maximum rating current from VSS
 Status LEDs | 3.3mA x 6 | 20mA | Assuming 3.3V and 1k resistor
 IMU | | 10mA | [MPU-9150 datasheet](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/IMU/PS-MPU-9150A.pdf) 3.9mA gyro + 6mA magnetometer
