@@ -33,6 +33,17 @@ Board](http://www.intersil.com/content/dam/Intersil/documents/an18/an1829.pdf) f
   * Programming Interface
 
 Maximum Height = 0.8 inches
+
+### Errors ###
+* GND connection on plug from Power Board to Secondary Board is unconnected
+* IR LED plugs on main board are backwards
+* Holes for MiniFit Jr plugs are too big
+* Power and Ground Planes should be labeled
+* Test points should be labeled
+* Multiple test points are isolated from the planes they should test
+* Caps on 48V to 24V converter are backwards
+* R1 of resistor divider network for 48V to 24V converter should be 21.7V instead of 9.79V
+
 ## Current Consumption ##
 
 ### 5V ###
