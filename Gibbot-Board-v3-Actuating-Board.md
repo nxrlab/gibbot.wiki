@@ -43,6 +43,7 @@ Maximum Height = 0.8 inches
 * Multiple test points are isolated from the planes they should test
 * Caps on 48V to 24V converter are backwards
 * R1 of resistor divider network for 48V to 24V converter should be 21.7V instead of 9.79V
+* More space between boards
 * Inductor values need to be changed:
    * For 24V circuit a 56uH inductor preforms much better
    * For 12V circuit the datasheet recommends 15uH
