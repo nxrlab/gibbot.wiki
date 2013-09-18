@@ -44,6 +44,8 @@ Maximum Height = 0.8 inches
 * Caps on 48V to 24V converter are backwards
 * R1 of resistor divider network for 48V to 24V converter should be 21.7V instead of 9.79V
 * More space between boards
+* There is no 24V input plug on the main board, in case the power board needed to be cut off
+* Condense power board based on smaller inverter size
 * Inductor values need to be changed:
    * For 24V circuit a 56uH inductor preforms much better
    * For 12V circuit the datasheet recommends 15uH
