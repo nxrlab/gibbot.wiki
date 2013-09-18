@@ -34,7 +34,7 @@ Board](http://www.intersil.com/content/dam/Intersil/documents/an18/an1829.pdf) f
 
 Maximum Height = 0.8 inches
 
-### Errors ###
+### Changes ###
 * GND connection on plug from Power Board to Secondary Board is unconnected
 * IR LED plugs on main board are backwards
 * Holes for MiniFit Jr plugs are too big
@@ -43,6 +43,11 @@ Maximum Height = 0.8 inches
 * Multiple test points are isolated from the planes they should test
 * Caps on 48V to 24V converter are backwards
 * R1 of resistor divider network for 48V to 24V converter should be 21.7V instead of 9.79V
+* Inductor values need to be changed:
+   * For 24V circuit a 56uH inductor preforms much better
+   * For 12V circuit the datasheet recommends 15uH
+   * For 5V circuit the datasheet recommends 6.8uH
+   * For 3.3V circuit the datasheet recommends 4.7uH
 
 ## Current Consumption ##
 
