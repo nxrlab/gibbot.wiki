@@ -51,6 +51,9 @@ Maximum Height = 0.8 inches
    * For 12V circuit the datasheet recommends 15uH
    * For 5V circuit the datasheet recommends 6.8uH
    * For 3.3V circuit the datasheet recommends 4.7uH
+* For buck converters, make sure the lower feedback resistor is connected directly to the ground on the switcher (see page 16 of LT1375 datasheet). 
+* Use larger sized capacitors
+* Label switch positions
 
 ## Current Consumption ##
 
