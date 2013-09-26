@@ -54,6 +54,9 @@ Maximum Height = 0.8 inches
 * For buck converters, make sure the lower feedback resistor is connected directly to the ground on the switcher (see page 16 of LT1375 datasheet). 
 * Use larger sized capacitors
 * Label switch positions
+* Fix GND plane underneath main dsPIC to reduce ground path distance
+* Order 10 uF **Tantalum** capacitors
+* Mosfet circuits for magnets should be modified so that Mosfet source is connected to ground. 
 
 ## Current Consumption ##
 
