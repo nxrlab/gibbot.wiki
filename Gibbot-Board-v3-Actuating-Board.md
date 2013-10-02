@@ -57,7 +57,7 @@ Maximum Height = 0.8 inches
 * Fix GND plane underneath main dsPIC to reduce ground path distance
 * Order 10 uF **Tantalum** capacitors
 * Mosfet circuits for magnets should be modified so that Mosfet source is connected to ground. 
-* Use larger connectors than the JST SH
+* Use JST PA connectors instead of JST SH
 * Use caps with a higher voltage rating on the 48V buck converter circuit (at least 60V on the input voltage line). 
 ## Current Consumption ##
 
