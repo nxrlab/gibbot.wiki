@@ -16,7 +16,8 @@
    * 
 * [APW Magnets](http://catalog.apwcompany.com/Asset/6489.pdf)
 * [1800 CPR E3 encoder](http://www.usdigital.com/products/e3)
-   * [Alloy Steel Cup Point Set Screw](http://www.mcmaster.com/#91375a089/=osemis) 
+   * [3-48 Thread, 1/8" Long Cup Point Set Screw](http://www.mcmaster.com/#91375a089/=osemis) requires [0.05" Hex KEy](http://www.mcmaster.com/#7122a13/=oseowd)
+*
 
 ## CAD Drawing
 * Main assembly file: Gibbot_Assm.sldasm. All other parts can be accessed from this assembly file.
