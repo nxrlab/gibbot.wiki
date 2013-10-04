@@ -58,7 +58,15 @@ Maximum Height = 0.8 inches
 * Order 10 uF **Tantalum** capacitors
 * Mosfet circuits for magnets should be modified so that Mosfet source is connected to ground. 
 * Use JST PA connectors instead of JST SH
-* Use caps with a higher voltage rating on the 48V buck converter circuit (at least 60V on the input voltage line). 
+* Use caps with a higher voltage rating on the 48V buck converter circuit (at least 60V on the input voltage line).
+* Mount switches and LEDs directly from the side of the board to the shell of the robot
+* Move plugs for magnet control and encoder to top edge of main board
+* Remove redundant lower magnet control and encoder plugs on main board
+* Move IR LED plug to top and bottom edges of board, reduce to one plug if possible and adjust resistor to deliver appropriate current if LEDs are in series (Vf = 1.7V)
+* Motor power should be connected directly to 24V power supply with a switch or jumper wire that can connect it to the unregulated power supply.
+* Adjust 48V to 24V buck converter circuit to accomodate battery input voltage around 28V-34V.
+* Rearrange Encoder output order to match input order on encoder
+
 ## Current Consumption ##
 
 ### 5V ###
