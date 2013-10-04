@@ -13,7 +13,10 @@
 
 ## Parts list
 * [EC 60 Maxon motor](http://www.maxonmotorusa.com/medias/sys_master/8800989970462/12_198_EN.pdf)
+   * 
 * [APW Magnets](http://catalog.apwcompany.com/Asset/6489.pdf)
+* [1800 CPR E3 encoder](http://www.usdigital.com/products/e3)
+   * [Alloy Steel Cup Point Set Screw](http://www.mcmaster.com/#91375a089/=osemis) 
 
 ## CAD Drawing
 * Main assembly file: Gibbot_Assm.sldasm. All other parts can be accessed from this assembly file.
