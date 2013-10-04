@@ -16,8 +16,10 @@
    * 
 * [APW Magnets](http://catalog.apwcompany.com/Asset/6489.pdf)
 * [1800 CPR E3 encoder](http://www.usdigital.com/products/e3)
-   * [3-48 Thread, 1/8" Long Cup Point Set Screw](http://www.mcmaster.com/#91375a089/=osemis) requires [0.05" Hex KEy](http://www.mcmaster.com/#7122a13/=oseowd)
-*
+   * [3-48 Thread, 1/8" Long Cup Point Set Screw](http://www.mcmaster.com/#91375a089/=osemis) requires [0.050" Hex Key](http://www.mcmaster.com/#7122a13/=oseowd)
+   * [ Nylon Unthreaded Spacer 1/8" OD, 1/4" Length, #2 Screw Size 94639A464](http://www.mcmaster.com/#catalog/119/3228/=osf1d3) for mounting the slip ring to the encoder casing. 
+* Planetary Gear System
+   * 4 [Planet Gear Ball Bearings 8 mm Shaft Diameter, 12 mm OD](http://www.mcmaster.com/#7804k115/=osevzm
 
 ## CAD Drawing
 * Main assembly file: Gibbot_Assm.sldasm. All other parts can be accessed from this assembly file.
