@@ -66,6 +66,7 @@ Maximum Height = 0.8 inches
 * Motor power should be connected directly to 24V power supply with a switch or jumper wire that can connect it to the unregulated power supply.
 * Adjust 48V to 24V buck converter circuit to accomodate battery input voltage around 28V-34V.
 * Rearrange Encoder output order to match input order on encoder
+* Move 24V and GND output for secondary board to bottom of primary board
 
 ## Current Consumption ##
 
