@@ -67,7 +67,7 @@ Maximum Height = 0.8 inches
 * Adjust 48V to 24V buck converter circuit to accomodate battery input voltage around 28V-34V.
 * Rearrange Encoder output order to match input order on encoder
 * Move 24V and GND output for secondary board to bottom of primary board
-
+* Move SCL and SDA for secondary board to bottom of primary board
 ## Current Consumption ##
 
 ### 5V ###
