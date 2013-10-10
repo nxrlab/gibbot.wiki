@@ -70,7 +70,8 @@ Maximum Height = 0.8 inches
 * Move SCL and SDA for secondary board to bottom of primary board
 * Add pull up resistors to the gates of the magnet control MOSFETS
 * Add pull up resistors to SDA and SCL, I2C communication lines for both main and secondary board
-
+* Move magnet power plug to opposite side of the board on secondary board
+* Move motor encoder plug to opposite side of the board on secondary board
 ## Current Consumption ##
 
 ### 5V ###
