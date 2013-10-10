@@ -68,6 +68,8 @@ Maximum Height = 0.8 inches
 * Rearrange Encoder output order to match input order on encoder
 * Move 24V and GND output for secondary board to bottom of primary board
 * Move SCL and SDA for secondary board to bottom of primary board
+* Add pull up resistors to the gates of the magnet control MOSFETS
+
 ## Current Consumption ##
 
 ### 5V ###
