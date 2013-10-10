@@ -69,6 +69,7 @@ Maximum Height = 0.8 inches
 * Move 24V and GND output for secondary board to bottom of primary board
 * Move SCL and SDA for secondary board to bottom of primary board
 * Add pull up resistors to the gates of the magnet control MOSFETS
+* Add pull up resistors to SDA and SCL, I2C communication lines for both main and secondary board
 
 ## Current Consumption ##
 
