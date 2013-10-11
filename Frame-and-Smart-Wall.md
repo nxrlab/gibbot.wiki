@@ -14,6 +14,7 @@
 ## Parts list
 * [EC 60 Maxon motor](http://www.maxonmotorusa.com/medias/sys_master/8800989970462/12_198_EN.pdf)
    * 
+* [Flathead Screw M4x10](http://www.mcmaster.com/#91698a428)
 * [APW Magnets](http://catalog.apwcompany.com/Asset/6489.pdf)
 * [Steel Ball Bearing 1" Shaft Diameter, 2" OD] (http://www.mcmaster.com/#60355k509)
 * [Steel Ball Bearing 5/8" Shaft Diameter,1-1/2"OD](http://www.mcmaster.com/#6383k47/=ow6dhi)
