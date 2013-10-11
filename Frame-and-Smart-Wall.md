@@ -16,6 +16,7 @@
    * 
 * [APW Magnets](http://catalog.apwcompany.com/Asset/6489.pdf)
 * [Steel Ball Bearing 5/8" Shaft Diameter,1-1/2"OD](http://www.mcmaster.com/#6383k47/=ow6dhi)
+* [ Screw 2-56 Thread 7/16"](http://www.mcmaster.com/#90272a080)
 * [1800 CPR E3 encoder](http://www.usdigital.com/products/e3)
    * [3-48 Thread, 1/8" Long Cup Point Set Screw](http://www.mcmaster.com/#91375a089/=osemis) requires [0.050" Hex Key](http://www.mcmaster.com/#7122a13/=oseowd)
    * [ Nylon Unthreaded Spacer 1/8" OD, 1/4" Length, #2 Screw Size 94639A464](http://www.mcmaster.com/#catalog/119/3228/=osf1d3) for mounting the [slip ring](http://www.slipring.com/Orbex300DataSheet.pdf) to the encoder casing. 
