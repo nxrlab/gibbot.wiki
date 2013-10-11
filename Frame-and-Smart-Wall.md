@@ -15,6 +15,7 @@
 * [EC 60 Maxon motor](http://www.maxonmotorusa.com/medias/sys_master/8800989970462/12_198_EN.pdf)
    * 
 * [APW Magnets](http://catalog.apwcompany.com/Asset/6489.pdf)
+* [Steel Ball Bearing 1" Shaft Diameter, 2" OD] (http://www.mcmaster.com/#60355k509)
 * [Steel Ball Bearing 5/8" Shaft Diameter,1-1/2"OD](http://www.mcmaster.com/#6383k47/=ow6dhi)
 * [ Screw 2-56 Thread 7/16" Length](http://www.mcmaster.com/#90272a080)
 * [Screw 4-40 Thread 1/4" Length](http://www.mcmaster.com/#90272a106)
