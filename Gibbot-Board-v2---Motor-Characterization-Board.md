@@ -18,13 +18,13 @@ The v2 board was designed in eagle and was intended as a proof of concept of the
 
 * Negative values on high side MOSFET source pin - The back EMF of the BLDC motor drove the signal on the high side MOSFET source pin in spite of the clamping diodes. This might be because of the low current handling ability of the clamping diodes. 
 
-## Introduction ##
+## BLDC Driver ##
 The motor that is being used at the Gibbot's joint is the [Maxon EC60 Flat BLDC motor](http://www.aviton.spb.ru/files/doc/pdf/maxon/ec_60_flat_en.pdf). A BLDC motor is different from a DC motor in that the motor is not automatically commutated as it rotates. The motor must be commutated by changing the polarity of it's windings based on it's rotational location. The rotational location of the motor is detected using three Hall Effect Sensors. For more information on the commutation pattern of the [Maxon EC60 Flat BLDC motor](http://www.aviton.spb.ru/files/doc/pdf/maxon/ec_60_flat_en.pdf) see [Maxon's E-Paper Catalog](https://www.etracker.de/rdirect.php?et=S59r6m&et_cid=27&et_lid=29), page 32.
 
 In the setup on the Gibbot's BLDC driver circuit a PIC microcontroller reads the Hall Effect Sensors and outputs a signal  to the [HIP4086, 3-Phase MOSFET Gate Driver](http://www.intersil.com/content/dam/Intersil/documents/fn42/fn4220.pdf) based on the commutation pattern of the motor which drives 3 half bridges consisting of 2 N-Channel MOSFETs in each half bridge. 
 
 ## Previous Iteration ##
-Before using the Gate Driver chip an attempt was made to drive the BLDC motor with a circuit that drove the MOSFETS with transistors. This circuit was implemented on the Gibbot v1 board (Jake's Board), but was never assembled. The problem with this circuit was that the rise and fall times of the transistors were slow enough that we had issues with shoot through. To prevent shoot through we added dead time into the PWM pattern, but this reduced our maximum duty cycle by about 20% at a 5 kHz PWM frequency. If we had increased our PWM frequency to the desired 20kHz PWM frequency we would have lost 80% of our max duty cycle.  
+Before using the Gate Driver chip an attempt was made to drive the BLDC motor with a circuit that drove the MOSFETS with transistors. This circuit was implemented on the Gibbot v1 board, but was never assembled. The problem with this circuit was that the rise and fall times of the transistors were slow enough that we had issues with shoot through. To prevent shoot through we added dead time into the PWM pattern, but this reduced our maximum duty cycle by about 20% at a 5 kHz PWM frequency. If we had increased our PWM frequency to the desired 20kHz PWM frequency we would have lost 80% of our max duty cycle.  
 
 ## HIP4086 BLDC Driver ##
 The [HIP4086](http://www.intersil.com/content/dam/Intersil/documents/fn42/fn4220.pdf) is specifically targeted for PWM control of BLDC motors. It has built in charge pumps that allow for indefinitely long 
