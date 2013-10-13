@@ -1,6 +1,16 @@
 # KiCad
 KiCad is available for download at no cost at this [link] (http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite). The most useful guides and tutorials are: 1) [the KiCad documentation] (http://www.kicad-pcb.org/display/KICAD/KiCad+Documentation) (especially the getting started guide), 2) at [Teho Labs] (http://teholabs.com/knowledge/kicad.html), and 3) [Curious Inventor KiCad tutorial] (http://store.curiousinventor.com/guides/kicad) (Curious inventor explains a previous version of KiCad, so there are some differences to the current one). Advanced Circuits will manufacture a 2-layer PCB for 33$ and a 4-layer PCB for 66$. ([student deal](http://www.4pcb.com/pcb-student-discount.html))
 
+# KiCad Rules:
+* Include all pins of each IC in the schematic
+* If there are a large amount of pins, make multiple parts of the component. This is done by changing the "Number of Units" property in the Component Library Editor
+* Group pins together by functionality in the schematic
+* Do not use only labels for connecting pins together. Labels should be used to clarify the connection, or to provide a connection to a hierarchical page.
+* When using hierarchical pages, group components by functionality
+* Decouple all power pins of each component, and each connector, with a 0.1uF capacitor
+* BSC is short for "Basic Spacing between Centers" and indicates that there are no tolerances. If the units are in mm and a dimension is given as 7.00 BSC it just simply means it is 7 mm, with no tolerances.
+
+
 ## **Quick Overview of Using KiCad to Design a PCB**
 To create a new project, click File -> New -> Blank, and give it a name.
 
