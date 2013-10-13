@@ -23,10 +23,10 @@ The motor that is being used at the Gibbot's joint is the [Maxon EC60 Flat BLDC 
 
 In the setup on the Gibbot's BLDC driver circuit a PIC microcontroller reads the Hall Effect Sensors and outputs a signal  to the [HIP4086, 3-Phase MOSFET Gate Driver](http://www.intersil.com/content/dam/Intersil/documents/fn42/fn4220.pdf) based on the commutation pattern of the motor which drives 3 half bridges consisting of 2 N-Channel MOSFETs in each half bridge. 
 
-## Previous Iteration ##
+### Previous Iteration ###
 Before using the Gate Driver chip an attempt was made to drive the BLDC motor with a circuit that drove the MOSFETS with transistors. This circuit was implemented on the Gibbot v1 board, but was never assembled. The problem with this circuit was that the rise and fall times of the transistors were slow enough that we had issues with shoot through. To prevent shoot through we added dead time into the PWM pattern, but this reduced our maximum duty cycle by about 20% at a 5 kHz PWM frequency. If we had increased our PWM frequency to the desired 20kHz PWM frequency we would have lost 80% of our max duty cycle.  
 
-## HIP4086 BLDC Driver ##
+### HIP4086 BLDC Driver ###
 The [HIP4086](http://www.intersil.com/content/dam/Intersil/documents/fn42/fn4220.pdf) is specifically targeted for PWM control of BLDC motors. It has built in charge pumps that allow for indefinitely long 
 on times for the high-side drivers. It also has very low propagation delay. A gate driver solves two issues with driving a MOSFET Half Bridge, these are: stepping up the drive voltage from the microcontroller's logic level 3.3V to the 12V that is necessary to turn on the MOSFET's quickly as well as stepping up the high side MOSFET's gate drive voltage to the motor supply voltage plus 12V. The gate driver accomplishes this through the use of a [bootstrap capacitor](http://www.fairchildsemi.com/an/AN/AN-6076.pdf). 
 
@@ -53,7 +53,7 @@ Cboot = 23nC / 0.6V = 38 nF
 
 The standardized capacitor value of .033 uF seems like a good compromise between these two values. 
 
-## Bootstrap Resistor ##
+### Bootstrap Resistor ###
 
 When the external bootstrap resistor is used, the resistance, Rboot, introduces an additional voltage drop: 
 
