@@ -13,7 +13,8 @@
 
 ## Parts list
 * [EC 60 Maxon motor](http://www.maxonmotorusa.com/medias/sys_master/8800989970462/12_198_EN.pdf)
-   * 
+   * Hall Effect Sensors (Blue Stripe - 5V - GND - H1 - H2 - H3)
+   * Motor Power (Red = A, Black = B, White = C)
 * [Flathead Screw M4x10](http://www.mcmaster.com/#91698a428)
 * [APW Magnets](http://catalog.apwcompany.com/Asset/6489.pdf)
 * [Steel Ball Bearing 1" Shaft Diameter, 2" OD] (http://www.mcmaster.com/#60355k509)
