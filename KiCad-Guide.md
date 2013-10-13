@@ -1,5 +1,5 @@
 # KiCad
-KiCad is available for download at no cost at this [link] (http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite). The most useful guides and tutorials are: 
+The Gibbot v1 board was designed in KiCad. Future iterations were designed in Eagle. KiCad is available for download at no cost at this [link] (http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite). The most useful guides and tutorials are: 
   1. [the KiCad documentation] (http://www.kicad-pcb.org/display/KICAD/KiCad+Documentation) (especially the getting started guide)
   2. [Teho Labs] (http://teholabs.com/knowledge/kicad.html)
   3. [Curious Inventor KiCad tutorial] (http://store.curiousinventor.com/guides/kicad) (Curious inventor explains a previous version of KiCad, so there are some differences to the current one). Advanced Circuits will manufacture a 2-layer PCB for 33$ and a 4-layer PCB for 66$. ([student deal](http://www.4pcb.com/pcb-student-discount.html))
