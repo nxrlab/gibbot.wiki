@@ -9,27 +9,8 @@ Sensors should detect
 * 4g max accelerations
 
 For encoders we will be using the 1800 CPR [E3 encoder](http://www.usdigital.com/products/e3) from US Digital for the magnets and [EC60 flat](http://www.maxonmotorusa.com/medias/sys_master/8800989970462/12_198_EN.pdf) from Maxon Motor.
-
-Maxon Motor Connections:
-Hall Effect
-Blue Stripe - 5V
-            - GND         
-            - H1
-            - H2
-            - H3
-
-Motor Power
-Red = A
-Black = B
-White = C
  
-The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)](http://www.all-battery.com/datasheet/30072-0_datasheet.pdf) cell batteries, but our design should accommodate a variety of 18650 cells with different capacities and discharge/charge rates.  The ideal cell battery is the [A123](http://www.batteryspace.com/A123-System-Nanophosphate-LiFePO4-18650-Rechargeable-Cell-3.2V-1100mAh.aspx) 18650 cell, but they are not easy to come by.
-
-# BLDC Motor
-* The first 3 pages of this [app note](http://ww1.microchip.com/downloads/en/AppNotes/00857B.pdf) is helpful.  
-* More useful information can be found at the Microchip [BLDC page](http://www.microchip.com/pagehandler/en-us/technology/motorcontrol/motortypes/bldc.html).
-* BLDC sample code is in the [repo](https://github.com/nxrlab/gibbot/tree/master/PCB/BLDC).  It's called bldc.c.
-* Motor modeling and control can be found on the [NU Mechatronics wiki](http://hades.mech.northwestern.edu/index.php/Setup,_Use,_and_Modeling_of_Harmonic_Drive_Motors_with_Junus_Amps).  The motor might be different, but the concepts are the same.
+The current design uses [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)](http://www.all-battery.com/datasheet/30072-0_datasheet.pdf) cell batteries, but our design should accommodate a variety of 18650 cells with different capacities and discharge/charge rates.  The ideal cell battery is the [A123](http://www.batteryspace.com/A123-System-Nanophosphate-LiFePO4-18650-Rechargeable-Cell-3.2V-1100mAh.aspx) 18650 cell, but they are not easy to come by.
 
 # Main PCB
 ### Chips (1 A budget, values are taken from datasheet; a few are typical values.)
@@ -37,7 +18,7 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 * Gyro x2 (7 mA x2) -- SPI bus + 2 CS
 * Magnets x2 (230 mA x2) -- 2 DIO
 * H-bridge x3 -- 6 PWM
-* Current sensor x3 (11 mA x3) -- 3 AI
+* Current sensor (11 mA x3) -- 3 AI
 * BM (15 mA x3) -- SPI bus + 3 CS
 * BC (450 uA x1) -- 3 DIO (ENC, /FLT, /CHRG; could also read IBMON & IIMON => 2 AI, not included in budget)
 * Xbee (50 mA x1) -- 1 UART w/ CTS/RTS (essentially 2 UART modules)
@@ -52,10 +33,6 @@ The batteries are the [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)]
 * PWM - 6 pins
 
 **35 total pins + 10 additional = 45**
-
-### Miscellaneous
-* Replace PIC32 with dsPIC30F4011 
-* Want to use the BM thermistors for the motor, make sure that the battery's wont shut down if it gets too hot.
 
 # Battery Pack
 
