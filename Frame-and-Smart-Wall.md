@@ -18,13 +18,13 @@
    * [APW Magnets](http://catalog.apwcompany.com/Asset/6489.pdf)
 * [Steel Ball Bearing 1" Shaft Diameter, 2" OD] (http://www.mcmaster.com/#60355k509)
 * [Steel Ball Bearing 5/8" Shaft Diameter,1-1/2"OD](http://www.mcmaster.com/#6383k47/=ow6dhi)
-*Snap Rings:
-   *[Snap Ring 5/8" Shaft Diameter](http://www.mcmaster.com/#97633a230/=oxq0ls)
-   *[Snap Ring 1" Shaft Diameter](http://www.mcmaster.com/#97633a300/=oxq2cg)
-   *[Snap Ring 8mm Shaft Diameter] (http://www.mcmaster.com/#98541a116/=oxq3ka)
-   *[Snap Ring 1.5" Bore Diameter](http://www.mcmaster.com/#99142a540/=oxq4kk)
-   *[Snap Ring 2" Bore Diameter](http://www.mcmaster.com/#99142a590/=oxq5tf)
-*Screws:
+* Snap Rings:
+   * [Snap Ring 5/8" Shaft Diameter](http://www.mcmaster.com/#97633a230/=oxq0ls)
+   * [Snap Ring 1" Shaft Diameter](http://www.mcmaster.com/#97633a300/=oxq2cg)
+   * [Snap Ring 8mm Shaft Diameter] (http://www.mcmaster.com/#98541a116/=oxq3ka)
+   * [Snap Ring 1.5" Bore Diameter](http://www.mcmaster.com/#99142a540/=oxq4kk)
+   * [Snap Ring 2" Bore Diameter](http://www.mcmaster.com/#99142a590/=oxq5tf)
+* Screws:
    * [Button Head Screw 10-32 Thread  3/8" Length] (http://www.mcmaster.com/#92949a263/=oxpywy)
    * [Set Screw M8 35mm Length] (http://www.mcmaster.com/#91390a149/=oxpxnp)   
    * [Flathead Socket Cap Screw  M4x10] (http://www.mcmaster.com/#91294a190/=oxpt8j)
