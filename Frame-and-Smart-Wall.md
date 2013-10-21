@@ -12,7 +12,7 @@
 * Heat sink motor to extend continuous region.
 
 ## Parts list
-* [EC 60 Maxon motor](http://www.maxonmotorusa.com/medias/sys_master/8800989970462/12_198_EN.pdf)
+* [Maxon EC 60  Flat motor](http://www.aviton.spb.ru/files/doc/pdf/maxon/ec_60_flat_en.pdf)
    * Hall Effect Sensors (Blue Stripe - 5V - GND - H1 - H2 - H3)
    * Motor Power (Red = A, Black = B, White = C)
    * [APW Magnets](http://catalog.apwcompany.com/Asset/6489.pdf)
