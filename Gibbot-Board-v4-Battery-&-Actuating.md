@@ -1,4 +1,3 @@
-
 ### Changes from v3 ###
 * GND connection on plug from Power Board to Secondary Board is not connected to ground plane
 * IR LED plugs on main board are backwards
