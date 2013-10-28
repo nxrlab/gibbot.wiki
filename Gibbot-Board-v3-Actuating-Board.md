@@ -80,4 +80,4 @@ dsPIC | | 320mA | [dsPIC33EP512MC806 datasheet](http://ww1.microchip.com/downloa
 Status LEDs | 3.3mA x 6 | 20mA | Assuming 3.3V and 1k resistor
 IMU | | 10mA | [MPU-9150 datasheet](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/IMU/PS-MPU-9150A.pdf) 3.9mA gyro + 6mA magnetometer
 IR LEDs | 10mA x 6 | 60 mA | 3.3V  and 330 ohm resistor
-**Total** | | **1.479 A** | 
+**Total** | | **0.410 A** | 
