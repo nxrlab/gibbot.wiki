@@ -41,13 +41,13 @@ The maximum current consumption required from the buck converters, assuming wors
 
 ## Secondary Board ##
 
-## 5V ##
+### 5V ###
 
 Component | Current per unit | Total Component | Value Source
 ----|------|----|----
 2 Encoders | 78mA x 2 | 156mA | [E3 1600 CPR product page](http://www.usdigital.com/products/e3) 62mA maximum no load current + 8mA x 2 maximum output current
 
-## 3.3V ##
+### 3.3V ###
 
 Component | Current per unit | Total Component | Value Source
 ----|------|----|----
