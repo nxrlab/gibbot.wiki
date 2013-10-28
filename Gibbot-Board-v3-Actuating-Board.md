@@ -36,7 +36,28 @@ Board](http://www.intersil.com/content/dam/Intersil/documents/an18/an1829.pdf) f
 Maximum Height = 0.8 inches
 
 ## Current Consumption ##
-The maximum current consumption required from the buck converters is calculated in the tables below. 
+The maximum current consumption required from the buck converters, assuming worst case buck converter efficiency, is calculated in the tables below. 
+
+
+## Secondary Board ##
+
+## 5V ##
+
+Component | Current per unit | Total Component | Value Source
+----|------|----|----
+2 Encoders | 78mA x 2 | 156mA | [E3 1600 CPR product page](http://www.usdigital.com/products/e3) 62mA maximum no load current + 8mA x 2 maximum output current
+
+## 3.3V ##
+
+Component | Current per unit | Total Component | Value Source
+----|------|----|----
+dsPIC | | 320mA | [dsPIC33EP512MC806 datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/70616g.pdf), absolute maximum rating current from VSS
+Status LEDs | 3.3mA x 6 | 20mA | Assuming 3.3V and 1k resistor
+IMU | | 10mA | [MPU-9150 datasheet](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/IMU/PS-MPU-9150A.pdf) 3.9mA gyro + 6mA magnetometer
+IR LEDs | 10mA x 6 | 60 mA | 3.3V  and 330 ohm resistor
+**Total** | | **0.410 A** | 
+
+## Main Board ##
 ### 5V ###
 
 Component | Current per unit | Total Component | Value Source
@@ -60,24 +81,8 @@ HIP4086 |  | 40mA | 11mA VDD operating current + 2mA x 3 xHB + 2mA x 3 Bootstrap
 Component | Current per unit | Total Component | Value Source
 ----|------|----|----
 Magnets | 230mA x 2 | 460mA | [APW Magnets datasheet](http://catalog.apwcompany.com/Asset/6489.pdf)
-24V to 12V Converter | 40mA / 40% | 100mA | From above
-24V to 5V Converter | 754 / 82% | 919mA
-**Total** | | **1.479 A** | 
-
-## Secondary Board ##
-
-## 5V ##
-
-Component | Current per unit | Total Component | Value Source
-----|------|----|----
-2 Encoders | 78mA x 2 | 156mA | [E3 1600 CPR product page](http://www.usdigital.com/products/e3) 62mA maximum no load current + 8mA x 2 maximum output current
-
-## 3.3V ##
-
-Component | Current per unit | Total Component | Value Source
-----|------|----|----
-dsPIC | | 320mA | [dsPIC33EP512MC806 datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/70616g.pdf), absolute maximum rating current from VSS
-Status LEDs | 3.3mA x 6 | 20mA | Assuming 3.3V and 1k resistor
-IMU | | 10mA | [MPU-9150 datasheet](http://dlnmh9ip6v2uc.cloudfront.net/datasheets/Sensors/IMU/PS-MPU-9150A.pdf) 3.9mA gyro + 6mA magnetometer
-IR LEDs | 10mA x 6 | 60 mA | 3.3V  and 330 ohm resistor
-**Total** | | **0.410 A** | 
+Main Board 24V to 12V Converter | 40mA / 40% | 100mA | From above
+Main Board 24V to 5V Converter | 754mA / 82% | 919mA | From above
+Secondary Board 24V to 5V Converter | 156mA / 82% | 190mA | From above
+Secondary Board 24V to 3.3V Converter | 410mA / 89% | 461mA | From above
+**Total** | | **2.130 A** | 
