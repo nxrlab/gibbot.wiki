@@ -36,3 +36,4 @@
 * Add pull up resistors to SDA and SCL, I2C communication lines for both main and secondary board
 * Move magnet power plug to opposite side of the board on secondary board
 * Move motor encoder plug to opposite side of the board on secondary board
+* Label motor inputs correctly in agreement with Maxon EC 60 Flat datasheet
