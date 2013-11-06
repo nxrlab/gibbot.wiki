@@ -86,3 +86,14 @@ Main Board 24V to 5V Converter | 754mA / 82% | 919mA | From above
 Secondary Board 24V to 5V Converter | 156mA / 82% | 190mA | From above
 Secondary Board 24V to 3.3V Converter | 410mA / 89% | 461mA | From above
 **Total** | | **2.130 A** | 
+
+# Problems #
+For an itemized list of issues with the v3 board that were fixed in the next iteration refer to the [Gibbot v4 page](https://github.com/nxrlab/gibbot/wiki/Gibbot-Board-v4).
+## Voltage Spikes ##
+We have observed inconsistent behavior from the control system when the motor is running. These effects were first observed with the I2C bus crashing when the motor is turned on. ![Test](https://raw.github.com/nxrlab/gibbot/master/Documentation/Scope%20Pictures/TEK00004.PNG)
+* Some leads left unconnected
+* Missing or incorrect labels
+* Poorly sized or improperly oriented part footprints
+* Incorrect component values
+* Addition capacitors needed 
+
