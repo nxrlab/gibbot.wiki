@@ -92,6 +92,7 @@ For an itemized list of issues with the v3 board that were fixed in the next ite
 ## Voltage Spikes ##
 We have observed inconsistent behavior from the control system when the motor is running. These effects were first observed with the I2C bus crashing when the motor is turned on. The voltage spike is correlated with the PWM signal to the motor as shown in Figure 1 below. 
 ![Test](https://raw.github.com/nxrlab/gibbot/master/Documentation/Scope%20Pictures/TEK000012.PNG)
+
 The blue line is the signal on the gate of the high side MOSFET that is being driven for the current state of the commutation sequence, it has been scaled down to 10V/division. The purple and green lines are the voltage on the 48V and 24V lines. As the image shows, there is a high amplitude voltage spike on the rising edge of the PWM signal and a slightly smaller voltage spike on the falling edge of the PWM signal. 
 
 A closeup of the voltage spikes coupled to the rising edge of the PWM signal are shown in Figure 2 below. 
