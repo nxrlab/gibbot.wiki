@@ -39,6 +39,7 @@
 * Label motor inputs correctly in agreement with Maxon EC 60 Flat datasheet
 
 # Battery Pack
+Uses 8 [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)](http://www.all-battery.com/datasheet/30072-0_datasheet.pdf)
 
 ### DC/DC Converter
 * [400 uF cap](http://www.digikey.com/product-detail/en/KHD101E107M99C0B00/565-3287-ND/2095901)
