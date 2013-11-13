@@ -38,12 +38,34 @@
 * Move motor encoder plug to opposite side of the board on secondary board
 * Label motor inputs correctly in agreement with Maxon EC 60 Flat datasheet
 
-# Battery Pack
-Uses 8 [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)](http://www.all-battery.com/datasheet/30072-0_datasheet.pdf)
+# Battery System
+Consists of 8 [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)](http://www.all-battery.com/datasheet/30072-0_datasheet.pdf) cell batteries.  These batteries have the following features
+* Standard charging method: CC/CV = 0.55 A/3.6 V
+* Max charge current = 1.5 A
+* Charge termination when current = 20 mA +/- 5 mA
+* Charging temperature of a cell is between -10 Celsius and 70 Celsius.
+
+The batteries will be divided into two 4-cell packs in series with one pack in each link. Each pack will have an [ISL94203 Cell Balancing Pack Monitor](http://www.intersil.com/content/dam/Intersil/documents/fn76/fn7626.pdf). The entire 8 cell pack will be charged using an [LTC4000 Battery Charge Controller](http://cds.linear.com/docs/en/datasheet/4000fa.pdf).
+
+##Charge Controller
+The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) is a charge controller that interfaces with a DC/DC Buck Converter to regulate the voltage input to the main board  and the charging circuit. The controller regulates the input voltage to ensure three things when the Gibbot is connected to wall power:
+ * The main board and the magnets have a high enough input voltage and current
+ * The batteries have appropriate current and voltage during the charge cycle
+ * The batteries do not charge if temperature is not in a safe range
+
+###Operation
+The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) battery charger has 4 regulation loops for
+* input current control
+* battery current control when the battery is charging and trickle charging
+* battery voltage control
+* output voltage control.
+
+Threshold values for each of these regulation loops are set by a resistor divider network. 
+####Input Current
+The input current limit is set by a sense resistor between the IN and CLN pins. The sense resistor is a 5mOhm 
 
 ### DC/DC Converter
 * [400 uF cap](http://www.digikey.com/product-detail/en/KHD101E107M99C0B00/565-3287-ND/2095901)
-
 
 ### Charging
 #### Summary
@@ -57,18 +79,7 @@ Uses 8 [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)](http://www.all
 * RNTC = 10 kOhm @ 25 degress Celcius, R3 = 10 kOhm
 * RVM1/RVM2 = 21.6320 => VM_RST = 27 V
 
-#### Detailed Design
-The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) battery charger has 4 regulation loops for
-* input current control
-* battery current control when the battery is charging and trickle charging
-* battery voltage control
-* output voltage control.
 
-These feedback loops require the selection of a resistor voltage divider circuit so that the relevant values above are not exceeded.  Unfortunately, we will need to fix these values depending on the specific batteries being charged.  The following example is based on the a 48 V battery pack composed of 15 [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)](http://www.all-battery.com/datasheet/30072-0_datasheet.pdf) cell batteries.  These batteries have the following features
-* Standard charging method: CC/CV = 0.55 A/3.6 V
-* Max charge current = 1.5 A
-* Charge termination when current = 20 mA +/- 5 mA
-* Charging temperature of a cell is between -10 Celsius and 70 Celsius.
 
 The LTC4000 references 3 voltages---VFLOAT, VOUT, and VOUT(INST_ON).  The minimum values are VOUT >= 1.05*VFLOAT and VOUT(INST_ON) >= 0.86*VFLOAT.  VOUT and VOUT(INST_ON) are not independent, VOUT = 1.225*VOUT(INST_ON).  For a battery pack that is 48 V under load and 54 V when fully charged, we will use 
 * VFLOAT = 54 V (15 cells * 3.6 V)
