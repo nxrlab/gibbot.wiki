@@ -33,7 +33,7 @@ The battery voltage loop monitors the voltage applied across the batteries. Afte
 
 For 18650 LiFePO4 batteries the voltage float level is 3.6 times the number of cells in series. The float voltage limit is set by a resistor divider from BAT to FBG with the junction connected to BFB. R_BFB2, the resistor between FBG and BFB, will have the datasheet recommended value of 133k. The value of R_BFB1 is set using the formula R_BFB1 = ((V_FLOAT/1.135) - 1)*133kOhm
 
-# cells | V_FLOAT | R_BFB1
+ cells | V_FLOAT | R_BFB1
 ---|------|----
  1  |  3.6 | 289k
  2  |  7.2 | 711k
