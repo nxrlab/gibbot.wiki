@@ -29,4 +29,4 @@ The charge current limit is set by a sense resistor between the CSP and CSN pins
 A 10nF filter capacitor can also be placed between IBMON and GND although it should be further explored whether this will adversely effect the charge current regulation loop stability. The voltage drop across the current sensor can also be read as an output on the IBMON pin. This feature may be used in later iterations. 
 
 ####Battery Voltage
-The battery voltage loop 
+The battery voltage loop monitors the voltage applied across the batteries. After the constant current phase of charging has charged the batteries up to 
