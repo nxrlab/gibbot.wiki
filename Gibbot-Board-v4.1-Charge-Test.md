@@ -29,4 +29,19 @@ The charge current limit is set by a sense resistor between the CSP and CSN pins
 A 10nF filter capacitor can also be placed between IBMON and GND although it should be further explored whether this will adversely effect the charge current regulation loop stability. The voltage drop across the current sensor can also be read as an output on the IBMON pin. This feature may be used in later iterations. 
 
 ####Battery Voltage
-The battery voltage loop monitors the voltage applied across the batteries. After the constant current phase of charging has charged the batteries up to 
+The battery voltage loop monitors the voltage applied across the batteries. After the constant current phase of charging has charged the batteries up to the charge voltage of 3.6V per cell the charging will move into constant voltage mode and the voltage loop will take control of the voltage level on the DC/DC converter. 
+
+For 18650 LiFePO4 batteries the voltage float level is 3.6 times the number of cells in series. The float voltage limit is set by a resistor divider from BAT to FBG with the junction connected to BFB. R_BFB2, the resistor between FBG and BFB, will have the datasheet recommended value of 133k. The value of R_BFB1 is set using the formula R_BFB1 = ((V_FLOAT/1.135) - 1)*133kOhm
+
+# cells | V_FLOAT | R_BFB1
+---|------|----
+ 1  |  3.6 | 289k
+ 2  |  7.2 | 711k
+ 3  | 10.8 | 1.13M
+ 4  | 14.4 | 1.55M
+ 5  | 18.0 | 1.98M
+ 6  | 21.6 | 2.40M
+ 7  | 25.2 | 2.82M
+ 8  | 28.8 | 3.24M
+ 9  | 32.4 | 3.66M
+ 10 | 36.0 | 4.09M
