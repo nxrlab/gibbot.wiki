@@ -15,8 +15,18 @@ The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) battery charge
 
 Threshold values for each of these regulation loops are set by a resistor divider network. 
 ####Input Current
-The input current regulation loop ensures that battery charger current plus the main board load current does not exceed a given value. During normal operation the charge circuit will draw 1.5A and 0.75A. Because we do not have any components in our circuitry that would be damaged with an input current drawn near this level the input current threshold will be set at 5A, well above the desired current level. 
+The input current regulation loop ensures that battery charger current plus the main board load current does not exceed a given value. During normal operation the charge circuit will draw 1.5A and 0.75A. Because we do not have any components in our circuitry that would be damaged with an input current near this level the input current threshold will be set at 5A, well above the desired current level. 
+
 The input current limit is set by a sense resistor between the IN and CLN pins and a resistor between pin IL and GND. For this board the sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/LOB1R005FLF/989-1102-1-ND/2407922). A maximum input current of 5A is then set using a 10k resistor between pin IL and GND according to the formula R_IL = (I_LIM * R_IS) / 2.5uA = (5A * 5mOhm) / 2.5 uA.
-The datasheet recommends a 10nF capacitor between IIMON and GND although it should be further explored whether this will adversely effect loop stability. The voltage drop across the current sensor can also be read as an output on the IIMON pin. This feature may be used in later iterations. 
+
+The datasheet recommends a 10nF filter capacitor between IIMON and GND although it should be further explored whether this will adversely effect loop stability. The voltage drop across the current sensor can also be read as an output on the IIMON pin. This feature may be used in later iterations. 
 
 ####Charge Current
+The charge current loop monitors the current flowing into the batteries. During the constant current phase of charging this regulation loop will control the voltage level on the DC/DC converter. 
+
+The charge current limit is set by a sense resistor between the CSP and CSN pins and a resistor between pin CL and GND. The sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/LOB1R005FLF/989-1102-1-ND/2407922). A maximum charge current of 1.5A is then set using a 3k resistor between pin IL and GND according to the formula R_CL = (I_CLIM * R_CS) / 2.5uA = (1.5A * 5mOhm) / 2.5 uA. 
+
+A 10nF filter capacitor can also be placed between IBMON and GND although it should be further explored whether this will adversely effect the charge current regulation loop stability. The voltage drop across the current sensor can also be read as an output on the IBMON pin. This feature may be used in later iterations. 
+
+####Battery Voltage
+The battery voltage loop 
