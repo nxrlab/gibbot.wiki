@@ -1,0 +1,24 @@
+Because of the complexity of the battery charger and management circuit the design is being implemented iteratively. The first stage of the design is to build a battery charger circuit that is flexible to be able to charge from 1 to 8 Li-ion cells in series. To accomplish this goal the majority of the components used will be through hole components. 
+
+#Design
+The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) is a charge controller that interfaces with a DC/DC Buck Converter to regulate the voltage input to the main board  and the charging circuit. The controller regulates the input voltage to ensure three things when the Gibbot is connected to wall power:
+ * The main board and the magnets have a high enough input voltage and current
+ * The batteries have appropriate current and voltage during the charge cycle
+ * The batteries do not charge if temperature is not in a safe range
+
+###Operation
+The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) battery charger has 4 regulation loops for
+* input current control
+* battery current control when the battery is charging and trickle charging
+* battery voltage control
+* output voltage control.
+
+Threshold values for each of these regulation loops are set by a resistor divider network. 
+####Input Current
+The input current limit is set by a sense resistor between the IN and CLN pins. For this board the sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/LOB1R005FLF/989-1102-1-ND/2407922). A maximum input current of 5A is then set using a 10k resistor between pin IL and GND according to the formula R_IL = (I_LIM * R_IS) / 2.5uA = (5A * 5mOhm) / 2.5 uA.
+The datasheet recommends a 10nF capacitor between IIMON and GND although it should be further explored whether this will adversely effect loop stability. The voltage drop across the current sensor can also be read as an output on the IIMON pin. This feature may be used in later iterations. 
+
+
+
+
+http://www.digikey.com/product-detail/en/LOB1R005FLF/989-1102-1-ND/2407922
