@@ -69,7 +69,7 @@ If the input voltage falls below a threshold where it can no longer power the ma
 
 ###MOSFETs
 Two P-Channel MOSFETs control the flow of current from the input and to the batteries. A MOSFET at IGATE controls the flow of current from the input power source. The MOSFET is between IID and CSP.
-![equation](http://latex.codecogs.com/gif.latex?1%2Bsin%28mc%5E2%29%0D%0A)
+![equation](http://latex.codecogs.com/gif.latex?1%2BSin%28mc%5E2%29)
 ####Temperature Monitor
 The battery datasheet gives a charging operation range from -10C - 70C. The resistor is connected from NTC to GND. Using a [5% 10k NTC thermister from Vishay](http://www.digikey.com/product-detail/en/NTCLE100E3103JT2/BC2396TR-ND/2230724) the resistance value at -10C is 55k and at 70C is 1.75k. A 1% resistor R1 in series with the NTC thermister reduces the effect of the change in resistance and a 1% resistor R2 between BIAS and NTC completes the resistor divider. According to the datasheet R2 = ((R_NTC cold) - (R_NTC hot))/2.461 = (55k - 1.75k)/2.461 = 21.6k. R1 = 0.219*(R_NTC cold) – 1.219*(R_NTC hot) = 0.219*55k - 1.219*1.75k = 9.91k. 
 
