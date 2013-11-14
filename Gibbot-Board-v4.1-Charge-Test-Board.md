@@ -1,4 +1,7 @@
-Because of the complexity of the battery charger and management circuit the design is being implemented iteratively. The first stage of the design is to build a battery charger circuit that is flexible to be able to charge from 1 to 8 Li-ion cells in series. To accomplish this goal the majority of the components used will be through hole components. 
+Because of the complexity of the battery charger and management circuit the design is being implemented iteratively. The first stage of the design is to build a battery charger circuit that is flexible to be able to charge from 1 to 8 Li-ion cells in series. To accomplish this goal the majority of the components used will be through-hole components. 
+
+##Input Buck Converter
+
 
 ##Design
 The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) is a charge controller that interfaces with a DC/DC Buck Converter to regulate the voltage input to the main board  and the charging circuit. The controller regulates the input voltage to ensure three things when the Gibbot is connected to wall power:
