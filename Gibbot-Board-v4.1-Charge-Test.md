@@ -6,7 +6,7 @@ The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) is a charge co
  * The batteries have appropriate current and voltage during the charge cycle
  * The batteries do not charge if temperature is not in a safe range
 
-###Operation
+##Operation
 The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) battery charger has 4 regulation loops for
 * input current control
 * battery current control when the battery is charging and trickle charging
@@ -73,3 +73,5 @@ The battery datasheet gives a charging operation range from -10C - 70C. The resi
 ####Charge Termination
 The charger is set to finish charging when, in constant voltage mode, the charge current drops below the C/X value. This is setup by tying TMR to BIAS to disable the timer functionality. To set the charge termination value to 0.5A with a resistor between CX and GND. The value of the resistor is calculated using the following formula using R_CS = 5mOhm from above.
 R_CX = ((I_CX * R_CS) + 0.5mV)/0.25 uA = ((0.5A * 5mOhm) + 0.5mV) / 0.25uA = 12k
+
+##Buck Converter
