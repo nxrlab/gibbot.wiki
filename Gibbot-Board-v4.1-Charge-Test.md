@@ -51,15 +51,15 @@ When the battery is not charging the output voltage loop controls the voltage fr
 
 The output voltage limit is set by a resistor divider from CSP to FBG with the junction connected to OFB. R_OFB2, the resistor between FBG and OFB, will have the datasheet recommended value of 127k. The value of R_BFB1 is set using the formula R_BFB1 = ((V_FLOAT/1.135) - 1)*133kOhm
 
- cells | V_FLOAT | R_BFB1
+ cells | V_FLOAT | R_OFB1
 ---|------|----
- 1  |  3.6 | 289k
- 2  |  7.2 | 711k
- 3  | 10.8 | 1.13M
- 4  | 14.4 | 1.55M
- 5  | 18.0 | 1.98M
- 6  | 21.6 | 2.40M
- 7  | 25.2 | 2.82M
- 8  | 28.8 | 3.24M
- 9  | 32.4 | 3.66M
- 10 | 36.0 | 4.09M
+ 1  |  3.8 | 275k
+ 2  |  7.6 | 677k
+ 3  | 11.3 | 1.08M
+ 4  | 15.1 | 1.48M
+ 5  | 18.9 | 1.88M
+ 6  | 22.7 | 2.29M
+ 7  | 26.5 | 2.69M
+ 8  | 30.2 | 3.09M
+ 9  | 34.0 | 3.49M
+ 10 | 37.8 | 3.90M
