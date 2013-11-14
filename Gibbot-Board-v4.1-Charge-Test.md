@@ -65,4 +65,8 @@ The output voltage limit is set by a resistor divider from CSP to FBG with the j
  10 | 37.8 | 3.90M
 
 ####Temperature Monitor
-The battery datasheet gives a charging operation range from -10C - 70C. The resistor is connected from NTC to GND. Using a [5% 10k NTC thermister from Vishay](http://www.digikey.com/product-detail/en/NTCLE100E3103JT2/BC2396TR-ND/2230724) the resistance value at -10C is 55k and at 70C is 1.75k. A 1% resistor between BIAS and NTC forms the resistor divider. The R = 1.857*R_hot = 1.857*1.75k = 3.25k. At this value the cold threshold would be 
+The battery datasheet gives a charging operation range from -10C - 70C. The resistor is connected from NTC to GND. Using a [5% 10k NTC thermister from Vishay](http://www.digikey.com/product-detail/en/NTCLE100E3103JT2/BC2396TR-ND/2230724) the resistance value at -10C is 55k and at 70C is 1.75k. A 1% resistor R1 in series with the NTC thermister reduces the effect of the change in resistance and a 1% resistor R2 between BIAS and NTC completes the resistor divider. According to the datasheet R2 = ((R_NTC cold) - (R_NTC hot))/2.461 = (55k - 1.75k)/2.461 = 21.6k. R1 = 0.219*(R_NTC cold) – 1.219*(R_NTC hot) = 0.219*55k - 1.219*1.75k = 9.91k. 
+
+####Charge Termination
+The charger is set to finish charging when, in constant voltage mode, the charge current drops below the C/X value. This is setup by tying TMR to BIAS to disable the timer functionality. To set the charge termination value to 0.5A with a resistor between CX and GND. The value of the resistor is calculated using the following formula using R_CS = 5mOhm from above.
+R_CX = ((I_CX * R_CS) + 0.5mV)/0.25 uA = ((0.5A * 5mOhm) + 0.5mV) / 0.25uA = 12k
