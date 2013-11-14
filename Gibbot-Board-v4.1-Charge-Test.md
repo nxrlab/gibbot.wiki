@@ -70,10 +70,10 @@ If the input voltage falls below a threshold where it can no longer power the ma
 ####MOSFETs
 Two P-Channel MOSFETs control the flow of current from the input and to the batteries. A MOSFET between IID and CSP controls the flow of power from the input source. A MOSFET between CSN and BAT controls the power flowing in and out of the batteries. 
 
-#####Input Power Control
+*Input Power Control*
 The maximum voltage across the IGATE MOSFET is 10*3.6*1.05 = 37.8V. 
 
-#####Battery Power Control
+*Battery Power Control*
 
 ![equation](http://latex.codecogs.com/gif.latex?1%2BSin%28mc%5E2%29)
 
