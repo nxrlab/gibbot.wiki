@@ -98,6 +98,7 @@ The blue line is the signal on the gate of the high side MOSFET that is being dr
 
 A closeup of the voltage spikes coupled to the rising edge of the PWM signal are shown in Figure 2 below. 
 ![Test](https://raw.github.com/nxrlab/gibbot/master/Documentation/Scope%20Pictures/TEK00005.PNG)
+
 The purple line is 48V, the green line is 24, yellow is 12V and blue is 5V. All voltages are scaled to 5V/division and vertically offset so that their average value is centered at 0. The plot shows that the maximum peak to peak voltage spike on the 48V line is 16V. The peak to peak voltage on the 24V line is 8V. 
 
 Figure 3 below shows a closeup of the spikes coupled to the falling edge of the PWM signal. 
