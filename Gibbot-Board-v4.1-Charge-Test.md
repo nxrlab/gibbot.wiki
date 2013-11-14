@@ -17,18 +17,22 @@ Threshold values for each of these regulation loops are set by a resistor divide
 ####Input Current
 The input current regulation loop ensures that battery charger current plus the main board load current do not exceed a given value. During normal operation the charge circuit will draw 4A and the load will draw 1A max. The input current limit is set to 5A. 
 
-The input current limit is set by a sense resistor between the IN and CLN pins and a resistor between pin IL and GND. For this board the sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/LOB1R005FLF/989-1102-1-ND/2407922). A maximum input current of 5A is then set using a 10k resistor between pin IL and GND according to the formula R_IL = (I_LIM * R_IS) / 2.5uA = (5A * 5mOhm) / 2.5 uA.
+The input current limit is set by a sense resistor between the IN and CLN pins and a resistor between pin IL and GND. For this board the sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/LOB1R005FLF/989-1102-1-ND/2407922). A maximum input current of 5A is then set using a 10k resistor between pin IL and GND according to the formula R_IL = (I_LIM * R_IS) / 2.5uA = (5A * 5mOhm) / 2.5 uA = 10k.
 
 The datasheet recommends a 10nF filter capacitor between IIMON and GND although it should be further explored whether this will adversely effect loop stability. The voltage drop across the current sensor can also be read as an output on the IIMON pin. This feature may be used in later iterations. 
 
 ####Charge Current
 The charge current loop monitors the current flowing into the batteries. During the constant current phase of charging this regulation loop will control the voltage level on the DC/DC converter. 
 
-The charge current limit is set by a sense resistor between the CSP and CSN pins and a resistor between pin CL and GND. The sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/LOB1R005FLF/989-1102-1-ND/2407922). A maximum charge current of 4A is then set using a 8k resistor between pin IL and GND according to the formula R_CL = (I_CLIM * R_CS) / 2.5uA = (4A * 5mOhm) / 2.5 uA = 8k. 
+The charge current limit is set by a sense resistor between the CSP and CSN pins and a resistor between pin CL and GND. The sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/LOB1R005FLF/989-1102-1-ND/2407922). A maximum charge current of 4A is then set using a 8k resistor between pin CL and GND according to the formula R_CL = (I_CLIM * R_CS) / 2.5uA = (4A * 5mOhm) / 2.5 uA = 8k. 
 
 A 10nF filter capacitor can also be placed between IBMON and GND although it should be further explored whether this will adversely effect the charge current regulation loop stability. The voltage drop across the current sensor can also be read as an output on the IBMON pin. This feature may be used in later iterations. 
 
-####Battery Voltage
+####Charge Termination
+The charger is set to finish charging when, in constant voltage mode, the charge current drops below the C/X value. This is setup by tying TMR to BIAS to disable the timer functionality. To set the charge termination value to 0.1A with a resistor between CX and GND. The value of the resistor is calculated using the following formula using R_CS = 5mOhm from above.
+R_CX = ((I_CX * R_CS) + 0.5mV)/0.25 uA = ((0.1A * 5mOhm) + 0.5mV) / 0.25uA = 4k
+
+####Charge Voltage
 The battery voltage loop monitors the voltage applied across the batteries. After the constant current phase of charging has charged the batteries up to the charge voltage of 3.6V per cell the charging will move into constant voltage mode and the voltage loop will take control of the voltage level on the DC/DC converter. 
 
 For 18650 LiFePO4 batteries the voltage float level is 3.6 times the number of cells in series. The float voltage limit is set by a resistor divider from BAT to FBG with the junction connected to BFB. R_BFB2, the resistor between FBG and BFB, will have the datasheet recommended value of 133k. The value of R_BFB1 is set using the formula R_BFB1 = ((V_FLOAT/1.135) - 1)*133kOhm
@@ -85,8 +89,6 @@ The parameters defining the MOSFET choice are:
 ####Temperature Monitor
 The battery datasheet gives a charging operation range from -10C - 70C. The resistor is connected from NTC to GND. Using a [5% 10k NTC thermister from Vishay](http://www.digikey.com/product-detail/en/NTCLE100E3103JT2/BC2396TR-ND/2230724) the resistance value at -10C is 55k and at 70C is 1.75k. A 1% resistor R1 in series with the NTC thermister reduces the effect of the change in resistance and a 1% resistor R2 between BIAS and NTC completes the resistor divider. According to the datasheet R2 = ((R_NTC cold) - (R_NTC hot))/2.461 = (55k - 1.75k)/2.461 = 21.6k. R1 = 0.219*(R_NTC cold) – 1.219*(R_NTC hot) = 0.219*55k - 1.219*1.75k = 9.91k. 
 
-####Charge Termination
-The charger is set to finish charging when, in constant voltage mode, the charge current drops below the C/X value. This is setup by tying TMR to BIAS to disable the timer functionality. To set the charge termination value to 0.5A with a resistor between CX and GND. The value of the resistor is calculated using the following formula using R_CS = 5mOhm from above.
-R_CX = ((I_CX * R_CS) + 0.5mV)/0.25 uA = ((0.5A * 5mOhm) + 0.5mV) / 0.25uA = 12k
+
 
 ###Buck Converter
