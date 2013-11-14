@@ -63,3 +63,6 @@ The output voltage limit is set by a resistor divider from CSP to FBG with the j
  8  | 30.2 | 3.09M
  9  | 34.0 | 3.49M
  10 | 37.8 | 3.90M
+
+####Temperature Monitor
+The battery datasheet gives a charging operation range from -10C - 70C. The resistor is connected from NTC to GND. Using a [5% 10k NTC thermister from Vishay](http://www.digikey.com/product-detail/en/NTCLE100E3103JT2/BC2396TR-ND/2230724) the resistance value at -10C is 55k and at 70C is 1.75k. A 1% resistor between BIAS and NTC forms the resistor divider. The R = 1.857*R_hot = 1.857*1.75k = 3.25k. At this value the cold threshold would be 
