@@ -67,13 +67,13 @@ The output voltage limit is set by a resistor divider from CSP to FBG with the j
 ####Input Voltage
 If the input voltage falls below a threshold where it can no longer power the main board and the charge circuit the controller disables the DC/DC buck converter. The voltage is set by a voltage divider from the input voltage source to GND with VM connected at the junction. The value of R2, the resistor from VM to GND is set to 100k according to the datasheet. R1, the resistor from the input voltage source to VM, will be set so that the voltage input required is equal to V_OUT plus the minimimum voltage drop from the DC/DC buck converter. 
 
-###MOSFETs
+####MOSFETs
 Two P-Channel MOSFETs control the flow of current from the input and to the batteries. A MOSFET between IID and CSP controls the flow of power from the input source. A MOSFET between CSN and BAT controls the power flowing in and out of the batteries. 
 
-####Input Power Control
+#####Input Power Control
 The maximum voltage across the IGATE MOSFET is 10*3.6*1.05 = 37.8V. 
 
-####Battery Power Control
+#####Battery Power Control
 
 ![equation](http://latex.codecogs.com/gif.latex?1%2BSin%28mc%5E2%29)
 
