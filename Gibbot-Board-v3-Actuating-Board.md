@@ -102,6 +102,7 @@ The purple line is 48V, the green line is 24, yellow is 12V and blue is 5V. All 
 
 Figure 3 below shows a closeup of the spikes coupled to the falling edge of the PWM signal. 
 ![Test](https://raw.github.com/nxrlab/gibbot/master/Documentation/Scope%20Pictures/TEK00007.PNG)
+
 The amplitude of the voltage spikes is much lower on the falling edge. 
 
 
