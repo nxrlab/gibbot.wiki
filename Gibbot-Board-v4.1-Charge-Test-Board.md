@@ -1,9 +1,6 @@
 Because of the complexity of the battery charger and management circuit the design is being implemented iteratively. The first stage of the design is to build a battery charger circuit that is flexible to be able to charge from 1 to 8 Li-ion cells in series. To accomplish this goal the majority of the components used will be through-hole components. 
 
-##Input Buck Converter
-
-
-##Design
+##Controller 
 The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) is a charge controller that interfaces with a DC/DC Buck Converter to regulate the voltage input to the main board  and the charging circuit. The controller regulates the input voltage to ensure three things when the Gibbot is connected to wall power:
  * The main board and the magnets have a high enough input voltage and current
  * The batteries have appropriate current and voltage during the charge cycle
@@ -92,4 +89,6 @@ The battery datasheet gives a charging operation range from -10C - 70C. The resi
 The charger is set to finish charging when, in constant voltage mode, the charge current drops below the C/X value. This is setup by tying TMR to BIAS to disable the timer functionality. To set the charge termination value to 0.5A with a resistor between CX and GND. The value of the resistor is calculated using the following formula using R_CS = 5mOhm from above.
 R_CX = ((I_CX * R_CS) + 0.5mV)/0.25 uA = ((0.5A * 5mOhm) + 0.5mV) / 0.25uA = 12k
 
-###Buck Converter
+##Input Buck Converter
+The input DC/DC buck converter uses the LT1074 from the [Gibbot v3](https://github.com/nxrlab/gibbot/wiki/Gibbot-Board-v3-Actuating-Board) board. 
+* Output catch diode - B260
