@@ -90,5 +90,8 @@ The charger is set to finish charging when, in constant voltage mode, the charge
 R_CX = ((I_CX * R_CS) + 0.5mV)/0.25 uA = ((0.5A * 5mOhm) + 0.5mV) / 0.25uA = 12k
 
 ##Input Buck Converter
-The input DC/DC buck converter uses the LT1074 from the [Gibbot v3](https://github.com/nxrlab/gibbot/wiki/Gibbot-Board-v3-Actuating-Board) board. 
+The input DC/DC buck converter uses the LT1074 from the [Gibbot v3](https://github.com/nxrlab/gibbot/wiki/Gibbot-Board-v3-Actuating-Board) board. The specs for the buck converter circuit are: 
+ * Max input voltage: 42V
+ * Max throughput current: 5A
+ * Output voltage range: 
 * Output catch diode - B260
