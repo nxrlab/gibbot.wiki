@@ -91,7 +91,12 @@ R_CX = ((I_CX * R_CS) + 0.5mV)/0.25 uA = ((0.5A * 5mOhm) + 0.5mV) / 0.25uA = 12k
 
 ##Input Buck Converter
 The input DC/DC buck converter uses the LT1074 from the [Gibbot v3](https://github.com/nxrlab/gibbot/wiki/Gibbot-Board-v3-Actuating-Board) board. The specs for the buck converter circuit are: 
- * Max input voltage: 42V
+ * Max input voltage: 43V
  * Max throughput current: 5A
- * Output voltage range: 
+ * Output voltage range: 3.8V - 37.8
+
+The minimum input voltage provided to the buck converter to produce a certain voltage for the battery charger is given by: 
+![V_IN = (V_OUT - V_f)/(DC_MAX) + V_SW](http://latex.codecogs.com/png.latex?\mathrm{V_{IN}&space;=&space;\frac{V_{OUT}&space;-&space;V_{f}&space;}{DC_{MAX}}&plus;V_{SW}}) 
+
+### Component Selection
 * Output catch diode - B260
