@@ -17,7 +17,7 @@ Threshold values for each of these regulation loops are set by a resistor divide
 ####Input Current
 The input current regulation loop ensures that battery charger current plus the main board load current do not exceed a given value. During normal operation the charge circuit will draw 4A and the load will draw 1A max. The input current limit is set to 5A. 
 
-The input current limit is set by a sense resistor between the IN and CLN pins and a resistor between pin IL and GND. For this board the sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/LOB1R005FLF/989-1102-1-ND/2407922). A maximum input current of 5A is then set using a 10k resistor between pin IL and GND according to the formula below from the Input Current Limit Setting and Monitoring section on page 16 of the [datasheet](http://cds.linear.com/docs/en/datasheet/4000fb.pdf)
+The input current limit is set by a sense resistor between the IN and CLN pins and a resistor between pin IL and GND. For this board the sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/LOB1R005FLF/989-1102-1-ND/2407922). A maximum input current of 5A is then set using a 10k resistor between pin IL and GND according to the formula below from the Input Current Limit Setting and Monitoring section on page 16 of the datasheet
 
 ![R_IL = (I_LIM * R_IS) / 2.5uA = (5A * 5mOhm) / 2.5 uA = 10k](http://latex.codecogs.com/png.latex?%5Cmathrm%7BR_%7BIL%7D%20%3D%20%5Cfrac%7BI_%7BLIM%7D%20%5Ccdot%20R_%7BIS%7D%7D%7B2.5uA%7D%7D%20%3D%20%5Cfrac%7B5A%5Ccdot5mOhm%7D%7B2.56uA%7D%3D10k).
 
@@ -26,7 +26,8 @@ The datasheet recommends a 10nF filter capacitor between IIMON and GND although 
 ####Charge Current
 The charge current loop monitors the current flowing into the batteries. During the constant current phase of charging this regulation loop will control the voltage level on the DC/DC converter. 
 
-The charge current limit is set by a sense resistor between the CSP and CSN pins and a resistor between pin CL and GND. The sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/LOB1R005FLF/989-1102-1-ND/2407922). A maximum charge current of 4A is then set using a 8k resistor between pin IL and GND according to the formula R_CL = (I_CLIM * R_CS) / 2.5uA = (4A * 5mOhm) / 2.5 uA = 8k. 
+The charge current limit is set by a sense resistor between the CSP and CSN pins and a resistor between pin CL and GND. The sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/LOB1R005FLF/989-1102-1-ND/2407922). A maximum charge current of 4A is then set using a 8k resistor between pin IL and GND according to the formula 
+![R_CL = (I_CLIM * R_CS) / 2.5uA = (4A * 5mOhm) / 2.5 uA = 8k](http://latex.codecogs.com/gif.latex?%5Cmathrm%7BR_%7BCL%7D%20%3D%20%5Cfrac%7BI_%7BCLIM%7D%20%5Ccdot%20R_%7BCS%7D%7D%7B2.5uA%7D%7D%20%3D%20%5Cfrac%7B4A%5Ccdot5mOhm%7D%7B2.5uA%7D%3D8k)
 
 A 10nF filter capacitor can also be placed between IBMON and GND although it should be further explored whether this will adversely effect the charge current regulation loop stability. The voltage drop across the current sensor can also be read as an output on the IBMON pin. This feature may be used in later iterations. 
 
