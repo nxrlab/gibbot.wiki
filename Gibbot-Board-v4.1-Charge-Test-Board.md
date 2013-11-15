@@ -96,7 +96,7 @@ The input DC/DC buck converter uses the LT1074 from the [Gibbot v3](https://gith
  * Output voltage range: 3.8V - 37.8
 
 The minimum input voltage provided to the buck converter to produce a certain voltage for the battery charger is given by: 
-![V_IN = (V_OUT - V_f)/(DC_MAX) + V_SW](http://latex.codecogs.com/png.latex?\mathrm{V_{IN}&space;=&space;\frac{V_{OUT}&space;-&space;V_{f}&space;}{DC_{MAX}}&plus;V_{SW}}) 
+![V_IN = (V_OUT - V_f)/(DC_MAX) + V_SW](http://latex.codecogs.com/png.latex?%5Cmathrm%7BV_%7BIN%7D%3D%5Cfrac%7BV_%7BOUT%7D%20-%20V_%7Bf%7D%20%7D%7BDC_%7BMAX%7D%7D&plus;V_%7BSW%7D%7D) 
 
 ### Component Selection
 * Output catch diode - B260
