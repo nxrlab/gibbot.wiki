@@ -103,3 +103,8 @@ The minimum input voltage provided to the buck converter to produce a certain vo
 
 ### Component Selection
 * Output catch diode - B260
+
+
+####Equations used 
+For http://www.codecogs.com/latex/eqneditor.php
+\mathrm{R_{IL} = \frac{I_{LIM} \cdot R_{IS}}{2.5uA}} = \frac{5A\cdot5mOhm}{2.56uA}=10k
