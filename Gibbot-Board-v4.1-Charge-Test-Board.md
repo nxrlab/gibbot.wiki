@@ -112,7 +112,7 @@ The minimum input voltage provided to the buck converter to produce a certain vo
 * Diode rated current should be 1.5 to 2 times output current according to Output Catch Diode section on page 19 of the LT1074 Design Manual. The output current value used for this calculation will be the 5A continuous current needed for charging. 
 
 **Power Dissipation**
-At 5A, assuming a diode forward voltage drop of 0.5V, the continuous power dissipation is 2.5W. Assuming a thermal coefficient from the junction to the case (![R_(theta)JC](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BR_%7B%5CTheta%7D_%7BJC%7D%7D) of 2 °C/W 
+At 5A, assuming a diode forward voltage drop of 0.5V, the continuous power dissipation is 2.5W. Assuming a thermal coefficient from the junction to the case (![R_(theta)JC](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BR_%7B%5CTheta%7D_%7BJC%7D%7D)) of 2 °C/W 
 
 ![T=R_(theta)JC*P](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BT%3DR_%7B%5CTheta%7D_%7BJC%7D%5Ccdot%20P%7D)
 
