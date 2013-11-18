@@ -109,7 +109,7 @@ The minimum input voltage provided to the buck converter to produce a certain vo
 
 ####Input Capacitor
 According to the LT1074 Design Manual, the RMS current through the capacitor can be calculated as follows:
-![I_{AC,RMS} = I_{OUT}\sqrt{\frac{V_{OUT}(V_{IN}-V_{OUT})}{(V_{IN})^{2}}}](http://latex.codecogs.com/gif.latex?I_%7BAC%2CRMS%7D%20%3D%20I_%7BOUT%7D%5Csqrt%7B%5Cfrac%7BV_%7BOUT%7D%28V_%7BIN%7D-)
+![I_{AC,RMS} = I_{OUT}\sqrt{\frac{V_{OUT}(V_{IN}-V_{OUT})}{(V_{IN})^{2}}}](http://latex.codecogs.com/gif.latex?I_%7BAC%2CRMS%7D%20%3D%20I_%7BOUT%7D%5Csqrt%7B%5Cfrac%7BV_%7BOUT%7D%28V_%7BIN%7D)
 
 ####Output catch diode 
 * Maximum reverse voltage must  be >= Vin Max
