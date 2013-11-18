@@ -114,7 +114,7 @@ According to the LT1074 Design Manual, the RMS current through the capacitor can
 In the case where Vin = 2*Vout the RMS current rating of the capacitor must be greater than the output current (5A). The capacitor maximum rated voltage must be higher than the maximum input voltage (43V).
 
 **Power Dissipation**
-Power dissipation in the capacitor will be Ripple Current)![](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20P%20%3D%20%28I_%7BAC%2CRMS%7D%29%5E2%20%5Ccdot%20ESR)
+Power dissipation in the capacitor will be ![](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20P%20%3D%20%28I_%7BAC%2CRMS%7D%29%5E2%20%5Ccdot%20ESR)
 
 ####Output catch diode 
 * Maximum reverse voltage must  be >= Vin Max
