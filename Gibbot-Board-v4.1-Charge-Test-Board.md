@@ -102,23 +102,32 @@ The input DC/DC buck converter uses the LT1074 from the [Gibbot v3](https://gith
 The minimum input voltage provided to the buck converter to produce a certain voltage for the battery charger is given the following equation derived from equation 1 in the [LT1074 Design Manual](http://cds.linear.com/docs/en/application-note/an44fa.pdf): 
 
 ![V_IN = (V_OUT - V_f)/(DC_MAX) + V_SW](http://latex.codecogs.com/png.latex?%5Cmathrm%7BV_%7BIN%7D%3D%5Cfrac%7BV_%7BOUT%7D%20-%20V_%7Bf%7D%20%7D%7BDC_%7BMAX%7D%7D&plus;V_%7BSW%7D%7D) where 
- * ![V_f](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7Bf%7D) = Diode forward voltage, 0.7V for B560 
+ * ![V_f](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7Bf%7D) = Diode forward voltage, 0.5V for PDS760
  * ![V_SW](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7BSW%7D) ~= 2V
 
 ### Component Selection
 
+####Input Capacitor
+According to the LT1074 Design Manual, the RMS current through the capacitor can be calculated as follows:
+![I_{AC,RMS} = I_{OUT}\sqrt{\frac{V_{OUT}(V_{IN}-V_{OUT})}{(V_{IN})^{2}}}](http://latex.codecogs.com/gif.latex?I_%7BAC%2CRMS%7D%20%3D%20I_%7BOUT%7D%5Csqrt%7B%5Cfrac%7BV_%7BOUT%7D%28V_%7BIN%7D-)
+
 ####Output catch diode 
 * Maximum reverse voltage must  be >= Vin Max
-* Diode rated current should be 1.5 to 2 times output current according to Output Catch Diode section on page 19 of the LT1074 Design Manual. The output current value used for this calculation will be the 5A continuous current needed for charging. 
+* Diode rated current should be 1.5 to 2 times output current according to Output Catch Diode section on page 19 of the LT1074 Design Manual. The output current value used for this calculation is the 5A continuous current needed for charging. 
+
+We will use [PDS760](http://www.diodes.com/datasheets/ds30477.pdf) based on the following specs:
+* DC reverse voltage = 60V
+* Maximum Rated Current = 7A
+* Forward voltage at 5A ~= .5V
 
 **Power Dissipation**
 At 5A, assuming a diode forward voltage drop of 0.5V, the continuous power dissipation is 2.5W. Assuming a thermal coefficient from the junction to the case (![R_(theta)JC](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BR_%7B%5CTheta%7D_%7BJC%7D%7D)) of 2 °C/W 
 
 ![T=R_(theta)JC*P](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BT%3DR_%7B%5CTheta%7D_%7BJC%7D%5Ccdot%20P%7D)
 
-(![T = 2.5*2](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BT%3D2%20%5Cfrac%7B%5Ccirc%20C%7D%7BW%7D%5Ccdot%202.5%20W%7D)
+![T = 2.5*2](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BT%3D2%20%5Cfrac%7B%5Ccirc%20C%7D%7BW%7D%5Ccdot%202.5%20W%7D)
 
-the temperature difference between the junction and the case will be about 5°C. The thermal coefficient from the junction to ambient air is not given.  Heat sinking will probably be necessary.
+the temperature difference between the junction and the case will be about 5°C. The thermal coefficient from the junction to ambient air is not given.  However, current will only be applied with a duty cycle of (Vin-Vout)/Vin. Heat sinking will probably be necessary.
 
 ####Equations used 
 For http://www.codecogs.com/latex/eqneditor.php
