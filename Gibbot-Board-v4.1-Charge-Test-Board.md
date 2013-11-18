@@ -110,8 +110,14 @@ The minimum input voltage provided to the buck converter to produce a certain vo
 ####Output catch diode 
 * Maximum reverse voltage must  be >= Vin Max
 * Diode rated current should be 1.5 to 2 times output current according to Output Catch Diode section on page 19 of the LT1074 Design Manual. The output current value used for this calculation will be the 5A continuous current needed for charging. 
-*Power Dissipation*
-- B260
+
+**Power Dissipation**
+At 5A, assuming a diode forward voltage drop of 0.5V, the continuous power dissipation is 2.5W. Assuming a thermal coefficient from the junction to the case (![R_(theta)JC](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BR_%7B%5CTheta%7D_%7BJC%7D%7D) of 2 °C/W 
+
+![T=R_(theta)JC*P](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BT%3DR_%7B%5CTheta%7D_%7BJC%7D%5Ccdot%20P%7D)
+
+the temperature difference between the junction and the case will be about 5°C. The thermal coefficient from the junction to ambient air is not given.  Heat sinking will be necessary. 
+
 
 
 ####Equations used 
@@ -120,3 +126,5 @@ For http://www.codecogs.com/latex/eqneditor.php
 \mathrm{R_{IL} = \frac{I_{LIM} \cdot R_{IS}}{2.5uA}} = \frac{5A\cdot5mOhm}{2.56uA}=10k
 R_{CL} = \frac{I_{CLIM} \cdot R_{CS}}{2.5uA} =\frac{4A\cdot5mOhm}{2.5uA}=8k
 \mathrm{V_{IN} =\frac{ V_{OUT} - V_{f}}{DC_{MAX} }+ V_{SW}}
+\mathrm{R_{\Theta}_{JC}}
+\mathrm{T=R_{\Theta}_{JC}\cdot P}
