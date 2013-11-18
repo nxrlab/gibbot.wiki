@@ -1,7 +1,5 @@
-# Project Specs
-A battery charger capable of charging 16-cell battery pack.
-
-Sensors should detect
+*Sensors 
+Sensors should be able to detect:
 * maximum angular velocity of 9.3 rad/s
 * 25 Amps max through the motor (the chip we currently have has a pin-compatible 25 A version.)
 * 1/4 degree resolution of rotary sensors
