@@ -106,7 +106,11 @@ The minimum input voltage provided to the buck converter to produce a certain vo
  * ![V_SW](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7BSW%7D) ~= 2V
 
 ### Component Selection
-* Output catch diode - B260
+
+####Output catch diode 
+* Maximum reverse voltage must  be >= Vin Max
+* Diode rated current should be 1.5 to 2 times output current according to Output Catch Diode section on page 19 of the LT1074 Design Manual. 
+- B260
 
 
 ####Equations used 
