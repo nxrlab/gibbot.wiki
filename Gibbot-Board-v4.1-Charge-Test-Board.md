@@ -134,6 +134,13 @@ At 5A, assuming a diode forward voltage drop of 0.5V, the continuous power dissi
 
 the temperature difference between the junction and the case will be about 5°C. The thermal coefficient from the junction to ambient air is not given.  However, current will only be applied with a duty cycle of (Vin-Vout)/Vin. Heat sinking will probably be necessary.
 
+####Resistor Divider
+R2 in the resistor divider network is set to 2.21k, the value of R1 is determined from the equation below derived from equation 19 in the LT1074 Design Manual
+
+![R_1 = (V_{OUT} - V_{REF}) k\Omega](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20R_1%20%3D%20%28V_%7BOUT%7D%20-%20V_%7BREF%7D%29%20k%5COmega)
+
+![V_{OUT}](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7BOUT%7D) should be higher than the maximum ![V_{OUT}](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7BOUT%7D) required by the charge controller. 
+
 ####Equations used 
 For http://www.codecogs.com/latex/eqneditor.php
 
