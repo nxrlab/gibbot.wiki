@@ -109,7 +109,8 @@ The minimum input voltage provided to the buck converter to produce a certain vo
 
 ####Output catch diode 
 * Maximum reverse voltage must  be >= Vin Max
-* Diode rated current should be 1.5 to 2 times output current according to Output Catch Diode section on page 19 of the LT1074 Design Manual. 
+* Diode rated current should be 1.5 to 2 times output current according to Output Catch Diode section on page 19 of the LT1074 Design Manual. The output current value used for this calculation will be the 5A continuous current needed for charging. 
+*Power Dissipation*
 - B260
 
 
