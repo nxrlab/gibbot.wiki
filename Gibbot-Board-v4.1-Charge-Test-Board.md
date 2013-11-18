@@ -115,10 +115,9 @@ The minimum input voltage provided to the buck converter to produce a certain vo
 At 5A, assuming a diode forward voltage drop of 0.5V, the continuous power dissipation is 2.5W. Assuming a thermal coefficient from the junction to the case (![R_(theta)JC](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BR_%7B%5CTheta%7D_%7BJC%7D%7D)) of 2 °C/W 
 
 ![T=R_(theta)JC*P](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BT%3DR_%7B%5CTheta%7D_%7BJC%7D%5Ccdot%20P%7D)
+(![T = 2.5*2](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BT%3D2%20%5Cfrac%7B%5Ccirc%20C%7D%7BW%7D%5Ccdot%202.5%20W%7D)
 
-the temperature difference between the junction and the case will be about 5°C. The thermal coefficient from the junction to ambient air is not given.  Heat sinking will be necessary. 
-
-
+the temperature difference between the junction and the case will be about 5°C. The thermal coefficient from the junction to ambient air is not given.  Heat sinking will probably be necessary.
 
 ####Equations used 
 For http://www.codecogs.com/latex/eqneditor.php
@@ -128,3 +127,4 @@ R_{CL} = \frac{I_{CLIM} \cdot R_{CS}}{2.5uA} =\frac{4A\cdot5mOhm}{2.5uA}=8k
 \mathrm{V_{IN} =\frac{ V_{OUT} - V_{f}}{DC_{MAX} }+ V_{SW}}
 \mathrm{R_{\Theta}_{JC}}
 \mathrm{T=R_{\Theta}_{JC}\cdot P}
+\mathrm{T=2 \frac{\circ C}{W}\cdot 2.5 W}
