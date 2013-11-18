@@ -19,7 +19,7 @@ The input current regulation loop ensures that battery charger current plus the 
 
 The input current limit is set by a sense resistor between the IN and CLN pins and a resistor between pin IL and GND. For this board the sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/LOB1R005FLF/989-1102-1-ND/2407922). A maximum input current of 5A is then set using a 10k resistor between pin IL and GND according to the formula below from the Input Current Limit Setting and Monitoring section on page 16 of the datasheet
 
-![R_IL = (I_LIM * R_IS) / 2.5uA = (5A * 5mOhm) / 2.5 uA = 10k](http://latex.codecogs.com/png.latex?%5Cmathrm%7BR_%7BIL%7D%20%3D%20%5Cfrac%7BI_%7BLIM%7D%20%5Ccdot%20R_%7BIS%7D%7D%7B2.5uA%7D%7D%20%3D%20%5Cfrac%7B5A%5Ccdot5mOhm%7D%7B2.56uA%7D%3D10k).
+![\mathrm{R_{IL} = \frac{I_{LIM} \cdot R_{IS}}{2.5uA}} = \frac{5A\cdot5mOhm}{2.56uA}=10k](http://latex.codecogs.com/png.latex?%5Cmathrm%7BR_%7BIL%7D%20%3D%20%5Cfrac%7BI_%7BLIM%7D%20%5Ccdot%20R_%7BIS%7D%7D%7B2.5uA%7D%7D%20%3D%20%5Cfrac%7B5A%5Ccdot5mOhm%7D%7B2.56uA%7D%3D10k).
 
 The datasheet recommends a 10nF filter capacitor between IIMON and GND although it should be further explored whether this will adversely effect loop stability. The voltage drop across the current sensor can also be read as an output on the IIMON pin. This feature may be used in later iterations. 
 
@@ -28,7 +28,7 @@ The charge current loop monitors the current flowing into the batteries. During 
 
 The charge current limit is set by a sense resistor between the CSP and CSN pins and a resistor between pin CL and GND. The sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/LOB1R005FLF/989-1102-1-ND/2407922). A maximum charge current of 4A is then set using a 8k resistor between pin IL and GND according to the formula below from the Charge Current Limit Setting and Monitoring section on page 17 of the datasheet. 
 
-![R_CL = (I_CLIM * R_CS) / 2.5uA = (4A * 5mOhm) / 2.5 uA = 8k](http://latex.codecogs.com/gif.latex?%5Cmathrm%7BR_%7BCL%7D%20%3D%20%5Cfrac%7BI_%7BCLIM%7D%20%5Ccdot%20R_%7BCS%7D%7D%7B2.5uA%7D%7D%20%3D%20%5Cfrac%7B4A%5Ccdot5mOhm%7D%7B2.5uA%7D%3D8k)
+![R_{CL} = \frac{I_{CLIM} \cdot R_{CS}}{2.5uA} =\frac{4A\cdot5mOhm}{2.5uA}=8k](http://latex.codecogs.com/gif.latex?%5Cmathrm%7BR_%7BCL%7D%20%3D%20%5Cfrac%7BI_%7BCLIM%7D%20%5Ccdot%20R_%7BCS%7D%7D%7B2.5uA%7D%7D%20%3D%20%5Cfrac%7B4A%5Ccdot5mOhm%7D%7B2.5uA%7D%3D8k)
 
 A 10nF filter capacitor can also be placed between IBMON and GND although it should be further explored whether this will adversely effect the charge current regulation loop stability. The voltage drop across the current sensor can also be read as an output on the IBMON pin. This feature may be used in later iterations. 
 
@@ -101,7 +101,7 @@ The input DC/DC buck converter uses the LT1074 from the [Gibbot v3](https://gith
 
 The minimum input voltage provided to the buck converter to produce a certain voltage for the battery charger is given the following equation derived from equation 1 in the [LT1074 Design Manual](http://cds.linear.com/docs/en/application-note/an44fa.pdf): 
 
-![V_IN = (V_OUT - V_f)/(DC_MAX) + V_SW](http://latex.codecogs.com/png.latex?%5Cmathrm%7BV_%7BIN%7D%3D%5Cfrac%7BV_%7BOUT%7D%20-%20V_%7Bf%7D%20%7D%7BDC_%7BMAX%7D%7D&plus;V_%7BSW%7D%7D) where 
+![\mathrm{V_{IN} =\frac{ V_{OUT} - V_{f}}{DC_{MAX} }+ V_{SW}}](http://latex.codecogs.com/png.latex?%5Cmathrm%7BV_%7BIN%7D%3D%5Cfrac%7BV_%7BOUT%7D%20-%20V_%7Bf%7D%20%7D%7BDC_%7BMAX%7D%7D&plus;V_%7BSW%7D%7D) where 
  * ![V_f](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7Bf%7D) = Diode forward voltage, 0.5V for PDS760
  * ![V_SW](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7BSW%7D) ~= 2V
 
@@ -126,11 +126,11 @@ We will use [PDS760](http://www.diodes.com/datasheets/ds30477.pdf) based on the 
 * Forward voltage at 5A ~= .5V
 
 **Power Dissipation**
-At 5A, assuming a diode forward voltage drop of 0.5V, the continuous power dissipation is 2.5W. Assuming a thermal coefficient from the junction to the case (![R_(theta)JC](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BR_%7B%5CTheta%7D_%7BJC%7D%7D)) of 2 °C/W 
+At 5A, assuming a diode forward voltage drop of 0.5V, the continuous power dissipation is 2.5W. Assuming a thermal coefficient from the junction to the case (![\mathrm{R_{\Theta}_{JC}}](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BR_%7B%5CTheta%7D_%7BJC%7D%7D)) of 2 °C/W 
 
-![T=R_(theta)JC*P](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BT%3DR_%7B%5CTheta%7D_%7BJC%7D%5Ccdot%20P%7D)
+![\mathrm{T=R_{\Theta}_{JC}\cdot P}](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BT%3DR_%7B%5CTheta%7D_%7BJC%7D%5Ccdot%20P%7D)
 
-![T = 2.5*2](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BT%3D2%20%5Cfrac%7B%5Ccirc%20C%7D%7BW%7D%5Ccdot%202.5%20W%7D)
+![\mathrm{T=2 \frac{\circ C}{W}\cdot 2.5 W}](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BT%3D2%20%5Cfrac%7B%5Ccirc%20C%7D%7BW%7D%5Ccdot%202.5%20W%7D)
 
 the temperature difference between the junction and the case will be about 5°C. The thermal coefficient from the junction to ambient air is not given.  However, current will only be applied with a duty cycle of (Vin-Vout)/Vin. Heat sinking will probably be necessary.
 
@@ -144,9 +144,8 @@ R2 in the resistor divider network is set to 2.21k, the value of R1 is determine
 ####Equations used 
 For http://www.codecogs.com/latex/eqneditor.php
 
-\mathrm{R_{IL} = \frac{I_{LIM} \cdot R_{IS}}{2.5uA}} = \frac{5A\cdot5mOhm}{2.56uA}=10k
-R_{CL} = \frac{I_{CLIM} \cdot R_{CS}}{2.5uA} =\frac{4A\cdot5mOhm}{2.5uA}=8k
-\mathrm{V_{IN} =\frac{ V_{OUT} - V_{f}}{DC_{MAX} }+ V_{SW}}
-\mathrm{R_{\Theta}_{JC}}
-\mathrm{T=R_{\Theta}_{JC}\cdot P}
-\mathrm{T=2 \frac{\circ C}{W}\cdot 2.5 W}
+
+
+
+
+
