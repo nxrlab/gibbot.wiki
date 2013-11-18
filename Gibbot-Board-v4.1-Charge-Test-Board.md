@@ -115,6 +115,7 @@ The minimum input voltage provided to the buck converter to produce a certain vo
 At 5A, assuming a diode forward voltage drop of 0.5V, the continuous power dissipation is 2.5W. Assuming a thermal coefficient from the junction to the case (![R_(theta)JC](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BR_%7B%5CTheta%7D_%7BJC%7D%7D)) of 2 °C/W 
 
 ![T=R_(theta)JC*P](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BT%3DR_%7B%5CTheta%7D_%7BJC%7D%5Ccdot%20P%7D)
+
 (![T = 2.5*2](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathrm%7BT%3D2%20%5Cfrac%7B%5Ccirc%20C%7D%7BW%7D%5Ccdot%202.5%20W%7D)
 
 the temperature difference between the junction and the case will be about 5°C. The thermal coefficient from the junction to ambient air is not given.  Heat sinking will probably be necessary.
