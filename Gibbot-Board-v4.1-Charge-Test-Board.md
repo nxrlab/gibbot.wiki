@@ -115,10 +115,14 @@ for example, in the case where 10 x 18650 cells are used ![V_FLOAT](http://latex
 ### Component Selection
 
 ####Input Capacitor
-According to the LT1074 Design Manual, the RMS current through the capacitor can be calculated as follows:
+The input capacitor is selected based only on the rated voltage and the maximum ripple current (which depends on ESR). According to the LT1074 Design Manual, the RMS current through the capacitor for a desired output current can be calculated as follows:
 ![I_{AC,RMS} = I_{OUT}\sqrt{\frac{V_{OUT}(V_{IN}-V_{OUT})}{(V_{IN})^{2}}}](http://latex.codecogs.com/gif.latex?I_%7BAC%2CRMS%7D%20%3D%20I_%7BOUT%7D%5Csqrt%7B%5Cfrac%7BV_%7BOUT%7D%28V_%7BIN%7D-V_%7BOUT%7D%29%7D%7B%28V_%7BIN%7D%29%5E%7B2%7D%7D%7D)
 
 In the worst case scenario where Vin = 2*Vout, ![I_{AC,RMS} = I_{OUT}](http://latex.codecogs.com/gif.latex?%5Cinline%20I_%7BAC%2CRMS%7D%20%3D%20I_%7BOUT%7D) so the RMS current rating of the capacitor must be greater than or equal to the output current (5A). The capacitor maximum rated voltage must also be higher than the maximum input voltage (43V).
+
+For a single capacitor that meets these specs the size increases dramatically and the seated height of any capacitors available is around 1". This is more than the 0.8" we have allotted. Instead, a bank of multiple capacitors in parallel will be used to distribute the ripple current load. 
+
+A bank of 3 x [PCV1H680MCL1GS](http://www.digikey.com/product-detail/en/PCV1H680MCL1GS/493-4396-1-ND/2618824) will be used. 
 
 **Power Dissipation**
 Power dissipation in the capacitor will be ![](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20P%20%3D%20%28I_%7BAC%2CRMS%7D%29%5E2%20%5Ccdot%20ESR)
