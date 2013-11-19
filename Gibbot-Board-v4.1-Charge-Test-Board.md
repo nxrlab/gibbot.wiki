@@ -109,6 +109,7 @@ where
  * ![DC_MAX](http://latex.codecogs.com/gif.latex?%5Cinline%20DC_%7BMAX%7D) is the maximum duty cycle of the buck converter which is 90-93% according to the LT1074 datasheet
 
 for example, in the case where 10 x 18650 cells are used ![V_FLOAT](http://latex.codecogs.com/gif.latex?%5Cinline%20V_%7BFLOAT%7D) = 37.8V from the table above
+
 ![\mathrm{V_{IN} =\frac{ 37.8V - 0.5V}{0.9 }+2V} = 43.4V](http://latex.codecogs.com/gif.latex?%5Cmathrm%7BV_%7BIN%7D%20%3D%5Cfrac%7B%2037.8V%20-%200.5V%7D%7B0.9%20%7D&plus;2V%7D%20%3D%2043.4V)
 
 ### Component Selection
