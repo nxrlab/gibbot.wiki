@@ -125,7 +125,9 @@ For a single capacitor that meets these specs the size increases dramatically an
 A bank of 3 x [PCV1H680MCL1GS 50V, 2.6A](http://www.digikey.com/product-detail/en/PCV1H680MCL1GS/493-4396-1-ND/2618824) capacitor will be used. 
 
 **Power Dissipation**
-Power dissipation in the capacitor will be ![](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20P%20%3D%20%28I_%7BAC%2CRMS%7D%29%5E2%20%5Ccdot%20ESR)
+Power dissipation in the capacitor will be ![P = (I_{AC,RMS})^2 \cdot ESR](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20P%20%3D%20%28I_%7BAC%2CRMS%7D%29%5E2%20%5Ccdot%20ESR)
+The ESR of the PCV1H680MCL1GS is 29mOhms so the power dissipated in each capacitor will be: 
+![P = (2.5)^2 \cdot 0.029 = 0.18W](http://latex.codecogs.com/gif.latex?%5Cinline%20P%20%3D%20%282.5%29%5E2%20%5Ccdot%200.029%20%3D%200.18W)
 
 ####Output catch diode 
 * Maximum reverse voltage must  be >= Vin Max
