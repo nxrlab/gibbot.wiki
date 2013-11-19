@@ -35,12 +35,12 @@
    * [3-48 Thread, 1/8" Long Cup Point Set Screw](http://www.mcmaster.com/#91375a089/=osemis) requires [0.050" Hex Key](http://www.mcmaster.com/#7122a13/=oseowd)
    * [ Nylon Unthreaded Spacer 1/8" OD, 1/4" Length, #2 Screw Size 94639A464](http://www.mcmaster.com/#catalog/119/3228/=osf1d3) for mounting the [slip ring](http://www.slipring.com/Orbex300DataSheet.pdf) to the encoder casing. 
 * Planetary Gear System
-   * 4 [Planet Gear Ball Bearings 8 mm Shaft Diameter, 12 mm OD](http://www.mcmaster.com/#7804k115/=osevzm)
-   * 1 Sun Gear [S10T05M020S0508](http://sdp-si.com/ss/pdf/80501032.pdf)
+   * 4 x [Planet Gear Ball Bearings 8 mm Shaft Diameter, 12 mm OD](http://www.mcmaster.com/#7804k115/=osevzm)
+   * 1 x Sun Gear [S10T05M020S0508](http://sdp-si.com/ss/pdf/80501032.pdf)
       * [0.9 mm hex wrench](http://www.mcmaster.com/#7289a32/=pg86fx)
-   * 2 Moon Gears [S10T05M050S0508](http://sdp-si.com/ss/pdf/80501032.pdf)
+   * 2 x Moon Gears [S10T05M050S0508](http://sdp-si.com/ss/pdf/80501032.pdf)
       * [0.9 mm hex wrench](http://www.mcmaster.com/#7289a32/=pg86fx)
-   * 1 Ring gear [S1E05ZM05S120](http://sdp-si.com/ss/pdf/80501137.PDF)
+   * 1 x Ring gear [S1E05ZM05S120](http://sdp-si.com/ss/pdf/80501137.PDF)
 
 ## CAD Drawing
 * Main assembly file: Gibbot_Assm.sldasm. All other parts can be accessed from this assembly file.
