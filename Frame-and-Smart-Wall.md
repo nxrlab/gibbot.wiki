@@ -8,9 +8,6 @@
 
 ![plot of acceptable unitless mass and length values](framespec.png)
 
-## Wish list
-* Heat sink motor to extend continuous region.
-
 ## Parts list
 * [Maxon EC 60  Flat motor](http://www.aviton.spb.ru/files/doc/pdf/maxon/ec_60_flat_en.pdf)
    * Hall Effect Sensors (Blue Stripe - 5V - GND - H1 - H2 - H3)
