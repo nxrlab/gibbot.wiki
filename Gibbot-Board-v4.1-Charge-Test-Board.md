@@ -117,7 +117,7 @@ for example, in the case where 10 x 18650 cells are used ![V_FLOAT](http://latex
 ####Inductor
 The minimum inductance required is calculated by the following formula: 
 
-![L_{MIN} = \frac{(V_{IN}-V_{SW})-V_{OUT}}{2\cdot f\cdot (V_{IN}-V_{SW})\cdot (I_M - I_{OUT})}](http://latex.codecogs.com/gif.latex?L_%7BMIN%7D%20%3D%20%5Cfrac%7B%28V_%7BIN%7D-V_%7BSW%7D%29-V_%7BOUT%7D%7D%7B2%5Ccdot%20f%5Ccdot%20%28V_%7BIN%7D-V_%7BSW%7D%29%5Ccdot%20%28I_M%20-%20I_%7BOUT%7D%29%7D)
+![L_{MIN} = \frac{V_{IN}\cdot ((V_{IN}-V_{SW})-V_{OUT})}{2\cdot f\cdot (V_{IN}-V_{SW})\cdot (I_M - I_{OUT})}](http://latex.codecogs.com/gif.latex?L_%7BMIN%7D%20%3D%20%5Cfrac%7BV_%7BIN%7D%5Ccdot%20%28%28V_%7BIN%7D-V_%7BSW%7D%29-V_%7BOUT%7D%29%7D%7B2%5Ccdot%20f%5Ccdot%20%28V_%7BIN%7D-V_%7BSW%7D%29%5Ccdot%20%28I_M%20-%20I_%7BOUT%7D%29%7D)
 
 where:
  * ![V_SW](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7BSW%7D) ~= 2V
