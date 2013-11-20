@@ -130,6 +130,10 @@ The RMS current is equal to the output current, the peak current is equal to
 
 ![I_P = I_O + \frac{V_O (V_I - V_O)}{2\cdot L\cdot f\cdot V_I} = 5A + \frac{37.8V(48V - 37.8V)}{2\cdot 68uH\cdot 100kH\cdot 48V} = 5.59A](http://latex.codecogs.com/gif.latex?I_P%20%3D%20I_O%20&plus;%20%5Cfrac%7BV_O%20%28V_I%20-%20V_O%29%7D%7B2%5Ccdot%20L%5Ccdot%20f%5Ccdot%20V_I%7D%20%3D%205A%20&plus;%20%5Cfrac%7B37.8V%2848V%20-%2037.8V%29%7D%7B2%5Ccdot%2068uH%5Ccdot%20100kH%5Ccdot%2048V%7D%20%3D%205.59A)
 
+An inductor that fits these criteria is the Bourns [2200LL-820-H-RC](http://www.bourns.com/data/global/pdfs/2200ll_series.pdf)
+
+The formula given in the design manual for calculating core loss in an inductor requires information on the inductor core material that is not provided in the inductor's datasheet.
+
 ####Capacitors
 The capacitors is selected based only on the rated voltage and the maximum ripple current (which depends on ESR). According to the LT1074 Design Manual, the RMS current through the capacitor for a desired output current can be calculated as follows:
 ![I_{AC,RMS} = I_{OUT}\sqrt{\frac{V_{OUT}(V_{IN}-V_{OUT})}{(V_{IN})^{2}}}](http://latex.codecogs.com/gif.latex?I_%7BAC%2CRMS%7D%20%3D%20I_%7BOUT%7D%5Csqrt%7B%5Cfrac%7BV_%7BOUT%7D%28V_%7BIN%7D-V_%7BOUT%7D%29%7D%7B%28V_%7BIN%7D%29%5E%7B2%7D%7D%7D)
