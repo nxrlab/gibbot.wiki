@@ -168,9 +168,3 @@ R2 in the resistor divider network is set to 2.21k, the value of R1 is determine
 ![V_{OUT}](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7BOUT%7D) should be higher than the maximum ![V_{OUT}](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7BOUT%7D) required by the charge controller. 
 
 http://www.codecogs.com/latex/eqneditor.php
-
-
-
-
-
-
