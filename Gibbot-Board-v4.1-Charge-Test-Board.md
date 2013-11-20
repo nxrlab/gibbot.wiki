@@ -105,7 +105,7 @@ The minimum input voltage provided to the buck converter to produce a certain vo
 where 
  * ![V_f](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7Bf%7D) = Diode forward voltage, 0.5V for PDS760
  * ![V_SW](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7BSW%7D) ~= 2V
- * ![V_OUT](http://latex.codecogs.com/gif.latex?%5Cinline%20V_%7BOUT%7D) is the maximum voltage required by the charger, which is ![V_FLOAT](http://latex.codecogs.com/gif.latex?%5Cinline%20V_%7BFLOAT%7D)
+ * ![V_OUT](http://latex.codecogs.com/gif.latex?%5Cinline%20V_%7BOUT%7D) is the voltage required by the charger, which is ![V_FLOAT](http://latex.codecogs.com/gif.latex?%5Cinline%20V_%7BFLOAT%7D)
  * ![DC_MAX](http://latex.codecogs.com/gif.latex?%5Cinline%20DC_%7BMAX%7D) is the maximum duty cycle of the buck converter which is 90-93% according to the LT1074 datasheet
 
 for example, in the case where 10 x 18650 cells are used ![V_FLOAT](http://latex.codecogs.com/gif.latex?%5Cinline%20V_%7BFLOAT%7D) = 37.8V from the table above
@@ -113,6 +113,18 @@ for example, in the case where 10 x 18650 cells are used ![V_FLOAT](http://latex
 ![\mathrm{V_{IN} =\frac{ 37.8V - 0.5V}{0.9 }+2V} = 43.4V](http://latex.codecogs.com/gif.latex?%5Cmathrm%7BV_%7BIN%7D%20%3D%5Cfrac%7B%2037.8V%20-%200.5V%7D%7B0.9%20%7D&plus;2V%7D%20%3D%2043.4V)
 
 ### Component Selection
+
+####Inductor
+The minimum inductance required is calculated by the following formula: 
+
+![L_{MIN} = \frac{(V_{IN}-V_{SW})-V_{OUT}}{2\cdot f\cdot (V_{IN}-V_{SW})\cdot (I_M - I_{OUT})}](http://latex.codecogs.com/gif.latex?L_%7BMIN%7D%20%3D%20%5Cfrac%7B%28V_%7BIN%7D-V_%7BSW%7D%29-V_%7BOUT%7D%7D%7B2%5Ccdot%20f%5Ccdot%20%28V_%7BIN%7D-V_%7BSW%7D%29%5Ccdot%20%28I_M%20-%20I_%7BOUT%7D%29%7D)
+
+where:
+ * ![V_SW](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7BSW%7D) ~= 2V
+ * f = switching frequency, 100kHz typical
+ * ![I_M](http://latex.codecogs.com/gif.latex?%5Cinline%20I_M) = max current, 5.5A for LT1074
+
+![L_{MIN} = \frac{37.8V\cdot ((48V-2V)-37.8V)}{2\cdot 100,000Hz\cdot (48V-2V)\cdot (5.5A - 5A)} = 67 uH](http://latex.codecogs.com/gif.latex?L_%7BMIN%7D%20%3D%20%5Cfrac%7B37.8V%5Ccdot%20%28%2848V-2V%29-37.8V%29%7D%7B2%5Ccdot%20100%2C000Hz%5Ccdot%20%2848V-2V%29%5Ccdot%20%285.5A%20-%205A%29%7D%20%3D%2067%20uH)
 
 ####Capacitors
 The capacitors is selected based only on the rated voltage and the maximum ripple current (which depends on ESR). According to the LT1074 Design Manual, the RMS current through the capacitor for a desired output current can be calculated as follows:
