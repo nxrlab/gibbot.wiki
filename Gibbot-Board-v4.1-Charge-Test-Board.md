@@ -130,7 +130,7 @@ The RMS current is equal to the output current, the peak current is equal to
 
 ![I_P = I_O + \frac{V_O (V_I - V_O)}{2\cdot L\cdot f\cdot V_I} = 5A + \frac{37.8V(48V - 37.8V)}{2\cdot 68uH\cdot 100kH\cdot 48V} = 5.59A](http://latex.codecogs.com/gif.latex?I_P%20%3D%20I_O%20&plus;%20%5Cfrac%7BV_O%20%28V_I%20-%20V_O%29%7D%7B2%5Ccdot%20L%5Ccdot%20f%5Ccdot%20V_I%7D%20%3D%205A%20&plus;%20%5Cfrac%7B37.8V%2848V%20-%2037.8V%29%7D%7B2%5Ccdot%2068uH%5Ccdot%20100kH%5Ccdot%2048V%7D%20%3D%205.59A)
 
-An inductor that fits these criteria is the Bourns [2200LL-820-H-RC](http://www.bourns.com/data/global/pdfs/2200ll_series.pdf)
+An inductor that fits these criteria is the Bourns [2200LL-820-H-RC](http://www.digikey.com/product-detail/en/2200LL-820-H-RC/M1432-ND/725979)
 
 The formula given in the design manual for calculating core loss in an inductor requires information on the inductor core material that is not provided in the inductor's datasheet.
 
