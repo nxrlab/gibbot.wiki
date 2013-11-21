@@ -26,7 +26,7 @@ The datasheet recommends a 10nF filter capacitor between IIMON and GND although 
 ####Charge Current
 The charge current loop monitors the current flowing into the batteries. During the constant current phase of charging this regulation loop will control the voltage level on the DC/DC converter. 
 
-The charge current limit is set by a sense resistor between the CSP and CSN pins and a resistor between pin CL and GND. The sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/LOB1R005FLF/989-1102-1-ND/2407922). A maximum charge current of 4A is then set using a 8k resistor between pin IL and GND according to the formula below from the Charge Current Limit Setting and Monitoring section on page 17 of the datasheet. 
+The charge current limit is set by a sense resistor between the CSP and CSN pins and a resistor between pin CL and GND. The sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/PWR4412-2SBR0050F/PWR4412-2SBR0050F-ND/2564425). A maximum charge current of 4A is then set using a 8k resistor between pin IL and GND according to the formula below from the Charge Current Limit Setting and Monitoring section on page 17 of the datasheet. 
 
 ![R_{CL} = \frac{I_{CLIM} \cdot R_{CS}}{2.5uA} =\frac{4A\cdot5mOhm}{2.5uA}=8k](http://latex.codecogs.com/gif.latex?%5Cmathrm%7BR_%7BCL%7D%20%3D%20%5Cfrac%7BI_%7BCLIM%7D%20%5Ccdot%20R_%7BCS%7D%7D%7B2.5uA%7D%7D%20%3D%20%5Cfrac%7B4A%5Ccdot5mOhm%7D%7B2.5uA%7D%3D8k)
 
