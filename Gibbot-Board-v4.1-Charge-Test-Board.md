@@ -87,9 +87,9 @@ We will use [Vishay's SUM110P06-07L](http://www.vishay.com/docs/72439/72439.pdf)
 ####Temperature Monitor
 The charge operating range for the batteries is from -10C to 70C according to the Tenergy 18650 datasheet. The resistor is connected between pins NTC and GND. Using a [5% 10k NTC thermister from Vishay](http://www.digikey.com/product-detail/en/NTCLE100E3103JT2/BC2396TR-ND/2230724) the resistance value at -10C is 55k and at 70C is 1.75k. A 1% resistor R1 in series with the NTC thermister reduces the effect of the change in resistance and a 1% resistor R2 between BIAS and NTC completes the resistor divider. According to the "Battery Temperature Qualified Charging" section of the LTC4000 datasheet on p22:
 
-![R2 = \frac{R_{NTC cold}- R_{NTC hot}}{2.461}= \frac{55k - 1.75k}{2.461} = 21.6k](http://latex.codecogs.com/gif.latex?R2%20%3D%20%5Cfrac%7BR_%7BNTC%20cold%7D-%20R_%7BNTC%20hot%7D%7D%7B2.461%7D%3D%20%5Cfrac%7B55k%20-%201.75k%7D%7B2.461%7D%20%3D%2021.6k)
+![R3 = \frac{R_{NTC cold}- R_{NTC hot}}{2.461}= \frac{55k - 1.75k}{2.461} = 21.6k](http://latex.codecogs.com/gif.latex?R3%20%3D%20%5Cfrac%7BR_%7BNTC%20cold%7D-%20R_%7BNTC%20hot%7D%7D%7B2.461%7D%3D%20%5Cfrac%7B55k%20-%201.75k%7D%7B2.461%7D%20%3D%2021.6k)
 
-![R1 = 0.219 \cdot R_{NTC cold} - 1.219 \cdot R_{NTC hot} = 0.219 \cdot 55k - 1.219 \cdot 1.75k = 9.91k](http://latex.codecogs.com/gif.latex?R1%20%3D%200.219%20%5Ccdot%20R_%7BNTC%20cold%7D%20-%201.219%20%5Ccdot%20R_%7BNTC%20hot%7D%20%3D%200.219%20%5Ccdot%2055k%20-%201.219%20%5Ccdot%201.75k%20%3D%209.91k)
+![RD = 0.219 \cdot R_{NTC cold} - 1.219 \cdot R_{NTC hot} = 0.219 \cdot 55k - 1.219 \cdot 1.75k = 9.91k](http://latex.codecogs.com/gif.latex?RD%20%3D%200.219%20%5Ccdot%20R_%7BNTC%20cold%7D%20-%201.219%20%5Ccdot%20R_%7BNTC%20hot%7D%20%3D%200.219%20%5Ccdot%2055k%20-%201.219%20%5Ccdot%201.75k%20%3D%209.91k)
 
 
 ####Charge Termination
