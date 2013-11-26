@@ -36,7 +36,9 @@ The datasheet recommends a 10nF filter capacitor between IBMON and GND although 
 ####Battery Voltage
 The battery voltage loop monitors the voltage applied across the batteries. After the constant current phase of charging has charged the batteries up to the float voltage of 3.6V per cell the charging will move into constant voltage mode and the voltage loop will take control of the voltage level on the DC/DC converter. 
 
-For 18650 LiFePO4 batteries the voltage float level is 3.6 times the number of cells in series. The float voltage limit is set by a resistor divider from BAT to FBG with the junction connected to BFB. R_BFB2, the resistor between FBG and BFB, will have the datasheet recommended value of 133k. The value of R_BFB1 is set using the formula ![R_{BFB1} = \left ( \frac{V_FLOAT}{1.135} - 1 \right ) \cdot 133kOhm](http://latex.codecogs.com/gif.latex?R_%7BBFB1%7D%20%3D%20%5Cleft%20%28%20%5Cfrac%7BV_FLOAT%7D%7B1.135%7D%20-%201%20%5Cright%20%29%20%5Ccdot%20133kOhm)
+For 18650 LiFePO4 batteries the voltage float level is 3.6 times the number of cells in series. The float voltage limit is set by a resistor divider from BAT to FBG with the junction connected to BFB. ![R_BFB2](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20R_%7BBFB2%7D), the resistor between FBG and BFB, will have the datasheet recommended value of 133k. The value of ![R_BFB1](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20R_%7BBFB1%7D) is set using the formula 
+
+![R_{BFB1} = \left ( \frac{V_FLOAT}{1.135} - 1 \right ) \cdot 133kOhm](http://latex.codecogs.com/gif.latex?R_%7BBFB1%7D%20%3D%20%5Cleft%20%28%20%5Cfrac%7BV_FLOAT%7D%7B1.135%7D%20-%201%20%5Cright%20%29%20%5Ccdot%20133kOhm)
 
  cells | V_FLOAT | R_BFB1
 ---|------|----
