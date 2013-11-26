@@ -82,12 +82,18 @@ Two P-Channel MOSFETs control the flow of current from the input and to the batt
 
 **Input Power Control**
 The parameters defining the MOSFET choice are: 
- * The maximum voltage across the IGATE MOSFET is 10*3.6*1.05 = 37.8V
+ * The maximum drain to source voltage is 10*3.6*1.05 = 37.8V
  * The drain to source current is 5A
  * An acceptable temperature rise is 30 C during operation
-We will use [Vishay's SUM110P06-07L](http://www.vishay.com/docs/72439/72439.pdf). If V_GS = 4.5V R_DS(on) = 8.8mOhm at ambient temperature. 
+
+We chose [Vishay's SUM110P06-07L](http://www.vishay.com/docs/72439/72439.pdf) which can tolerate 60V D-S. If V_GS = 4.5V, R_DS(on) = 8.8mOhm at ambient temperature. When the MOSFET is passing 5A it will be dissipating 0.22W. With an ![\mathrm{R_{\Theta JA} }](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cmathrm%7BR_%7B%5CTheta%20JA%7D%20%7D) of 40 C/W the junction temperature would only rise by about 9 C.
 
 **Battery Power Control**
+The BGATE MOSFET has slightly looser restrictions than the IGATE MOSFET: 
+ * The maximum drain to source voltage is 10*3.6 = 36V
+ * The drain to source current is 4A
+
+However, to simplify the design, the same [SUM110P06-07L](http://www.vishay.com/docs/72439/72439.pdf) MOSFET will be used in both locations. This could be reconsidered in future designs to save space--move from a D2PAK to a DPAK MOSFET--or to reduce the RDS_ON on the BGATE MOSFET.
 
 
 ####Temperature Monitor
