@@ -1,4 +1,4 @@
-Because of the complexity of the battery charger and management circuitry the design was implemented iteratively. For the first iteration of the design we are have built a battery charger circuit that is flexible to be able to charge 1-8 Li-ion cells in series. To make the board more flexible a larger 1206 surface mount resistors package is used for ease of replacement. 
+Because of the complexity of the battery charger and management circuitry the design was implemented iteratively. For the first iteration of the design we are designing a battery charger circuit that is flexible to be able to charge 1-8 Li-ion cells in series. To allow for this flexibility a larger 1206 surface mount resistors package is used for ease of replacement. 
 
 ##Controller 
 The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) is a charge controller that interfaces with a DC/DC Buck Converter to regulate the voltage input to the main board  and the charging circuit. The controller changes the voltage level coming out of the buck converter based on the following three conditions:
@@ -13,28 +13,28 @@ The [LTC4000](http://cds.linear.com/docs/en/datasheet/4000fa.pdf) battery charge
 * battery voltage control
 * output voltage control.
 
-Threshold values for each of these regulation loops were set using multiple resistor divider networks. 
+Threshold values for each of these regulation loops are set using multiple resistor divider networks. 
 
 ####Input Current
-The input current regulation loop ensures that battery charger current plus the main board load current do not exceed a given value. During normal operation the charge circuit will draw 4A and the load will draw 1A max so the input current limit was set to 5A. 
+The input current regulation loop ensures that battery charger current plus the main board load current do not exceed a given value. During normal operation the charge circuit will draw 4A and the load will draw 1A max so the input current limit was set to 5A. This regulation loop serves as an added layer of safety and should not control the voltage level during normal conditions. 
 
 The input current limit is set by a sense resistor between the IN and CLN pins and a resistor between pin IL and GND. For this board the sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/LOB1R005FLF/989-1102-1-ND/2407922). A maximum input current of 5A is then set using a 10k resistor between pin IL and GND according to the formula below from the "Input Current Limit Setting and Monitoring" section on page 16  of the LTC4000 datasheet
 
-![\mathrm{R_{IL} = \frac{I_{LIM} \cdot R_{IS}}{2.5uA}} = \frac{5A\cdot5mOhm}{2.56uA}=10k](http://latex.codecogs.com/png.latex?%5Cmathrm%7BR_%7BIL%7D%20%3D%20%5Cfrac%7BI_%7BLIM%7D%20%5Ccdot%20R_%7BIS%7D%7D%7B2.5uA%7D%7D%20%3D%20%5Cfrac%7B5A%5Ccdot5mOhm%7D%7B2.56uA%7D%3D10k).
+![\mathrm{R_{IL} = \frac{I_{LIM} \cdot R_{IS}}{2.5uA}} = \frac{5A\cdot5mOhm}{2.56uA}=10k](http://latex.codecogs.com/png.latex?%5Cmathrm%7BR_%7BIL%7D%20%3D%20%5Cfrac%7BI_%7BLIM%7D%20%5Ccdot%20R_%7BIS%7D%7D%7B2.5uA%7D%7D%20%3D%20%5Cfrac%7B5A%5Ccdot5mOhm%7D%7B2.56uA%7D%3D10k)
 
-The datasheet recommends a 10nF filter capacitor between IIMON and GND although it should be further explored whether this will adversely effect loop stability. The voltage drop across the current sensor can also be read as an output on the IIMON pin. This feature may be used in later iterations. 
+The datasheet recommends a 10nF filter capacitor between IIMON and GND although it should be further explored whether this will adversely effect loop stability. The voltage drop across the current sensor can also be read as an output on the IIMON pin. This output is connected to a through-hole pad on this iteration of the board and should be connected to an ADC pin of the PIC in future iterations. 
 
 ####Charge Current
 The charge current loop monitors the current flowing into the batteries. During the constant current phase of charging this regulation loop will control the voltage level on the DC/DC converter. 
 
-The charge current limit is set by a sense resistor between the CSP and CSN pins and a resistor between pin CL and GND. The sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/PWR4412-2SBR0050F/PWR4412-2SBR0050F-ND/2564425). A maximum charge current of 4A is then set using a 8k resistor between pin IL and GND according to the formula below from the Charge Current Limit Setting and Monitoring section on page 17 of the datasheet. 
+The charge current limit is set by a sense resistor between the CSP and CSN pins and a resistor between pin CL and GND. The sense resistor used is a [5mOhm, 1% accuracy, 3W, metal element sense resistor](http://www.digikey.com/product-detail/en/PWR4412-2SBR0050F/PWR4412-2SBR0050F-ND/2564425). A maximum charge current of 4A is then set using a 8k resistor between pin IL and GND according to the formula below from the "Charge Current Limit Setting and Monitoring" section on page 17 of the LTC4000 datasheet. 
 
 ![R_{CL} = \frac{I_{CLIM} \cdot R_{CS}}{2.5uA} =\frac{4A\cdot5mOhm}{2.5uA}=8k](http://latex.codecogs.com/gif.latex?%5Cmathrm%7BR_%7BCL%7D%20%3D%20%5Cfrac%7BI_%7BCLIM%7D%20%5Ccdot%20R_%7BCS%7D%7D%7B2.5uA%7D%7D%20%3D%20%5Cfrac%7B4A%5Ccdot5mOhm%7D%7B2.5uA%7D%3D8k)
 
-A 10nF filter capacitor can also be placed between IBMON and GND although it should be further explored whether this will adversely effect the charge current regulation loop stability. The voltage drop across the current sensor can also be read as an output on the IBMON pin. This feature may be used in later iterations. 
+The datasheet recommends a 10nF filter capacitor between IBMON and GND although it should be further explored whether this will adversely effect the charge current regulation loop stability. The voltage drop across the current sensor can also be read as an output on the IBMON pin. This output is connected to a through-hole pad on this iteration of the board and should be connected to an ADC pin of the PIC in future iterations.  
 
 ####Battery Voltage
-The battery voltage loop monitors the voltage applied across the batteries. After the constant current phase of charging has charged the batteries up to the charge voltage of 3.6V per cell the charging will move into constant voltage mode and the voltage loop will take control of the voltage level on the DC/DC converter. 
+The battery voltage loop monitors the voltage applied across the batteries. After the constant current phase of charging has charged the batteries up to the float voltage of 3.6V per cell the charging will move into constant voltage mode and the voltage loop will take control of the voltage level on the DC/DC converter. 
 
 For 18650 LiFePO4 batteries the voltage float level is 3.6 times the number of cells in series. The float voltage limit is set by a resistor divider from BAT to FBG with the junction connected to BFB. R_BFB2, the resistor between FBG and BFB, will have the datasheet recommended value of 133k. The value of R_BFB1 is set using the formula R_BFB1 = ((V_FLOAT/1.135) - 1)*133kOhm
 
