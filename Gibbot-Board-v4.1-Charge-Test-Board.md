@@ -120,7 +120,7 @@ The minimum input voltage provided to the buck converter to produce a certain vo
 ![\mathrm{V_{IN} =\frac{ V_{OUT} - V_{f}}{DC_{MAX} }+ V_{SW}}](http://latex.codecogs.com/png.latex?%5Cmathrm%7BV_%7BIN%7D%3D%5Cfrac%7BV_%7BOUT%7D%20-%20V_%7Bf%7D%20%7D%7BDC_%7BMAX%7D%7D&plus;V_%7BSW%7D%7D)
 
 where 
- * ![V_f](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7Bf%7D) = Diode forward voltage, 0.5V for PDS760
+ * ![V_f](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7Bf%7D) = Diode forward voltage, 0.5V for [PDS760](https://github.com/nxrlab/gibbot/wiki/Gibbot-Board-v4.1-Charge-Test-Board#output-catch-diode)
  * ![V_SW](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7BSW%7D) ~= 2V
  * ![V_OUT](http://latex.codecogs.com/gif.latex?%5Cinline%20V_%7BOUT%7D) is the voltage required by the charger, which is ![V_FLOAT](http://latex.codecogs.com/gif.latex?%5Cinline%20V_%7BFLOAT%7D)
  * ![DC_MAX](http://latex.codecogs.com/gif.latex?%5Cinline%20DC_%7BMAX%7D) is the maximum duty cycle of the buck converter which is 90-93% according to the LT1074 datasheet
