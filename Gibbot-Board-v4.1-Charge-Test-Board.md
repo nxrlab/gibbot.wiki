@@ -105,8 +105,9 @@ The charge operating range for the batteries is from -10C to 70C according to th
 
 
 ####Charge Termination
-The charger is set to finish charging when, in constant voltage mode, the charge current drops below the C/X value. This is setup by tying TMR to BIAS to disable the timer functionality. To set the charge termination value to 0.5A with a resistor between CX and GND. The value of the resistor is calculated using the following formula using R_CS = 5mOhm from above.
-R_CX = ((I_CX * R_CS) + 0.5mV)/0.25 uA = ((0.5A * 5mOhm) + 0.5mV) / 0.25uA = 12k
+The charger is set to finish charging when, in constant voltage mode, the charge current drops below the C/X value. This is setup by tying TMR to BIAS to disable the timer functionality. To set the charge termination value to 0.5A with a resistor between CX and GND. The value of the resistor is calculated using the following formula using ![R_{CS}](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cmathrm%7BR_%7BCS%7D%20%7D) = 5mOhm from above.
+
+![R_{CX} = \frac{I_CX \cdot  R_CS + 0.5mV}{0.25 uA} = \frac{0.5A \cdot  5mOhm + 0.5mV}{0.25uA} = 12k](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20R_%7BCX%7D%20%3D%20%5Cfrac%7BI_CX%20%5Ccdot%20R_CS%20&plus;%200.5mV%7D%7B0.25%20uA%7D%20%3D%20%5Cfrac%7B0.5A%20%5Ccdot%205mOhm%20&plus;%200.5mV%7D%7B0.25uA%7D%20%3D%2012k)
 
 ##Input Buck Converter
 The input DC/DC buck converter uses the LT1074 from the [Gibbot v3](https://github.com/nxrlab/gibbot/wiki/Gibbot-Board-v3-Actuating-Board) board. The specs for the buck converter circuit are: 
