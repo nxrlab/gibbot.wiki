@@ -40,7 +40,7 @@ For 18650 LiFePO4 batteries the voltage float level is 3.6 times the number of c
 
 ![R_{BFB1} = \left ( \frac{V_FLOAT}{1.135} - 1 \right ) \cdot 133kOhm](http://latex.codecogs.com/gif.latex?R_%7BBFB1%7D%20%3D%20%5Cleft%20%28%20%5Cfrac%7BV_FLOAT%7D%7B1.135%7D%20-%201%20%5Cright%20%29%20%5Ccdot%20133kOhm)
 
- cells | V_FLOAT | ![R_BFB1](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BR_%7BBFB1%7D%7D)
+ Cells | ![V_FLOAT](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BV_%7BFLOAT%7D%7D) | ![R_BFB1](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BR_%7BBFB1%7D%7D)
 ---|------|----
  1  |  3.6 | 289k
  2  |  7.2 | 711k
