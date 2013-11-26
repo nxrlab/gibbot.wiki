@@ -83,11 +83,11 @@ We will use [Vishay's SUM110P06-07L](http://www.vishay.com/docs/72439/72439.pdf)
 
 **Battery Power Control**
 
-![equation](http://latex.codecogs.com/gif.latex?1%2BSin%28mc%5E2%29)
-
 
 ####Temperature Monitor
-The battery datasheet gives a charging operation range from -10C - 70C. The resistor is connected from NTC to GND. Using a [5% 10k NTC thermister from Vishay](http://www.digikey.com/product-detail/en/NTCLE100E3103JT2/BC2396TR-ND/2230724) the resistance value at -10C is 55k and at 70C is 1.75k. A 1% resistor R1 in series with the NTC thermister reduces the effect of the change in resistance and a 1% resistor R2 between BIAS and NTC completes the resistor divider. According to the datasheet R2 = ((R_NTC cold) - (R_NTC hot))/2.461 = (55k - 1.75k)/2.461 = 21.6k. R1 = 0.219*(R_NTC cold) – 1.219*(R_NTC hot) = 0.219*55k - 1.219*1.75k = 9.91k. 
+The charge operating range for the batteries is from -10C to 70C according to the Tenergy 18650 datasheet. The resistor is connected between pins NTC and GND. Using a [5% 10k NTC thermister from Vishay](http://www.digikey.com/product-detail/en/NTCLE100E3103JT2/BC2396TR-ND/2230724) the resistance value at -10C is 55k and at 70C is 1.75k. A 1% resistor R1 in series with the NTC thermister reduces the effect of the change in resistance and a 1% resistor R2 between BIAS and NTC completes the resistor divider. According to the "Battery Temperature Qualified Charging" section of the LTC4000 datasheet on p22:
+
+![R2 = \frac{R_{NTC cold}- R_{NTC hot}}{2.461}= \frac{55k - 1.75k}{2.461} = 21.6k](http://latex.codecogs.com/gif.latex?R2%20%3D%20%5Cfrac%7BR_%7BNTC%20cold%7D-%20R_%7BNTC%20hot%7D%7D%7B2.461%7D%3D%20%5Cfrac%7B55k%20-%201.75k%7D%7B2.461%7D%20%3D%2021.6k)
 
 ####Charge Termination
 The charger is set to finish charging when, in constant voltage mode, the charge current drops below the C/X value. This is setup by tying TMR to BIAS to disable the timer functionality. To set the charge termination value to 0.5A with a resistor between CX and GND. The value of the resistor is calculated using the following formula using R_CS = 5mOhm from above.
