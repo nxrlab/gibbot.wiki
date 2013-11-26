@@ -115,7 +115,7 @@ The input DC/DC buck converter uses the LT1074 from the [Gibbot v3](https://gith
  * Max throughput current: 5A
  * Output voltage range: 3.8V - 37.8
 
-The minimum input voltage provided to the buck converter to produce a certain voltage for the battery charger is given the following equation derived from equation 1 in the [LT1074 Design Manual](http://cds.linear.com/docs/en/application-note/an44fa.pdf): 
+The minimum input voltage provided to the buck converter to produce a certain voltage for the battery charger is given by the following equation derived from equation 1 in the [LT1074 Design Manual](http://cds.linear.com/docs/en/application-note/an44fa.pdf): 
 
 ![\mathrm{V_{IN} =\frac{ V_{OUT} - V_{f}}{DC_{MAX} }+ V_{SW}}](http://latex.codecogs.com/png.latex?%5Cmathrm%7BV_%7BIN%7D%3D%5Cfrac%7BV_%7BOUT%7D%20-%20V_%7Bf%7D%20%7D%7BDC_%7BMAX%7D%7D&plus;V_%7BSW%7D%7D)
 where 
