@@ -194,8 +194,8 @@ R2 in the resistor divider network is set to 2.21k, the value of R1 is determine
 
 ###Last Second Additions
 The board has a set of test footprints for a few different varieties of JST board-to-wire connectors. The connectors on the board are:
-* JST ACH [2 Position](http://www.digikey.com/product-detail/en/BM02B-ACHSS-GAN-TF(LF)(SN)/455-2202-1-ND/1647794) and [3 Position](http://www.digikey.com/product-detail/en/BM03B-ACHSS-GAN-TF(LF)(SN)/455-2203-1-ND/1647795)
-  * Mates with [2 Position](http://www.digikey.com/product-detail/en/ACHR-02V-S/455-2197-ND/1647783) and [3 Position](http://www.digikey.com/product-detail/en/ACHR-03V-S/455-2198-ND/1647784) with [Crimp pins](http://www.digikey.com/product-detail/en/SACH-003G-P0.2/455-2195-1-ND/1647792)
+* JST ACH Male Header [2 Position](http://www.digikey.com/product-detail/en/BM02B-ACHSS-GAN-TF(LF)(SN)/455-2202-1-ND/1647794) and [3 Position](http://www.digikey.com/product-detail/en/BM03B-ACHSS-GAN-TF(LF)(SN)/455-2203-1-ND/1647795)
+  * Mates with JST ACH Housing[2 Position](http://www.digikey.com/product-detail/en/ACHR-02V-S/455-2197-ND/1647783) and [3 Position](http://www.digikey.com/product-detail/en/ACHR-03V-S/455-2198-ND/1647784) with [ACH series 1.2mm Crimp pins](http://www.digikey.com/product-detail/en/SACH-003G-P0.2/455-2195-1-ND/1647792)
 
 The board also has a simple circuit for powering the LEDs on the steel wall.
 http://www.codecogs.com/latex/eqneditor.php
