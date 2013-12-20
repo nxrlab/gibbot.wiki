@@ -194,7 +194,7 @@ R2 in the resistor divider network is set to 2.21k, the value of R1 is determine
 
 ###Last Second Additions
 The board has a set of test footprints for a few different varieties of JST board-to-wire connectors. The connectors on the board are:
-* JST ACH male header [2 position](http://www.digikey.com/product-detail/en/BM02B-ACHSS-GAN-TF(LF)(SN)/455-2202-1-ND/1647794) and [3 position](http://www.digikey.com/product-detail/en/BM03B-ACHSS-GAN-TF(LF)(SN)/455-2203-1-ND/1647795)
+* JST ACH male header [2 position]("http://www.digikey.com/product-detail/en/BM02B-ACHSS-GAN-TF(LF)(SN)/455-2202-1-ND/1647794") and [3 position]("http://www.digikey.com/product-detail/en/BM03B-ACHSS-GAN-TF(LF)(SN)/455-2203-1-ND/1647795")
   * Mates with JST ACH housing [2 position](http://www.digikey.com/product-detail/en/ACHR-02V-S/455-2197-ND/1647783) and [3 position](http://www.digikey.com/product-detail/en/ACHR-03V-S/455-2198-ND/1647784) with [ACH series 1.2mm crimp pins](http://www.digikey.com/product-detail/en/SACH-003G-P0.2/455-2195-1-ND/1647792)
 * [JST PA series through-hole, right angle male header 4 position](http://www.digikey.com/product-search/en?pv88=6&FV=ffec4a71%2Cfff40016%2Cfff802f3%2Cfffc01c7%2C1c0002%2C1c0003%2C1c0011%2C114016f&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25)
 * [JST PA series surface-mount, right angle male header 4 position](http://www.digikey.com/product-detail/en/SM04B-PASS-TBT(LF)(SN)/455-2645-2-ND/2773427) - No longer in stock
