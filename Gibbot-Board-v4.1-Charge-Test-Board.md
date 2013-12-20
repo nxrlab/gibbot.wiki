@@ -201,9 +201,11 @@ The board has a set of test footprints for a few different varieties of JST boar
    * Mates with [JST PA series crimp housing](http://www.digikey.com/product-detail/en/PAP-04V-S/455-1488-ND/759976) with [PHD 2mm crimp pins](http://www.digikey.com/product-detail/en/SPHD-002T-P0.5/455-1313-1-ND/608809)
    * Also mates with PAF series insulation-displacement connectors - not stocked by digikey
       * Housing mates with [JST PAL series wire-to-wire housing](http://www.digikey.com/product-search/en?pv88=6&FV=fff40016%2Cfff802fc&k=jst+pal&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25) with [2mm male crimp pins](http://www.digikey.com/product-detail/en/SPAL-002T-P0.5/455-1547-1-ND/760126)
-
 * [JST PH series through-hole, right angle male header 4 position](http://www.digikey.com/product-search/en?pv88=6&FV=ffec0e9e%2Cfff40016%2Cfff802f3%2Cfffc01c7%2C1c0002%2C1c0003%2C1c0011%2C114016f&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25)
 * [JST PH series surface-mount, right angle male header 4 position](http://www.digikey.com/product-search/en?pv88=6&FV=ffec0e9e%2Cfff40016%2Cfff802f3%2Cfffc01c7%2C1c0002%2C1c0003%2C1c0011%2C1140160&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25)
   * Mates with [JST PH series housing](http://www.digikey.com/product-detail/en/PHR-4/455-1164-ND/608606) with [PH series 2mm crimp pins](http://www.digikey.com/product-detail/en/SPH-002T-P0.5L/455-2148-1-ND/1634657)
+
 The board also has a simple circuit for powering the LEDs on the steel wall.
+
+
 http://www.codecogs.com/latex/eqneditor.php
