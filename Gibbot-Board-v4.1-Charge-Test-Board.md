@@ -194,8 +194,16 @@ R2 in the resistor divider network is set to 2.21k, the value of R1 is determine
 
 ###Last Second Additions
 The board has a set of test footprints for a few different varieties of JST board-to-wire connectors. The connectors on the board are:
-* JST ACH Male Header [2 Position](http://www.digikey.com/product-detail/en/BM02B-ACHSS-GAN-TF(LF)(SN)/455-2202-1-ND/1647794) and [3 Position](http://www.digikey.com/product-detail/en/BM03B-ACHSS-GAN-TF(LF)(SN)/455-2203-1-ND/1647795)
-  * Mates with JST ACH Housing[2 Position](http://www.digikey.com/product-detail/en/ACHR-02V-S/455-2197-ND/1647783) and [3 Position](http://www.digikey.com/product-detail/en/ACHR-03V-S/455-2198-ND/1647784) with [ACH series 1.2mm Crimp pins](http://www.digikey.com/product-detail/en/SACH-003G-P0.2/455-2195-1-ND/1647792)
+* JST ACH male header [2 position](http://www.digikey.com/product-detail/en/BM02B-ACHSS-GAN-TF(LF)(SN)/455-2202-1-ND/1647794) and [3 position](http://www.digikey.com/product-detail/en/BM03B-ACHSS-GAN-TF(LF)(SN)/455-2203-1-ND/1647795)
+  * Mates with JST ACH housing [2 position](http://www.digikey.com/product-detail/en/ACHR-02V-S/455-2197-ND/1647783) and [3 position](http://www.digikey.com/product-detail/en/ACHR-03V-S/455-2198-ND/1647784) with [ACH series 1.2mm crimp pins](http://www.digikey.com/product-detail/en/SACH-003G-P0.2/455-2195-1-ND/1647792)
+* [JST PA series through-hole, right angle male header 4 position](http://www.digikey.com/product-search/en?pv88=6&FV=ffec4a71%2Cfff40016%2Cfff802f3%2Cfffc01c7%2C1c0002%2C1c0003%2C1c0011%2C114016f&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25)
+* [JST PA series surface-mount, right angle male header 4 position](http://www.digikey.com/product-detail/en/SM04B-PASS-TBT(LF)(SN)/455-2645-2-ND/2773427) - No longer in stock
+   * Mates with [JST PA series crimp housing](http://www.digikey.com/product-detail/en/PAP-04V-S/455-1488-ND/759976) with [PHD 2mm crimp pins](http://www.digikey.com/product-detail/en/SPHD-002T-P0.5/455-1313-1-ND/608809)
+   * Also mates with PAF series insulation-displacement connectors - not stocked by digikey
+      * Housing mates with [JST PAL series wire-to-wire housing](http://www.digikey.com/product-search/en?pv88=6&FV=fff40016%2Cfff802fc&k=jst+pal&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25) with [2mm male crimp pins](http://www.digikey.com/product-detail/en/SPAL-002T-P0.5/455-1547-1-ND/760126)
 
+* [JST PH series through-hole, right angle male header 4 position](http://www.digikey.com/product-search/en?pv88=6&FV=ffec0e9e%2Cfff40016%2Cfff802f3%2Cfffc01c7%2C1c0002%2C1c0003%2C1c0011%2C114016f&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25)
+* [JST PH series surface-mount, right angle male header 4 position](http://www.digikey.com/product-search/en?pv88=6&FV=ffec0e9e%2Cfff40016%2Cfff802f3%2Cfffc01c7%2C1c0002%2C1c0003%2C1c0011%2C1140160&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25)
+  * Mates with [JST PH series housing](http://www.digikey.com/product-detail/en/PHR-4/455-1164-ND/608606) with [PH series 2mm crimp pins](http://www.digikey.com/product-detail/en/SPH-002T-P0.5L/455-2148-1-ND/1634657)
 The board also has a simple circuit for powering the LEDs on the steel wall.
 http://www.codecogs.com/latex/eqneditor.php
