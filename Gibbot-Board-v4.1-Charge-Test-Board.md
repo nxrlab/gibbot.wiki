@@ -59,7 +59,7 @@ When the battery is not charging the output voltage loop controls the voltage fr
 
 The output voltage limit is set by a resistor divider from CSP to FBG with the junction connected to OFB. ![R_OFB2](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BR_%7BOFB2%7D%7D), the resistor between FBG and OFB, will have the datasheet recommended value of 127k. The value of ![R_OFB1](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BR_%7BOFB1%7D%7D) is set using the formula
 
-![R_{OFB1} = \left ( \frac{V_{OUT}}{1.193} - 1 \right)  \cdot 133kOhm](http://latex.codecogs.com/png.latex?%5Cdpi%7B100%7D%20%5Cbg_white%20R_%7BOFB1%7D%20%3D%20%5Cleft%20%28%20%5Cfrac%7BV_%7BOUT%7D%7D%7B1.193%7D%20-%201%20%5Cright%29%20%5Ccdot%20133kOhm)
+![R_{OFB1} = \left ( \frac{V_{OUT}}{1.193} - 1 \right)  \cdot 133kOhm](http://latex.codecogs.com/gif.latex?R_{OFB1}&space;=&space;\left&space;(&space;\frac{V_{OUT}}{1.193}&space;-&space;1&space;\right)&space;\cdot&space;133kOhm)
 
 Cells | ![V_OUT](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BV_%7BOUT%7D%7D) | ![R_OFB1](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BR_%7BOFB1%7D%7D)
 ---|------|----
