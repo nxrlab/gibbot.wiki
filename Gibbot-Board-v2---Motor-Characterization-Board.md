@@ -6,6 +6,11 @@ The v2 board was designed in eagle and was intended as a proof of concept of the
 * An xbee was connected to the dsPIC for wireless UART communication.
 * Zener diode circuits were used to step down from 48V to 12V and from 12V to 5V. A [TLV1117 Linear Rectifier](http://www.ti.com/lit/ds/slvs561k/slvs561k.pdf) was used to step down from 5V to 3.3V. 48V, 12V and 5V power supplies were also supplied externally through screw terminal inputs.
 
+### Changes for future iterations ###
+
+* 3 ACS716 current sensors are unnecessary for the current data we are needing. This should be reduced to a single sensor (the X6BB version instead of X12CB as noted below) that measures the overall current draw. This also allows for a more compact H-bridge arrangement as seen in the v3 and later boards.
+  * Because the current sense chip is measuring a current value that spikes with the PWM the readings are inconsistent. Further work should be done to determine a method of smoothing the current reading.
+
 ### Issues ###
 
 * Zener Diode voltage stepdown - The stepdown circuits produced too much heat even with no current. As the diodes heated up the output voltage increased beyond the values required by the various components. The zener diode circuits were removed and power was instead supplied externally through the screw terminals.
