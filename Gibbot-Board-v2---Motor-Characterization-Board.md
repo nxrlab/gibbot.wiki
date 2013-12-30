@@ -10,7 +10,7 @@ The v2 board was designed in eagle and was intended as a proof of concept of the
 
 * Zener Diode voltage stepdown - The stepdown circuits produced too much heat even with no current. As the diodes heated up the output voltage increased beyond the values required by the various components. The zener diode circuits were removed and power was instead supplied externally through the screw terminals.
 
-* XBee communication issues - The XBees would not communicate consistently without dropping bytes occasionally. This issue was fixed by directly wiring the FTDI cable to the RX and TX pins of the dsPIC. **This issue may have been due to a baud rate mismatch, see the [XBee Communication Issue section](https://github.com/nxrlab/gibbot/wiki/Gibbot-Board-v3-Actuating-Board#xbee-communication-issue) on the Gibbot v3 page.**
+* XBee communication issues - The XBees would not communicate consistently without dropping bytes occasionally. This issue was fixed by directly wiring the FTDI cable to the RX and TX pins of the dsPIC. *This issue may have been due to a baud rate mismatch, see the [XBee Communication Issue section](https://github.com/nxrlab/gibbot/wiki/Gibbot-Board-v3-Actuating-Board#xbee-communication-issue) on the Gibbot v3 page.*
 
 * ADC Signal noise - The signal on the ADC pin oscillated by about 0.2V which made the readings from the current sensing chips useless. Adding a 10uF capacitor between the 3.3V and GND pins of the dsPIC eliminated this noise. 
 
