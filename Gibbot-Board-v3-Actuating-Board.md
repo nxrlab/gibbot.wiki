@@ -90,6 +90,9 @@ Secondary Board 24V to 3.3V Converter | 410mA / 89% | 461mA | From above
 ## Problems ##
 For an itemized list of issues with the v3 board that were fixed in the next iteration refer to the [Gibbot v4 page](https://github.com/nxrlab/gibbot/wiki/Gibbot-Board-v4).
 
+###XBee Communication Issue###
+There was an issue with UART communication over XBee. The XBee would drop the occasional null character byte 0x00. We contacted Digi support center and found out that the issue was not a faulty Xbee, but a baud rate mismatch. A footnote on page 39 of the [Xbee datasheet](https://www.sparkfun.com/datasheets/Wireless/Zigbee/XBee-Datasheet.pdf) states that "The 115,200 baud rate setting is actually at 111,111 baud (-3.5% target UART speed)." After reducing the baud rate to be closer to the 111,111 value we have not noticed any issues with XBee communication. 
+
 ###Voltage Spikes ###
 We have observed inconsistent behavior from the control system when the motor is running. These effects were first observed with the I2C bus crashing when the motor is turned on. The voltage spike is correlated with the PWM signal to the motor as shown in Figure 1 below. 
 ![Test](https://raw.github.com/nxrlab/gibbot/master/Documentation/Scope%20Pictures/TEK00012.PNG)
