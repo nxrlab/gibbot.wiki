@@ -11,6 +11,7 @@ The v2 board was designed in eagle and was intended as a proof of concept of the
 * 3 ACS716 current sensors are unnecessary for the current data we are needing. This should be reduced to a single sensor (the X6BB version instead of X12CB as noted below) that measures the overall current draw. This also allows for a more compact H-bridge arrangement as seen in the v3 and later boards.
   * Because the current sense chip is measuring a current value that spikes with the PWM the readings are inconsistent. Further work should be done to determine a method of smoothing the current reading.
 
+* Replace [1N4148  0.3A fast switching diodes] (http://www.vishay.com/docs/81857/1n4148.pdf) with [ES1B Diode](http://www.digikey.com/product-detail/en/ES1B-13-F/ES1B-FDICT-ND/768826)
 ### Issues ###
 
 * Zener Diode voltage stepdown - The stepdown circuits produced too much heat even with no current. As the diodes heated up the output voltage increased beyond the values required by the various components. The zener diode circuits were removed and power was instead supplied externally through the screw terminals.
