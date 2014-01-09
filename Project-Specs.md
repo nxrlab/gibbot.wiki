@@ -1,4 +1,13 @@
 #Year Milestones
+Winter 399 Goals
+* Implement Spong swing up controller
+  * Measure physical parameters of robot (mass, moment of inertia, lengths)
+  * Start from straight down, swing past horizontal
+  * Include user interface, shows energy level, robot state, modify control gains
+  * Minimally implement with vision system data, current sensor data and/or encoder data
+     * Additionally include 9-axis sensor data if possible
+  * Send commands over XBee at ~30 Hz
+
 ##Winter '14
 * Find advisor for power electronics
 * Sensors and actuators programmed, calibrated, tested, debugged
