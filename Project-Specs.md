@@ -45,7 +45,7 @@ The current design uses [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A
 Name | Test | Status 
 ---|---|----
 2 Magnets | Magnets turn on and off with PIC control |  Completed 
-BLDC Motor | Motor drives at a range of torques | Completed 
+BLDC Motor | Motor can be commutated | Completed 
 
 # Main PCB
 ### Chips (1 A budget, values are taken from datasheet; a few are typical values.)
