@@ -1,4 +1,34 @@
+#Year Milestones
+##Winter '14
+* Find advisor for power electronics
+* Sensors and actuators programmed, calibrated, tested, debugged
+* Battery system usable and safe
+* Delrin assembly tested
+* Magnet mounts fixed
+* Robot can swing up while tethered
+
+##Spring '14
+* 398 team delivers a frame
+* Battery system tested, debugged
+* Robot is able to swing untethered
+
+## Summer-Fall-Winter '14
+* Integrate 398 system
+* Fix bugs
+* Endurance testing
+* Acrobatics programming
+* User interface design
+
+
 #Sensors 
+Names | Verification Tests | Status | Initial
+---|---|---|---
+3 Rotary Encoders | Detect +/- 90 deg accurately, verified with plots | Completed on 2 of 3 encoders | 
+2 9-axis sensors | Accelerometer accurately detects downward slope, Gyro shows angular velocity detected by encoders | Sensor not installed | 
+1 Current sensors | Reading is stable at constant current consumption, current reading agrees with external multimeter | Testing not completed | PW
+2 Battery managers | Battery voltage readings change in line with expected charging curve | Battery system not completed | AG
+Vision system | Vision system detects robot correctly at measured increments along board, Frames per second test | Completed | NE
+
 Sensors should be able to detect:
 * maximum angular velocity of 9.3 rad/s
 * 25 Amps max through the motor (the chip we currently have has a pin-compatible 25 A version.)
@@ -9,6 +39,10 @@ Sensors should be able to detect:
 For encoders we will be using the 1800 CPR [E3 encoder](http://www.usdigital.com/products/e3) from US Digital for the magnets and [EC60 flat](http://www.maxonmotorusa.com/medias/sys_master/8800989970462/12_198_EN.pdf) from Maxon Motor.
  
 The current design uses [Tenergy LiFePO4 18650 3.2V 1100mAh Power Cell (Max: 25A)](http://www.all-battery.com/datasheet/30072-0_datasheet.pdf) cell batteries, but our design should accommodate a variety of 18650 cells with different capacities and discharge/charge rates.  The ideal cell battery is the [A123](http://www.batteryspace.com/A123-System-Nanophosphate-LiFePO4-18650-Rechargeable-Cell-3.2V-1100mAh.aspx) 18650 cell, but they are not easy to come by.
+
+# Actuators
+2 Magnets
+BLDC Motor
 
 # Main PCB
 ### Chips (1 A budget, values are taken from datasheet; a few are typical values.)
