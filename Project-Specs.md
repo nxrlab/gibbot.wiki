@@ -25,7 +25,7 @@ Names | Verification Tests | Status | Initial
 ---|---|---|---
 3 Rotary Encoders | Detect +/- 90 deg accurately, verified with plots | Completed on 2 of 3 encoders | 
 2 9-axis sensors | Accelerometer accurately detects downward slope, Gyro shows angular velocity detected by encoders | Sensor not installed | 
-1 Current sensors | Reading is stable at constant current consumption, current reading agrees with external multimeter | Testing not completed | PW
+1 Current sensors | Reading is stable at constant current consumption, current reading agrees with external multimeter | Testing not completed | 
 2 Battery managers | Battery voltage readings change in line with expected charging curve | Battery system not completed | AG
 Vision system | Vision system detects robot correctly at measured increments along board, Frames per second test | Completed | NE
 
