@@ -37,7 +37,7 @@ Part Number | Name | Price | Quantity | Purchased for v2 Frame
  | [Steel Ball Bearing 1" Shaft Diameter, 2" OD] (http://www.mcmaster.com/#60355k509) |  | 4 | No 
  | [1800 CPR E3 encoder __" bore](http://www.usdigital.com/products/e3) | $91.90 | 2 | No 
  | [Orbex 312MX-0600 Slip Ring](http://www.slipring.com/Orbex300DataSheet.pdf) |  | 2 | No 
- | [Nylon Unthreaded Spacer 1/8" OD, 1/4" Length, #2 Screw Size 94639A464](http://www.mcmaster.com/#catalog/119/3228/=osf1d3) Possibly switch to 5/16" or 3/8" length | $6.13 | 6 | Yes 
+ | [Nylon Unthreaded Spacer 1/8" OD, 1/4" Length, #2 Screw Size 94639A464](http://www.mcmaster.com/#catalog/119/3228/=osf1d3) Possibly switch to 5/16" or 3/8" length | $6.13 /25 | 6 | Yes 
 3 | **Snap Rings** | | | 
  | [Snap Ring 5/8" Shaft Diameter](http://www.mcmaster.com/#97633a230/=oxq0ls)
  | [Snap Ring 1" Shaft Diameter](http://www.mcmaster.com/#97633a300/=oxq2cg)
