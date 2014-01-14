@@ -10,10 +10,10 @@
 
 ## Bill of Materials
 ###Machined Components
-Part Number | Name | Raw Material Price | Quantity 
+Part Number | Name | Raw Material | Raw Material Price | Quantity 
 ---|---|---|---
- | Link 1 | | 1 
- | Link 2 | | 1 
+ | Link 1 | 2x [2" x 4" x 2' ABS](http://www.mcmaster.com/#8712k311/=q92s4m)| $98.50 | 1 
+ | Link 2 | 2x [2" x 4" x 2' ABS](http://www.mcmaster.com/#8712k311/=q92s4m)| $98.50 | 1 
  | Magnet mount 1 | | 1 
  | Magnet mount 2 | | 1 
  | Magnet encoder shaft | | 2 
