@@ -33,11 +33,11 @@ Part Number | Name | Price | Quantity | Purchased for v2 Frame
  | [S1E05ZM05S120](http://sdp-si.com/ss/pdf/80501137.PDF) - Ring gear | $50.63 | 1 | No 
  | [8 mm Shaft Diameter, 12 mm OD](http://www.mcmaster.com/#7804k115/=osevzm) - Moon Gear Ball Bearings | $7.21 | 4 | No 
 2 | **Magnet Subassemblies** | | | 
- | [APW 2.37" Magnets](http://catalog.apwcompany.com/Asset/6489.pdf) | 2 |  | No 
- | [Steel Ball Bearing 1" Shaft Diameter, 2" OD] (http://www.mcmaster.com/#60355k509) | 4 |  | No 
- | [1800 CPR E3 encoder __" bore](http://www.usdigital.com/products/e3) | 2 |  | No 
- | [Slip Ring](http://www.slipring.com/Orbex300DataSheet.pdf), 1 high amperage wire, 2 signal wires | 2 |  | No 
- | [Nylon Unthreaded Spacer 1/8" OD, 1/4" Length, #2 Screw Size 94639A464](http://www.mcmaster.com/#catalog/119/3228/=osf1d3) | 6 | | Yes 
+ | [APW 2.37" Magnets](http://catalog.apwcompany.com/Asset/6489.pdf) |  | 2 | No 
+ | [Steel Ball Bearing 1" Shaft Diameter, 2" OD] (http://www.mcmaster.com/#60355k509) |  | 4 | No 
+ | [1800 CPR E3 encoder __" bore](http://www.usdigital.com/products/e3) |  | 2 | No 
+ | [Orbex 312MX-0600 Slip Ring](http://www.slipring.com/Orbex300DataSheet.pdf) |  | 2 | No 
+ | [Nylon Unthreaded Spacer 1/8" OD, 1/4" Length, #2 Screw Size 94639A464](http://www.mcmaster.com/#catalog/119/3228/=osf1d3) |  | 6 | Yes 
 3 | **Snap Rings** | | | 
  | [Snap Ring 5/8" Shaft Diameter](http://www.mcmaster.com/#97633a230/=oxq0ls)
  | [Snap Ring 1" Shaft Diameter](http://www.mcmaster.com/#97633a300/=oxq2cg)
