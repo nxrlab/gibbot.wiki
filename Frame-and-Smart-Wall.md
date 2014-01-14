@@ -34,7 +34,7 @@ Part Number | Name | Price | Quantity | Purchased for v2 Frame
  | [8 mm Shaft Diameter, 12 mm OD](http://www.mcmaster.com/#7804k115/=osevzm) - Moon Gear Ball Bearings | $7.21 | 4 | No 
 2 | **Magnet Subassemblies** | | | 
  | [APW EM-237-24-212 Magnets](http://catalog.apwcompany.com/Asset/6489.pdf) | $61.49 | 2 | No 
- | [Steel Ball Bearing 1" Shaft Diameter, 2" OD] (http://www.mcmaster.com/#60355k509) |  | 4 | No 
+ | [Steel Ball Bearing 1" Shaft Diameter, 2" OD] (http://www.mcmaster.com/#60355k509) | $10.41 | 4 | No 
  | [1800 CPR E3 encoder __" bore](http://www.usdigital.com/products/e3) | $91.90 | 2 | No 
  | [Orbex 312M1-0600 Slip Ring](http://www.slipring.com/Orbex300DataSheet.pdf), modified from 312M1-0300 | $61.00 | 2 | No 
  | [Nylon Unthreaded Spacer 1/8" OD, 1/4" Length, #2 Screw Size 94639A464](http://www.mcmaster.com/#catalog/119/3228/=osf1d3) Possibly switch to 5/16" or 3/8" length | $6.13 /25 | 6 | Yes 
