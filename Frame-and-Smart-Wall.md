@@ -27,7 +27,7 @@ Part Number | Name | Price | Quantity | Purchased for v2 Frame
 1 | **Motor Subassembly** | | | 
  | [Maxon EC 60  Flat motor](http://www.aviton.spb.ru/files/doc/pdf/maxon/ec_60_flat_en.pdf) | $313.55 | 1 | No 
  | [1800 CPR E3 encoder 5/8" bore](http://www.usdigital.com/products/e3) | $91.90 | 1 | No 
- | [Steel Ball Bearing 5/8" Shaft Diameter,1-1/2"OD](http://www.mcmaster.com/#6383k47/=ow6dhi) |  | 2 | No 
+ | [Steel Ball Bearing 5/8" Shaft Diameter,1-1/2"OD](http://www.mcmaster.com/#6383k47/=ow6dhi) | $6.48 |  | No 
  | [S10T05M020S0508](http://sdp-si.com/ss/pdf/80501032.pdf) - Sun Gear | $15.41 | 1 | No 
  | [S10T05M050S0508](http://sdp-si.com/ss/pdf/80501032.pdf) - Moon Gears| $19.53 | 2 | No 
  | [S1E05ZM05S120](http://sdp-si.com/ss/pdf/80501137.PDF) - Ring gear | $50.63 | 1 | No 
