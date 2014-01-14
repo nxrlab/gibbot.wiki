@@ -52,7 +52,7 @@ Part Number | Name | Price | Quantity | Purchased for v2 Frame
  | [Screw 2-56 Thread 7/16" Length](http://www.mcmaster.com/#90272a080)
  | [Screw 4-40 Thread 1/4" Length](http://www.mcmaster.com/#90272a106)
  | [3-48 Thread, 1/8" Long Cup Point Set Screw](http://www.mcmaster.com/#91375a089/=osemis) replacement | 
-
+ | **Total Price** | 
 ## Additional Part Information
 * [Maxon EC 60  Flat motor](http://www.aviton.spb.ru/files/doc/pdf/maxon/ec_60_flat_en.pdf) Wiring:
    * Hall Effect Sensors (Blue Stripe - 5V - GND - H1 - H2 - H3)
