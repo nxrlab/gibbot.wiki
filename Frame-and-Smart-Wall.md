@@ -11,6 +11,7 @@
 ## Bill of Materials
 ###Machined Components
 Part Number | Name | Raw Material Price | Quantity 
+---|---|---|---
 | **Machined Components** | | 
  | Link 1 | | 1 
  | Link 2 | | 1 
