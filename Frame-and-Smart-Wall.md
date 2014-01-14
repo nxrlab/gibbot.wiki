@@ -27,11 +27,11 @@ Part Number | Name | Price | Quantity | Purchased for v2 Frame
 1 | **Motor Subassembly** | | | 
  | [Maxon EC 60  Flat motor](http://www.aviton.spb.ru/files/doc/pdf/maxon/ec_60_flat_en.pdf) | $313.55 | 1 | No 
  | [1800 CPR E3 encoder 5/8" bore](http://www.usdigital.com/products/e3) | $91.90 | 1 | No 
- | [Steel Ball Bearing 5/8" Shaft Diameter,1-1/2"OD](http://www.mcmaster.com/#6383k47/=ow6dhi) | 2 |  | No 
- | Sun Gear [S10T05M020S0508](http://sdp-si.com/ss/pdf/80501032.pdf) | $15.41 | 1 | No 
- | Moon Gears [S10T05M050S0508](http://sdp-si.com/ss/pdf/80501032.pdf) | $19.53 | 2 | No 
- | Ring gear [S1E05ZM05S120](http://sdp-si.com/ss/pdf/80501137.PDF) | $50.63 | 1 | No 
- | Moon Gear Ball Bearings [8 mm Shaft Diameter, 12 mm OD](http://www.mcmaster.com/#7804k115/=osevzm) | $7.21 | 4 | No 
+ | [Steel Ball Bearing 5/8" Shaft Diameter,1-1/2"OD](http://www.mcmaster.com/#6383k47/=ow6dhi) |  | 2 | No 
+ | [S10T05M020S0508](http://sdp-si.com/ss/pdf/80501032.pdf) - Sun Gear | $15.41 | 1 | No 
+ | [S10T05M050S0508](http://sdp-si.com/ss/pdf/80501032.pdf) - Moon Gears| $19.53 | 2 | No 
+ | [S1E05ZM05S120](http://sdp-si.com/ss/pdf/80501137.PDF) - Ring gear | $50.63 | 1 | No 
+ | [8 mm Shaft Diameter, 12 mm OD](http://www.mcmaster.com/#7804k115/=osevzm) - Moon Gear Ball Bearings | $7.21 | 4 | No 
 2 | **Magnet Subassemblies** | | | 
  | [APW 2.37" Magnets](http://catalog.apwcompany.com/Asset/6489.pdf) | 2 |  | No 
  | [Steel Ball Bearing 1" Shaft Diameter, 2" OD] (http://www.mcmaster.com/#60355k509) | 4 |  | No 
