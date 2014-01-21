@@ -22,7 +22,7 @@ The input current limit is set by a sense resistor between the IN and CLN pins a
 
 ![\mathrm{R_{IL} = \frac{I_{LIM} \cdot R_{IS}}{2.5uA}} = \frac{5A\cdot5mOhm}{2.56uA}=10k](http://latex.codecogs.com/png.latex?%5Cmathrm%7BR_%7BIL%7D%20%3D%20%5Cfrac%7BI_%7BLIM%7D%20%5Ccdot%20R_%7BIS%7D%7D%7B2.5uA%7D%7D%20%3D%20%5Cfrac%7B5A%5Ccdot5mOhm%7D%7B2.56uA%7D%3D10k)
 
-The datasheet recommends a 10nF filter capacitor between IIMON and GND although it should be further explored whether this will adversely effect loop stability. The voltage drop across the current sensor can also be read as an output on the IIMON pin. This output is connected to a through-hole pad on this iteration of the board and should be connected to an ADC pin of the PIC in future iterations. 
+The datasheet recommends a 10nF filter capacitor between IIMON and GND. The voltage drop across the current sensor can also be read as an output on the IIMON pin. This output is connected to a through-hole pad on this iteration of the board and should be connected to an ADC pin of the PIC in future iterations. 
 
 ####Charge Current
 The charge current loop monitors the current flowing into the batteries. During the constant current phase of charging this regulation loop will control the voltage level on the DC/DC converter. 
@@ -31,7 +31,7 @@ The charge current limit is set by a sense resistor between the CSP and CSN pins
 
 ![R_{CL} = \frac{I_{CLIM} \cdot R_{CS}}{2.5uA} =\frac{4A\cdot5mOhm}{2.5uA}=8k](http://latex.codecogs.com/gif.latex?%5Cmathrm%7BR_%7BCL%7D%20%3D%20%5Cfrac%7BI_%7BCLIM%7D%20%5Ccdot%20R_%7BCS%7D%7D%7B2.5uA%7D%7D%20%3D%20%5Cfrac%7B4A%5Ccdot5mOhm%7D%7B2.5uA%7D%3D8k)
 
-The datasheet recommends a 10nF filter capacitor between IBMON and GND although it should be further explored whether this will adversely effect the charge current regulation loop stability. The voltage drop across the current sensor can also be read as an output on the IBMON pin. This output is connected to a through-hole pad on this iteration of the board and should be connected to an ADC pin of the PIC in future iterations.  
+The datasheet recommends a 10nF filter capacitor between IBMON and GND. The voltage drop across the current sensor can also be read as an output on the IBMON pin. This output is connected to a through-hole pad on this iteration of the board and should be connected to an ADC pin of the PIC in future iterations.  
 
 ####Battery Voltage
 The battery voltage loop monitors the voltage applied across the batteries. After the constant current phase of charging has charged the batteries up to the float voltage of 3.6V per cell the charging will move into constant voltage mode and the voltage loop will take control of the voltage level on the DC/DC converter. 
