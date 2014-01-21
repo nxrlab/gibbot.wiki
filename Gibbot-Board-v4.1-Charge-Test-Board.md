@@ -75,7 +75,7 @@ Cells | ![V_OUT](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D
  10 | 37.8 | 3.90M
 
 ####Test Setup
-Cells | ![R_BFB1](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BR_%7BBFB1%7D%7D)|  ![R_OFB1](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BR_%7BOFB1%7D%7D) | ![V_{in}](http://latex.codecogs.com/gif.latex?V_%7Bin%7D)
+Cells | ![R_BFB1](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BR_%7BBFB1%7D%7D)|  ![R_OFB1](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BR_%7BOFB1%7D%7D) | ![V_{in}](http://latex.codecogs.com/gif.latex?V_%7Bin%7D) 
 ---|---|---|---
  1  |  3.8 | 275k
  2  |  7.6 | 677k
