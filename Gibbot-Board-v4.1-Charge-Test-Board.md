@@ -74,6 +74,19 @@ Cells | ![V_OUT](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D
  9  | 34.0 | 3.49M
  10 | 37.8 | 3.90M
 
+####Test Setup
+Cells | ![R_BFB1](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BR_%7BBFB1%7D%7D)|  ![R_OFB1](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BR_%7BOFB1%7D%7D) | ![V_{in}](http://latex.codecogs.com/gif.latex?V_%7Bin%7D)
+---|---|---|---
+ 1  |  3.8 | 275k
+ 2  |  7.6 | 677k
+ 3  | 11.3 | 1.08M
+ 4  | 15.1 | 1.48M
+ 5  | 18.9 | 1.88M
+ 6  | 22.7 | 2.29M
+ 7  | 26.5 | 2.69M
+ 8  | 30.2 | 3.09M
+ 9  | 34.0 | 3.49M
+ 10 | 37.8 | 3.90M
 ####Input Voltage
 If the input voltage falls below a threshold where it can no longer power the main board and the charge circuit the controller disables the DC/DC buck converter. The voltage is set by a voltage divider from the input voltage source to GND with VM connected at the junction. The value of R2, the resistor from VM to GND is set to 100k according to the datasheet. R1, the resistor from the input voltage source to VM, will be set so that the voltage input required is equal to V_OUT plus the minimimum voltage drop from the DC/DC buck converter. 
 
