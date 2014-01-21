@@ -38,7 +38,7 @@ The battery voltage loop monitors the voltage applied across the batteries. Afte
 
 For 18650 LiFePO4 batteries the voltage float level is 3.6 times the number of cells in series. The float voltage limit is set by a resistor divider from BAT to FBG with the junction connected to BFB. ![R_BFB2](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BR_%7BBFB2%7D%7D), the resistor between FBG and BFB, will have the datasheet recommended value of 133k. The value of ![R_BFB1](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BR_%7BBFB1%7D%7D) is set using the formula 
 
-![R_{BFB1} = \left ( \frac{V_FLOAT}{1.135} - 1 \right ) \cdot 133kOhm](http://latex.codecogs.com/gif.latex?R_%7BBFB1%7D%20%3D%20%5Cleft%20%28%20%5Cfrac%7BV_FLOAT%7D%7B1.135%7D%20-%201%20%5Cright%20%29%20%5Ccdot%20133kOhm)
+![R_{BFB1} = \left ( \frac{V_{FLOAT}}{1.135} - 1 \right ) \cdot 133kOhm](http://latex.codecogs.com/gif.latex?R_%7BBFB1%7D%20%3D%20%5Cleft%20%28%20%5Cfrac%7BV_%7BFLOAT%7D%7D%7B1.135%7D%20-%201%20%5Cright%20%29%20%5Ccdot%20133kOhm)
 
  Cells | ![V_FLOAT](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BV_%7BFLOAT%7D%7D) | ![R_BFB1](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cbg_white%20%5Cfn_jvn%20%5Cmathrm%7BR_%7BBFB1%7D%7D)
 ---|------|----
