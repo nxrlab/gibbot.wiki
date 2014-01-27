@@ -30,7 +30,7 @@ As seen in the image above, the ground path from the BLDC driver MOSFET H-bridge
 ### Solution
 Better separation of ground path between the high di/dt transients caused by the motor and the ground plane for the digital chips could reduce the noise.
 
-## Improperly designed buck converter feedback loop
+## Insufficient buck converter feedback loop design
 Both the LT1074 and the LT3508 have an RC network that provides loop compensation as shown in the circuit diagram below from the [LT1074 datasheet](http://cds.linear.com/docs/en/datasheet/1074fds.pdf). The compensation loop is shown connected to the VC pin. 
 ![LT1074 Sample Circuit](https://raw.github.com/nxrlab/gibbot/master/Documentation/Wiki/LT1074SampleCircuit.png)
 
