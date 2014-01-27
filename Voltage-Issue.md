@@ -7,7 +7,7 @@ The main control board for the Gibbot will sometimes reset when the robot is swi
 # Possible Cause - Voltage Spikes #
 When the Gibbot is swinging significant spikes on the voltage rails can be seen. The main Gibbot control board supplies 4 different voltage levels to the various actuators and chips. The board takes in 48V from an external 8A power supply. This input is directly connected to the MOSFET bridges on the BLDC motor. The 48V is dropped down to 24V by the (LT1074 buck converter)[http://cds.linear.com/docs/en/datasheet/1074fds.pdf]. The 24V is then dropped down to 12V and 5V by the (LT3508 buck converter)[http://cds.linear.com/docs/en/datasheet/3508fd.pdf].
 
-The voltage spike is correlated with the PWM signal to the motor as shown in Figure 1 below. The voltage spikes also correlated with the torque on the motor, although this can't be seen in the pictures. 
+The voltage spike is correlated with the PWM signal to the motor as shown in Figure 1 below.
 ![Test](https://raw.github.com/nxrlab/gibbot/master/Documentation/Scope%20Pictures/TEK00012.PNG)
 
 The blue line is the signal on the gate of the high side MOSFET that is being driven for the current state of the commutation sequence, it has been scaled down to 10V/division. The purple and green lines are the voltage on the 48V and 24V lines. As the image shows, there is a high amplitude voltage spike on the rising edge of the PWM signal and a slightly smaller voltage spike on the falling edge of the PWM signal. 
