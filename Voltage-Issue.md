@@ -24,7 +24,7 @@ The amplitude of the voltage spikes is much lower on the falling edge.
 
 ## Poor board design - ground path
 As seen in the image above, the ground path from the BLDC driver MOSFET H-bridge to the ground on the power input passes the ground inputs of the entire board. 
-
+![Ground Path](https://raw.github.com/nxrlab/gibbot/master/Documentation/Wiki/GroundPath.png)
 ### Solution
 Better separation of ground planes between the high di/dt transients caused by the motor and the digital chips could reduce the noise.
 
