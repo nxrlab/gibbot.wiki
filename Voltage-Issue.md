@@ -23,13 +23,16 @@ Figure 3 below shows a closeup of the spikes coupled to the falling edge of the 
 The amplitude of the voltage spikes is much lower on the falling edge. 
 
 ## Poor board design - ground path
-As seen in the image above, the ground path from the BLDC driver MOSFET H-bridge to the ground on the power input passes the ground inputs of the entire board. 
+
 ![Ground Path](https://raw.github.com/nxrlab/gibbot/master/Documentation/Wiki/GroundPath.png)
+As seen in the image above, the ground path from the BLDC driver MOSFET H-bridge to the ground on the power input passes the ground inputs of the entire board. 
+
 ### Solution
 Better separation of ground planes between the high di/dt transients caused by the motor and the digital chips could reduce the noise.
 
 ## Improperly designed buck converter feedback loop
 Both the LT1074 and the LT3508 have an RC network that provides loop compensation as shown in the circuit diagram below from the [LT1074 datasheet](http://cds.linear.com/docs/en/datasheet/1074fds.pdf). The compensation loop is shown connected to the VC pin. 
+![LT1074 Sample Circuit](https://raw.github.com/nxrlab/gibbot/master/Documentation/Wiki/LT1074SampleCircuit.png)
 
 ## Power Supply Voltage Droop
 The power supply is only intended to supply up to 8A. According to [the motor datasheet](http://www.aviton.spb.ru/files/doc/pdf/maxon/ec_60_flat_en.pdf) the starting current is 43.8A. During periods of high load, such as when the motor is driving against the direction of motion, it is possible that the motor is trying to sink this amount of current for a brief period of time. This could cause a droop in the power supply that coupled with the transients in the buck converter design could lead to the oscillations observed on the voltage lines. 
