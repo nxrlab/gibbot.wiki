@@ -28,6 +28,7 @@ The amplitude of the voltage spikes is much lower on the falling edge.
 As seen in the image above, the ground path from the BLDC driver MOSFET H-bridge to the ground on the power input passes the ground inputs of the entire board. 
 
 **Solution**
+
 Better separation of ground path between the high di/dt transients caused by the motor and the ground plane for the digital chips could reduce the noise.
 
 ### Insufficient buck converter feedback loop design
@@ -41,4 +42,5 @@ The network for the LT1074 has R = 2.7kOhm and C = .01uF. These values were chos
 The power supply is only intended to supply up to 8A. According to [the motor datasheet](http://www.aviton.spb.ru/files/doc/pdf/maxon/ec_60_flat_en.pdf) the starting current is 43.8A. During periods of high load, such as when the motor is driving against the direction of motion, it is possible that the motor is trying to sink this amount of current for a brief period of time. This could cause a droop in the power supply that coupled with transients caused by the buck converter design could lead to the oscillations observed on the voltage lines. 
 
 **Solution**
+
 The board will eventually powered by a stack of LiFePO4 rechargeable batteries. According to [the battery datasheet](http://www.all-battery.com/datasheet/30072-0_datasheet.pdf) the batteries have a maximum discharge rate of 25A, which is much closer to the 43.8A required by the motor. It is possible that this problem will not be an issue with the battery powered version of the board. 
