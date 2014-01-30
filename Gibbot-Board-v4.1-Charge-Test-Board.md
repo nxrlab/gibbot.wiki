@@ -91,8 +91,7 @@ Cells | ![R_BFB1](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7
 ####Input Voltage
 The input voltage pin VM measures the input voltage through a voltage divider. If the input voltage level drops below a given threshold the controller will pull the RST pin low. If this pin were connected to the EN of a buck converter it disable the buck converter and consequently cutting power to the batteries and VOUT. An LED was connected to the RST pin so that instead of shutting down the buck converter, the LED provides a visual indicator if the voltage is too low. 
 The voltage is set by a voltage divider from the input voltage source to GND with VM connected at the junction. The value of R2, the resistor from VM to GND is set to 100k according to the datasheet.
-![R_{VM1} = \frac{R_VM1 \cdot 1.193V}{V_{MIN}-1.193V}]()
-R_3 = \frac{R_{NTC cold}- R_{NTC hot}}{2.461}= \frac{55k - 1.75k}{2.461} = 21.6k
+![R_{VM1} = \frac{R_VM1 \cdot 1.193V}{V_{MIN}-1.193V}](Equation maker not working)
  R1, the resistor from the input voltage source to VM, will be set so that the voltage input required is equal to V_OUT plus the minimimum voltage drop from the DC/DC buck converter. 
 
 ####MOSFETs
