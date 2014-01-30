@@ -4,6 +4,8 @@ The main control board for the Gibbot will sometimes reset when the robot is swi
  * Resets do not happen at consistent intervals, sometimes the robot resets after 2 swings back-and-forth, sometimes after 10
  * Resets tend to happen at times when the motor torque is higher, such as when the motor is driving in the opposite direction that the lower link is swinging.
 
+##Source Files
+Here are links to download the eagle (schematic)[https://github.com/nxrlab/gibbot/blob/master/PCB/Gibbot%20v3/Gibbot%20v3.sch?raw=true] and (board layout)[https://github.com/nxrlab/gibbot/blob/master/PCB/Gibbot%20v3/Gibbot%20v3.brd?raw=true] can be found.
 ## Possible Cause - Voltage Spikes
 When the Gibbot is swinging significant spikes on the voltage rails can be seen. The main Gibbot control board supplies 4 different voltage levels to the various actuators and chips. The board takes in 48V from an external 8A power supply. This input is directly connected to the MOSFET bridges on the BLDC motor. The 48V is dropped down to 24V by the [LT1074 buck converter](http://cds.linear.com/docs/en/datasheet/1074fds.pdf). The 24V is then dropped down to 12V and 5V by the [LT3508 buck converter](http://cds.linear.com/docs/en/datasheet/3508fd.pdf).
 
