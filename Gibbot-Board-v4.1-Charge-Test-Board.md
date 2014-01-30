@@ -87,8 +87,13 @@ Cells | ![R_BFB1](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7
  8  | 30.2 | 3.09M
  9  | 34.0 | 3.49M
  10 | 37.8 | 3.90M
+
 ####Input Voltage
-If the input voltage falls below a threshold where it can no longer power the main board and the charge circuit the controller disables the DC/DC buck converter. The voltage is set by a voltage divider from the input voltage source to GND with VM connected at the junction. The value of R2, the resistor from VM to GND is set to 100k according to the datasheet. R1, the resistor from the input voltage source to VM, will be set so that the voltage input required is equal to V_OUT plus the minimimum voltage drop from the DC/DC buck converter. 
+The input voltage pin VM measures the input voltage through a voltage divider. If the input voltage level drops below a given threshold the controller will pull the RST pin low. If this pin were connected to the EN of a buck converter it disable the buck converter and consequently cutting power to the batteries and VOUT. An LED was connected to the RST pin so that instead of shutting down the buck converter, the LED provides a visual indicator if the voltage is too low. 
+The voltage is set by a voltage divider from the input voltage source to GND with VM connected at the junction. The value of R2, the resistor from VM to GND is set to 100k according to the datasheet.
+![R_{VM1} = \frac{R_VM1 \cdot 1.193V}{V_{MIN}-1.193V}]()
+R_3 = \frac{R_{NTC cold}- R_{NTC hot}}{2.461}= \frac{55k - 1.75k}{2.461} = 21.6k
+ R1, the resistor from the input voltage source to VM, will be set so that the voltage input required is equal to V_OUT plus the minimimum voltage drop from the DC/DC buck converter. 
 
 ####MOSFETs
 Two P-Channel MOSFETs control the flow of current from the input and to the batteries. A MOSFET between IID and CSP controls the flow of power from the input source. A MOSFET between CSN and BAT controls the power flowing in and out of the batteries. 
@@ -205,6 +210,11 @@ R2 in the resistor divider network is set to 2.21k, the value of R1 is determine
 
 ![V_{OUT}](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7BOUT%7D) should be higher than the maximum ![V_{OUT}](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cdpi%7B100%7D%20%5Cfn_phv%20V_%7BOUT%7D) required by the charge controller. 
 
+###Board Issues
+* The anode of the LEDs connected to CHRG and FLT should be pulled up to a higher voltage input, they are currently connected to GND.
+* The reset pin should be connected to an LED, through a resistor, with the anode of the LED connected to a higher voltage input.
+
+
 ###Last Second Additions
 The board has a set of test footprints for a few different varieties of JST board-to-wire connectors. The connectors on the board are:
 * JST ACH male header [2 position](http://www.digikey.com/product-detail/en/BM02B-ACHSS-GAN-TF(LF\)(SN\)/455-2202-1-ND/1647794) and [3 position](http://www.digikey.com/product-detail/en/BM03B-ACHSS-GAN-TF(LF\)(SN\)/455-2203-1-ND/1647795)
@@ -219,6 +229,8 @@ The board has a set of test footprints for a few different varieties of JST boar
   * Mates with [JST PH series housing](http://www.digikey.com/product-detail/en/PHR-4/455-1164-ND/608606) with [PH series 2mm crimp pins](http://www.digikey.com/product-detail/en/SPH-002T-P0.5L/455-2148-1-ND/1634657)
 
 The board also has a simple circuit for powering the LEDs on the steel wall.
+
+
 
 
 http://www.codecogs.com/latex/eqneditor.php
