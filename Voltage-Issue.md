@@ -26,6 +26,7 @@ The amplitude of the voltage spikes is much lower on the falling edge.
 ### Poor board design - ground path
 
 ![Ground Path](https://raw.github.com/nxrlab/gibbot/master/Documentation/Wiki/GroundPath.png)
+
 As seen in the image above, the ground path from the BLDC driver MOSFET H-bridge to the ground on the power input passes the ground inputs of the entire board. 
 
 **Solution**
