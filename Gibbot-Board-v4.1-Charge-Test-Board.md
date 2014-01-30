@@ -88,6 +88,13 @@ Cells | ![R_BFB1](http://latex.codecogs.com/png.latex?%5Cinline%20%5Cdpi%7B100%7
  9  | 34.0 | 3.49M
  10 | 37.8 | 3.90M
 
+Vin is the minimum Vin required to charge the circuit. It is calculated from the LT1074 datasheet based on the equation for duty cycle and the limitation that the maximum duty cycle is 90%. 
+![V_{IN} = \frac{V_O + V_f}{90%} + V_{SW}]
+
+Where:
+![V_{SW}] = Switching voltage of LT1074 ~ 2V
+![V_{f}] = Diode forward voltage = 0.48 for PDS760
+
 ####Input Voltage
 The input voltage pin VM measures the input voltage through a voltage divider. If the input voltage level drops below a given threshold the controller will pull the RST pin low. If this pin were connected to the EN of a buck converter it disable the buck converter and consequently cutting power to the batteries and VOUT. An LED was connected to the RST pin so that instead of shutting down the buck converter, the LED provides a visual indicator if the voltage is too low. 
 The voltage is set by a voltage divider from the input voltage source to GND with VM connected at the junction. The value of R2, the resistor from VM to GND is set to 100k according to the datasheet.
