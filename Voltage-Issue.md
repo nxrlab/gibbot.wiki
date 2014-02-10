@@ -1,8 +1,9 @@
 ## Problem
-The main control board for the Gibbot will sometimes reset when the robot is swinging.
+The main control board for the Gibbot will reset sporadically when the robot is swinging. We attempted to better understand the issue and were able to determine three additional characteristics of the issue:
  * The board does not reset if the robot is not swinging. 
  * Resets do not happen at consistent intervals, sometimes the robot resets after 2 swings back-and-forth, sometimes after 10
- * Resets tend to happen at times when the motor torque is higher, such as when the motor is driving in the opposite direction that the lower link is swinging.
+ * Resets tend to happen at times when the motor torque is higher, such as when the motor is driving against the direction in which lower link is swinging.
+
 Here are links to download the eagle [schematic](https://github.com/nxrlab/gibbot/blob/master/PCB/Gibbot%20v3/Gibbot%20v3.sch?raw=true), [library](https://github.com/nxrlab/gibbot/blob/master/PCB/Gibbot%20v3/Gibbot.lbr?raw=true) and [board layout](https://github.com/nxrlab/gibbot/blob/master/PCB/Gibbot%20v3/Gibbot%20v3.brd?raw=true).
 
 ## Possible Cause - Voltage Spikes
