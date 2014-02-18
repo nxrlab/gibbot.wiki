@@ -16,5 +16,7 @@ Implement electronics on robot | put an [H-bridge, current sensor](http://www.po
 Implement PI current control | PI controller with tunable gains that can be set over XBee | plot current over time and show current converge to desired current value with gains tuned in real-time | 3/14 demo current controller|
 
 # PCB
+Task | Deliverable | Demo | Demo Date |
+----|------|----|----|
 Redesign PCB to work at 24 V | A PCB with no PIC resets when motor is operating at maximum power (limited by power supply) over an extended period of time | Motor is operated at full power for a 24-hour period with the PIC sending a “heart beat” to the PC at 50 Hz without any resets logged by the system | 2/21 (rush) order new board; 3/4 24-hour test|
 Automate PCB assembly | PCB "coordinates" file, cost of assembly, and instructions on wiki on how to create coordinates from Eagle | Anyone can their own "coordinates" file from reading the wiki alone | 3/15 wiki is ready|
