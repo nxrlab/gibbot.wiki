@@ -6,7 +6,7 @@ Battery housing | Battery housing for 5 batteries with wires that connect the ba
 Make a CAD model | CAD drawings and assembly files  | Shrink current Gibbot to within 15% of all physical parameters found in Kinea's Gibbot. | 4/4 place all finished CAD drawings in repository.|
 3-D print frame | A 3-D printed frame of the Gibbot | An assembled prototype of the frame | 2/28 quote for printed part; 4/11 robot frame|
 Generate materials list | materials and vendors documented on wiki | None | 4/4 materials on wiki|
-Generate a list of potential vendors to fabricate robot | list of vendors, pricing, lead times, and files needed for fabrication | None | 4/4 submit vendors|
+Generate a list of potential vendors to fabricate robot | list of vendors, pricing, lead times, and files needed for fabrication | None | 4/11 submit vendors|
 
 # Controls
 
