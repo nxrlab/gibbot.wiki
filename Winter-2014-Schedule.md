@@ -12,7 +12,7 @@ Generate a list of potential vendors to fabricate robot | list of vendors, prici
 Task | Deliverable | Demo | Demo Date |
 ----|------|----|----|
 Design double pendulum | A double pendulum  that can swing freely with LED markers for tracking, a motor, and a space for electronics | double pendulum attached to wall | 2/21 place order for all materials; 2/28 assembled robot |
-Implement electronics on robot | put an H-bridge, XBee, current sensor, and PIC on the top pendulum's link | show pendulum swinging under PIC control | 2/28 show pendulum swinging |
+Implement electronics on robot | put an [H-bridge, current sensor](http://www.pololu.com/product/1212), XBee, and PIC on the top pendulum's link | show pendulum swinging under PIC control | 2/28 show pendulum swinging |
 Implement PI current control | PI controller with tunable gains that can be set over XBee | plot current over time and show current converge to desired current value with gains tuned in real-time | 3/14 demo current controller|
 
 # PCB
