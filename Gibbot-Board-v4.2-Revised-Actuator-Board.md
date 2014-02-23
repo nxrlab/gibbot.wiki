@@ -4,7 +4,7 @@ Each aspect of the design is documented below. Descriptions of design features t
 
 ##IR LEDs##
 The vision system is able to track the robot using [850 nm IR LEDs](http://www.naturalpoint.com/optitrack/static/documents/850%20nm%20IR%20LED%20Data%20Sheet.pdf) purchased from Optitrack, the maker of the vision system camera. There are three clusters of LEDs mounted on the cover plate of the Gibbot: a cluster of 3 LEDs at the top magnet, 1 LED at the motor and a cluster of 2 LEDS at the bottom magnet. In order to reduce wiring the LEDs are wired in series. The resistors needed for each LED connection are calculated below.
-  | Typical | Maximum
+ A | Typical | Maximum
 --|--|--
 Vf | 1.6V | 1.45V
 if | 100mA | 50mA
