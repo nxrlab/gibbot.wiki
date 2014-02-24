@@ -13,4 +13,16 @@ The vision system is able to track the robot using [850 nm IR LEDs](http://www.n
 Vf | 1.6V | 1.45V
 If | 100mA | 50mA
 
+{| border="1" cellpadding="20" cellspacing="0"
+|+ align="bottom" style="color:#e76700;" |''Food complements''
+|-
+|Orange
+|Apple
+|-
+|Bread
+|Pie
+|-
+|Butter
+|Ice cream 
+|}
 
