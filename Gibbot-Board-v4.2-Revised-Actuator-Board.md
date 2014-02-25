@@ -26,3 +26,5 @@ If | 100mA | 50mA
 |Ice cream 
 |}
 
+XBee LEDs were added based on the [UARTSBee from SeeedStudios](http://www.seeedstudio.com/wiki/UartSBee_V4)
+
