@@ -18,6 +18,8 @@ Part Number | Name | Raw Material | Raw Material Price | Quantity
  | Magnet mount 2 | [3" DIA x 6"](http://www.mcmaster.com/#8974K82)| $31.89 | 1 
  | Magnet encoder shaft | 2x [5/8" DIA x 6"](http://www.mcmaster.com/#8974K48) | $2.51 | 2 
  | Delrin + rubber assembly | | 2 
+ |   Neoprene | | $23.38 | 1
+ |   Delrin Rod
  | Bridge | | 1 
  | Motor encoder shaft | | 1 
 
