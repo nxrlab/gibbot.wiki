@@ -14,9 +14,9 @@ Part Number | Name | Raw Material | Raw Material Price | Quantity
 ---|---|---|---|---
  | Link 1 | 2x [2" x 4" x 2' ABS](http://www.mcmaster.com/#8712k311/=q92s4m)| $98.50 | 1 
  | Link 2 | 2x [2" x 4" x 2' ABS](http://www.mcmaster.com/#8712k311/=q92s4m)| $98.50 | 1 
- | Magnet mount 1 | | 1 
- | Magnet mount 2 | | 1 
- | Magnet encoder shaft | | 2 
+ | Magnet mount 1 | [3" DIA x 6"](http://www.mcmaster.com/#8974K82)| $31.89 | 1 
+ | Magnet mount 2 | [3" DIA x 6"](http://www.mcmaster.com/#8974K82)| $31.89 | 1 
+ | Magnet encoder shaft | 2x [5/8" DIA x 6"](http://www.mcmaster.com/#8974K48) | $2.51 | 2 
  | Delrin + rubber assembly | | 2 
  | Bridge | | 1 
  | Motor encoder shaft | | 1 
