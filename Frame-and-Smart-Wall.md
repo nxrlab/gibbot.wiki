@@ -17,7 +17,7 @@ Part Number | Name | Raw Material | Raw Material Price | Quantity
  | Magnet mount 1 | [3" DIA x 6"](http://www.mcmaster.com/#8974K82)| $31.89 | 1 
  | Magnet mount 2 | [3" DIA x 6"](http://www.mcmaster.com/#8974K82)| $31.89 | 1 
  | Magnet encoder shaft | 2x [5/8" DIA x 6"](http://www.mcmaster.com/#8974K48) | $2.51 | 2 
- | Delrin + rubber assembly | | 2 
+ | Delrin + rubber assembly | | | 2 
  |  * Neoprene | | $23.38 | 1
  |  * Delrin Rod
  | Bridge | | | 1 
@@ -54,7 +54,6 @@ Part Number | Name | Price | Quantity | Purchased for v2 Frame
  | [Screw 2-56 Thread 7/16" Length](http://www.mcmaster.com/#90272a080)
  | [Screw 4-40 Thread 1/4" Length](http://www.mcmaster.com/#90272a106)
  | [3-48 Thread, 1/8" Long Cup Point Set Screw](http://www.mcmaster.com/#91375a089/=osemis) replacement | 
- | **Total Price** | **$1016.29**
 5 | **Cover** | | |
  | [Optitrack LED markers](http://www.naturalpoint.com/optitrack/products/suits-markers/) | $20 / 10 | 6 | Yes 
 
