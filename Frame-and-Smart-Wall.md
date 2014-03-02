@@ -20,8 +20,8 @@ Part Number | Name | Raw Material | Raw Material Price | Quantity
  | Delrin + rubber assembly | | 2 
  |  * Neoprene | | $23.38 | 1
  |  * Delrin Rod
- | Bridge | | 1 
- | Motor encoder shaft | | 1 
+ | Bridge | | | 1 
+ | Motor encoder shaft | | | 1 
 
 ###Purchased Components
 Part Number | Name | Price | Quantity | Purchased for v2 Frame
