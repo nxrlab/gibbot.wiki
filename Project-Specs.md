@@ -1,42 +1,17 @@
 #Year Milestones
-Winter 399 Goals
-* Implement Spong swing up controller
-  * Measure physical parameters of robot (mass, moment of inertia, lengths)
-  * Start from straight down, swing past horizontal
-  * Include user interface, shows energy level, robot state, modify control gains
-  * Minimally implement with vision system data, current sensor data and/or encoder data
-     * Additionally include 9-axis sensor data if possible
-  * Send commands over XBee at ~30 Hz
 
-##Winter '14
-* Find advisor for power electronics
-* Sensors and actuators programmed, calibrated, tested, debugged
-* Battery system usable and safe
-* Delrin assembly tested
-* Magnet mounts fixed
-* Robot can swing up while tethered
-
-##Spring '14
-* 398 team delivers a frame
-* Battery system tested, debugged
-* Robot is able to swing untethered
-
-## Summer-Fall-Winter '14
-* Integrate 398 system
-* Fix bugs
-* Endurance testing
-* Acrobatics programming
-* User interface design
+#Motor
+[EC 60 flat Maxon Motor](http://www.maxonmotorusa.com/medias/sys_master/8807047168030/13-224-EN.pdf)
 
 
 #Sensors 
-Names | Verification Tests | Status | Initial
----|---|---|---
+Names | Verification Tests | Status |
+---|---|---|
 3 Rotary Encoders | Detect +/- 90 deg accurately, verified with plots | Completed on 2 of 3 encoders | 
 2 9-axis sensors | Accelerometer accurately detects downward slope, Gyro shows angular velocity detected by encoders | Sensor not installed | 
 1 Current sensors | Reading is stable at constant current consumption, current reading agrees with external multimeter | Testing not completed | 
-2 Battery managers | Battery voltage readings change in line with expected charging curve | Battery system not completed | AG
-Vision system | Vision system detects robot correctly at measured increments along board, Frames per second test | Completed | NE
+2 Battery managers | Battery voltage readings change in line with expected charging curve | Battery system not completed |
+Vision system | Vision system detects robot correctly at measured increments along board, Frames per second test | Completed |
 
 Sensors should be able to detect:
 * maximum angular velocity of 9.3 rad/s
