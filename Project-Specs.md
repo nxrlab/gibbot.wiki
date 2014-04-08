@@ -2,6 +2,7 @@
 
 200 W (50 V @ 4 A) power source attached to the wall.
 10 A max discharge for 24 V motor
+48 V/25 A H-bridge 
 
 
 #Sensors 
