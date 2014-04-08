@@ -1,7 +1,7 @@
 #Year Milestones
 
-#Motor
-[EC 60 flat Maxon Motor](http://www.maxonmotorusa.com/medias/sys_master/8807047168030/13-224-EN.pdf)
+200 W (50 V @ 4 A) power source attached to the wall.
+10 A max discharge for 24 V motor
 
 
 #Sensors 
