@@ -37,19 +37,16 @@ Sensor Data | Units | Data Type
 
 Although this method works and has its benefits, there are some problems with sending all the data out in a string.  The main issue has to deal with the speed of sending.  Once the dsPIC receives the command to start the data transfer until completion was timed at about 60 ms.  This corresponds to roughly 16Hz if it was constantly streaming out data.  This is much slower than the 30Hz update rate desired for the user interface GUI.
 
-After timing different functions during the data transfer, it was discovered that the primary culprit for the slow speed was the sprintf function, which took about 33-40 ms with printf taking 11 ms.  To increase the data transfer speed and meet the 30Hz goal, the string format was abandoned and replaced with a data stream format discussed more in the [data stream format][section-Data Stream Format.
+After timing different functions during the data transfer, it was discovered that the primary culprit for the slow speed was the sprintf function, which took about 33-40 ms with printf taking 11 ms.  To increase the data transfer speed and meet the 30Hz goal, the string format was abandoned and replaced with a data stream format discussed more in the data stream format section.
 
 ### Data Stream Format
 In the data stream format, the functions sprintf and printf are no longer used as they slowed down the data transfer rate to a speed below the desired 30Hz update rate.  Instead, a struct was used.  After converting all the counts to their corresponding real-world values, they are put into a struct, before the whole struct is sent out in a stream of characters.
 
-Information about how the data is sent out in the data stream format can be seen in Table \ref{tab:datastream}, where the first entry corresponds to the first data value sent out.
+Information about how the data is sent out in the data stream format can be seen in the table below, where the first entry corresponds to the first data value sent out.
 
-\begin{table}[h]
-	\centering
-	\begin{tabular}{|l|l|l|l|}
-		\hline
-		\textbf{\large{Sensor Data}} & \textbf{\large{Units}} & \textbf{\large{Data Type}} & \textbf{\large{\# of Bytes}} \\ \hline
-		Lower Magnet Angle & ° & int & 2 \\ \hline
+Sensor Data | Units | Data Type | # of Bytes
+---|---|---|---
+|Lower Magnet Angle | ° | int | 2
 		Motor Angle & ° & int & 2 \\ \hline
 		Top Magnet Angle & ° & int & 2 \\ \hline
 		Motor Current & A & float & 4 \\ \hline
