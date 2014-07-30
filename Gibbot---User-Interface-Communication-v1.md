@@ -17,7 +17,7 @@ Information about the data sent can be found in Table \ref{tab:string_sensor}, w
 	\centering
 	\begin{tabular}{|l|l|l|}
 		\hline
-		\textbf{\large{Sensor Data}} & \textbf{\large{Units}} & \textbf{\large{Data Type}} \\ 		\hline
+		**Sensor Data** & \textbf{\large{Units}} & \textbf{\large{Data Type}} \\ 		\hline
 		Lower Magnet Angle & \textdegree & \%i \\ \hline
 		Motor Angle & \textdegree & \%i \\ \hline
 		Top Magnet Angle & \textdegree & \%i \\ \hline
