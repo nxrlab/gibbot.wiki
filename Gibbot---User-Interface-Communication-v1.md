@@ -8,7 +8,7 @@ Converting the values on the dsPIC as opposed to the PC as the benefit that if t
 
 Another benefit is that if the robot is not moving, some of the data, such as the encoder values and others, are not going to be changing, thusly the time between updates can be slowed down if wanted during these idle times and then sped back up during active times.
 
-\subsection{String Format}
+### String Format
 After converting all the data to their real-world values, the data was then made into a string using the sprintf command.  After this was completed, the data was sent over the XBee link using the printf command.  The main benefit of this format is that when the data is received, no typecasting or conversion is necessary as all the data is human-readable.
 
 Information about the data sent can be found in Table \ref{tab:string_sensor}, where the first entry corresponds to the first data value sent out.
@@ -46,7 +46,7 @@ Although this method works and has its benefits, there are some problems with se
 
 After timing different functions during the data transfer, it was discovered that the primary culprit for the slow speed was the sprintf function, which took about 33-40 ms with printf taking 11 ms.  To increase the data transfer speed and meet the 30Hz goal, the string format was abandoned and replaced with a data stream format discussed more in Section \ref{sec:datastream}.
 
-\subsection{Data Stream Format}
+### Data Stream Format
 In the data stream format, the functions sprintf and printf are no longer used as they slowed down the data transfer rate to a speed below the desired 30Hz update rate.  Instead, a struct was used.  After converting all the counts to their corresponding real-world values, they are put into a struct, before the whole struct is sent out in a stream of characters.
 
 Information about how the data is sent out in the data stream format can be seen in Table \ref{tab:datastream}, where the first entry corresponds to the first data value sent out.
