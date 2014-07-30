@@ -1,10 +1,8 @@
-Date:  July 30, 2016  
-
 ## Communication Method
 To communication between the robot and a PC, XBee wireless communication is being used.  One XBee is connected to the PC being used for the user interface, while the second XBee is attached to the primary control board inside the robot.  Currently, the baud rate being used for this communication is 115,200 bps; however, it should be noted that this speed for the XBee is really 111,111 bps.
 
 ## Communication Protocol
-As of Date  , the current protocol involves sending a command to the robot to initiate the data transfer.  In the code at present this character is 'q'.  Once the robot receives this command, it will request all the data (encoder values, current, IMU data, etc.) and convert all of them from counts to their real-world value (i.e. angles (°), angular accelerations (°/s), linear accelearation (g), etc.).
+As of July 30, 2016, the current protocol involves sending a command to the robot to initiate the data transfer.  In the code at present this character is 'q'.  Once the robot receives this command, it will request all the data (encoder values, current, IMU data, etc.) and convert all of them from counts to their real-world value (i.e. angles (°), angular accelerations (°/s), linear accelearation (g), etc.).
 
 Converting the values on the dsPIC as opposed to the PC as the benefit that if the resolution of any of the sensors is changed, the data received by the PC will already be updated to these changes; whereas, if the data is converted on the PC, changing sensor resolution on the board will result in changing code on the PC.
 
@@ -13,7 +11,7 @@ Another benefit is that if the robot is not moving, some of the data, such as th
 ### String Format
 After converting all the data to their real-world values, the data was then made into a string using the sprintf command.  After this was completed, the data was sent over the XBee link using the printf command.  The main benefit of this format is that when the data is received, no typecasting or conversion is necessary as all the data is human-readable.
 
-Information about the data sent can be found in Table \ref{tab:string_sensor}, where the first entry corresponds to the first data value sent out.
+Information about the data sent can be found in the table below, where the first entry corresponds to the first data value sent out.
 
 Sensor Data | Units | Data Type 
 ---|---|---|---
@@ -39,7 +37,7 @@ Sensor Data | Units | Data Type
 
 Although this method works and has its benefits, there are some problems with sending all the data out in a string.  The main issue has to deal with the speed of sending.  Once the dsPIC receives the command to start the data transfer until completion was timed at about 60 ms.  This corresponds to roughly 16Hz if it was constantly streaming out data.  This is much slower than the 30Hz update rate desired for the user interface GUI.
 
-After timing different functions during the data transfer, it was discovered that the primary culprit for the slow speed was the sprintf function, which took about 33-40 ms with printf taking 11 ms.  To increase the data transfer speed and meet the 30Hz goal, the string format was abandoned and replaced with a data stream format discussed more in Section \ref{sec:datastream}.
+After timing different functions during the data transfer, it was discovered that the primary culprit for the slow speed was the sprintf function, which took about 33-40 ms with printf taking 11 ms.  To increase the data transfer speed and meet the 30Hz goal, the string format was abandoned and replaced with a data stream format discussed more in the [data stream format][section-Data Stream Format.
 
 ### Data Stream Format
 In the data stream format, the functions sprintf and printf are no longer used as they slowed down the data transfer rate to a speed below the desired 30Hz update rate.  Instead, a struct was used.  After converting all the counts to their corresponding real-world values, they are put into a struct, before the whole struct is sent out in a stream of characters.
