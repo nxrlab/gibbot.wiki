@@ -16,11 +16,11 @@ Information about the data sent can be found in Table \ref{tab:string_sensor}, w
 Sensor Data | Units | Data Type 
 ---|---|---|---
 |Lower Magnet Angle | &deg | %i 
-Motor Angle & \textdegree & \%i \\ \hline
-		Top Magnet Angle & \textdegree & \%i \\ \hline
-		Motor Current & A & \%05.2f \\ \hline
-		Motor Torque & mNm & \%05.2f \\ \hline
-		Motor Temperature & \textdegree~C & \%5.2f \\ \hline
+|Motor Angle | \textdegree | %i
+|Top Magnet Angle | \textdegree | %i
+|Motor Current | A | %05.2f
+|Motor Torque | mNm | %05.2f
+|Motor Temperature | \textdegree~C | %5.2f
 		Battery Voltage & V (or percentage) & \%4.2f \\ \hline
 		Accelerometer-X (Primary) & g & \%5.4f \\ \hline
 		Accelerometer-Y (Primary) & g & \%5.4f \\ \hline
