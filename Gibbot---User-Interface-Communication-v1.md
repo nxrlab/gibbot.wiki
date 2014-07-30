@@ -65,5 +65,6 @@ Sensor Data | Units | Data Type | # of Bytes
 |Gyroscope-X (Secondary) | °/s | float | 4
 |Gyroscope-Y (Secondary) | °/s | float | 4
 |Gyroscope-Z (Secondary) | °/s | float | 4
+|**Total**|||**70**
 
 Although the data received is no longer human-readable, there is a huge improvement as to the data transfer speed.  The total time from when the start transfer command was received until completion was only 10 ms as compared to 60 ms when the string format was utilized.  This would allow for 100Hz if constantly streaming, thus meeting the 30Hz goal and allowing additional time for sending the command over.
