@@ -47,31 +47,23 @@ Information about how the data is sent out in the data stream format can be seen
 Sensor Data | Units | Data Type | # of Bytes
 ---|---|---|---
 |Lower Magnet Angle | ° | int | 2
-		Motor Angle & ° & int & 2 \\ \hline
-		Top Magnet Angle & ° & int & 2 \\ \hline
-		Motor Current & A & float & 4 \\ \hline
-		Motor Torque & mNm & float & 4 \\ \hline
-		Motor Temperature & °C & float & 4 \\ \hline
-		Battery Voltage & V (or percentage) & float & 4  \\ \hline
-		Accelerometer-X (Primary) & g & float & 4 \\ \hline
-		Accelerometer-Y (Primary) & g & float & 4 \\ \hline
-		Accelerometer-Z (Primary) & g & float & 4 \\ \hline
-		Gyroscope-X (Primary) & °/s & float & 4 \\ \hline
-		Gyroscope-Y (Primary) & °/s & float & 4 \\ \hline
-		Gyroscope-Z (Primary) & °/s & float & 4 \\ \hline
-		Accelerometer-X (Secondary) & g & float & 4 \\ \hline
-		Accelerometer-Y (Secondary) & g & float & 4 \\ \hline
-		Accelerometer-Z (Secondary) & g & float & 4 \\ \hline
-		Gyroscope-X (Secondary) & °/s & float & 4 \\ \hline
-		Gyroscope-Y (Secondary) & °/s & float & 4 \\ \hline
-		Gyroscope-Z (Secondary) & °/s & float & 4 \\ \hline
-		\textbf{Total} & & & \textbf{70} \\ \hline
-	\end{tabular}
-	\caption{Sensor Data for Data Stream}
-	\label{tab:datastream}
-\end{table}
+|Motor Angle | ° | int | 2
+|Top Magnet Angle | ° | int | 2
+|Motor Current | A | float | 4 
+|Motor Torque | mNm | float | 4 
+|Motor Temperature | °C | float | 4
+|Battery Voltage | V (or percentage) | float | 4 
+|Accelerometer-X (Primary) | g | float | 4 
+|Accelerometer-Y (Primary) | g | float | 4
+|Accelerometer-Z (Primary) | g | float | 4
+|Gyroscope-X (Primary) | °/s | float | 4 
+|Gyroscope-Y (Primary) | °/s | float | 4
+|Gyroscope-Z (Primary) | °/s | float | 4
+|Accelerometer-X (Secondary) | g | float | 4
+|Accelerometer-Y (Secondary) | g | float | 4
+|Accelerometer-Z (Secondary) | g | float | 4
+|Gyroscope-X (Secondary) | °/s | float | 4
+|Gyroscope-Y (Secondary) | °/s | float | 4
+|Gyroscope-Z (Secondary) | °/s | float | 4
 
 Although the data received is no longer human-readable, there is a huge improvement as to the data transfer speed.  The total time from when the start transfer command was received until completion was only 10 ms as compared to 60 ms when the string format was utilized.  This would allow for 100Hz if constantly streaming, thus meeting the 30Hz goal and allowing additional time for sending the command over.
-\label{sec:datastream}
-
-\end{document}
