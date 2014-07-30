@@ -2,7 +2,7 @@
 To communication between the robot and a PC, XBee wireless communication is being used.  One XBee is connected to the PC being used for the user interface, while the second XBee is attached to the primary control board inside the robot.  Currently, the baud rate being used for this communication is 115,200 bps; however, it should be noted that this speed for the XBee is really 111,111 bps.
 
 ## Communication Protocol
-As of \today, the current protocol involves sending a command to the robot to initiate the data transfer.  In the code at present this character is 'q'.  Once the robot receives this command, it will request all the data (encoder values, current, IMU data, etc.) and convert all of them from counts to their real-world value (i.e. angles (degrees), angular accelerations (degrees/s), linear accelearation (g), etc.).
+As of \today, the current protocol involves sending a command to the robot to initiate the data transfer.  In the code at present this character is 'q'.  Once the robot receives this command, it will request all the data (encoder values, current, IMU data, etc.) and convert all of them from counts to their real-world value (i.e. angles (°), angular accelerations (°/s), linear accelearation (g), etc.).
 
 Converting the values on the dsPIC as opposed to the PC as the benefit that if the resolution of any of the sensors is changed, the data received by the PC will already be updated to these changes; whereas, if the data is converted on the PC, changing sensor resolution on the board will result in changing code on the PC.
 
@@ -15,25 +15,25 @@ Information about the data sent can be found in Table \ref{tab:string_sensor}, w
 
 Sensor Data | Units | Data Type 
 ---|---|---|---
-|Lower Magnet Angle | &deg | %i 
-|Motor Angle | \textdegree | %i
-|Top Magnet Angle | \textdegree | %i
+|Lower Magnet Angle | ° | %i 
+|Motor Angle | ° | %i
+|Top Magnet Angle | ° | %i
 |Motor Current | A | %05.2f
 |Motor Torque | mNm | %05.2f
-|Motor Temperature | \textdegree~C | %5.2f
+|Motor Temperature | °C | %5.2f
 		Battery Voltage & V (or percentage) & \%4.2f \\ \hline
 		Accelerometer-X (Primary) & g & \%5.4f \\ \hline
 		Accelerometer-Y (Primary) & g & \%5.4f \\ \hline
 		Accelerometer-Z (Primary) & g & \%5.4f \\ \hline
-		Gyroscope-X (Primary) & \textdegree/s & \%5.4f \\ \hline
-		Gyroscope-Y (Primary) & \textdegree/s & \%5.4f \\ \hline
-		Gyroscope-Z (Primary) & \textdegree/s & \%5.4f \\ \hline
+		Gyroscope-X (Primary) & °/s & \%5.4f \\ \hline
+		Gyroscope-Y (Primary) & °/s & \%5.4f \\ \hline
+		Gyroscope-Z (Primary) & °/s & \%5.4f \\ \hline
 		Accelerometer-X (Secondary) & g & \%5.4f \\ \hline
 		Accelerometer-Y (Secondary) & g & \%5.4f \\ \hline
 		Accelerometer-Z (Secondary) & g & \%5.4f \\ \hline
-		Gyroscope-X (Secondary) & \textdegree/s & \%5.4f \\ \hline
-		Gyroscope-Y (Secondary) & \textdegree/s & \%5.4f \\ \hline
-		Gyroscope-Z (Secondary) & \textdegree/s & \%5.4f \\ \hline
+		Gyroscope-X (Secondary) & °/s & \%5.4f \\ \hline
+		Gyroscope-Y (Secondary) & °/s & \%5.4f \\ \hline
+		Gyroscope-Z (Secondary) & °/s & \%5.4f \\ \hline
 	\end{tabular}
 	\caption{Sensor Data for String Format}
 	\label{tab:string_sensor} 
@@ -53,25 +53,25 @@ Information about how the data is sent out in the data stream format can be seen
 	\begin{tabular}{|l|l|l|l|}
 		\hline
 		\textbf{\large{Sensor Data}} & \textbf{\large{Units}} & \textbf{\large{Data Type}} & \textbf{\large{\# of Bytes}} \\ \hline
-		Lower Magnet Angle & \textdegree & int & 2 \\ \hline
-		Motor Angle & \textdegree & int & 2 \\ \hline
-		Top Magnet Angle & \textdegree & int & 2 \\ \hline
+		Lower Magnet Angle & ° & int & 2 \\ \hline
+		Motor Angle & ° & int & 2 \\ \hline
+		Top Magnet Angle & ° & int & 2 \\ \hline
 		Motor Current & A & float & 4 \\ \hline
 		Motor Torque & mNm & float & 4 \\ \hline
-		Motor Temperature & \textdegree~C & float & 4 \\ \hline
+		Motor Temperature & °C & float & 4 \\ \hline
 		Battery Voltage & V (or percentage) & float & 4  \\ \hline
 		Accelerometer-X (Primary) & g & float & 4 \\ \hline
 		Accelerometer-Y (Primary) & g & float & 4 \\ \hline
 		Accelerometer-Z (Primary) & g & float & 4 \\ \hline
-		Gyroscope-X (Primary) & \textdegree/s & float & 4 \\ \hline
-		Gyroscope-Y (Primary) & \textdegree/s & float & 4 \\ \hline
-		Gyroscope-Z (Primary) & \textdegree/s & float & 4 \\ \hline
+		Gyroscope-X (Primary) & °/s & float & 4 \\ \hline
+		Gyroscope-Y (Primary) & °/s & float & 4 \\ \hline
+		Gyroscope-Z (Primary) & °/s & float & 4 \\ \hline
 		Accelerometer-X (Secondary) & g & float & 4 \\ \hline
 		Accelerometer-Y (Secondary) & g & float & 4 \\ \hline
 		Accelerometer-Z (Secondary) & g & float & 4 \\ \hline
-		Gyroscope-X (Secondary) & \textdegree/s & float & 4 \\ \hline
-		Gyroscope-Y (Secondary) & \textdegree/s & float & 4 \\ \hline
-		Gyroscope-Z (Secondary) & \textdegree/s & float & 4 \\ \hline
+		Gyroscope-X (Secondary) & °/s & float & 4 \\ \hline
+		Gyroscope-Y (Secondary) & °/s & float & 4 \\ \hline
+		Gyroscope-Z (Secondary) & °/s & float & 4 \\ \hline
 		\textbf{Total} & & & \textbf{70} \\ \hline
 	\end{tabular}
 	\caption{Sensor Data for Data Stream}
