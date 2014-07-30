@@ -15,7 +15,7 @@ Information about the data sent can be found in Table \ref{tab:string_sensor}, w
 
 Sensor Data | Units | Data Type 
 ---|---|---|---
-|Lower Magnet Angle | \textdegree | \%i 
+|Lower Magnet Angle | &deg | %i 
 Motor Angle & \textdegree & \%i \\ \hline
 		Top Magnet Angle & \textdegree & \%i \\ \hline
 		Motor Current & A & \%05.2f \\ \hline
