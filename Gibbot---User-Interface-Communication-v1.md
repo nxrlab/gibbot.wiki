@@ -1,3 +1,5 @@
+Date:  July 30, 2016  
+
 ## Communication Method
 To communication between the robot and a PC, XBee wireless communication is being used.  One XBee is connected to the PC being used for the user interface, while the second XBee is attached to the primary control board inside the robot.  Currently, the baud rate being used for this communication is 115,200 bps; however, it should be noted that this speed for the XBee is really 111,111 bps.
 
