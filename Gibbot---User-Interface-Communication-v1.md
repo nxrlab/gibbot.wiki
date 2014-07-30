@@ -13,13 +13,10 @@ After converting all the data to their real-world values, the data was then made
 
 Information about the data sent can be found in Table \ref{tab:string_sensor}, where the first entry corresponds to the first data value sent out.
 
-\begin{table}[h]
-	\centering
-	\begin{tabular}{|l|l|l|}
-		\hline
-		**Sensor Data** & \textbf{\large{Units}} & \textbf{\large{Data Type}} \\ 		\hline
-		Lower Magnet Angle & \textdegree & \%i \\ \hline
-		Motor Angle & \textdegree & \%i \\ \hline
+Sensor Data | Units | Data Type 
+---|---|---|---
+|Lower Magnet Angle | \textdegree | \%i 
+Motor Angle & \textdegree & \%i \\ \hline
 		Top Magnet Angle & \textdegree & \%i \\ \hline
 		Motor Current & A & \%05.2f \\ \hline
 		Motor Torque & mNm & \%05.2f \\ \hline
