@@ -21,23 +21,19 @@ Sensor Data | Units | Data Type
 |Motor Current | A | %05.2f
 |Motor Torque | mNm | %05.2f
 |Motor Temperature | °C | %5.2f
-		Battery Voltage & V (or percentage) & \%4.2f \\ \hline
-		Accelerometer-X (Primary) & g & \%5.4f \\ \hline
-		Accelerometer-Y (Primary) & g & \%5.4f \\ \hline
-		Accelerometer-Z (Primary) & g & \%5.4f \\ \hline
-		Gyroscope-X (Primary) & °/s & \%5.4f \\ \hline
-		Gyroscope-Y (Primary) & °/s & \%5.4f \\ \hline
-		Gyroscope-Z (Primary) & °/s & \%5.4f \\ \hline
-		Accelerometer-X (Secondary) & g & \%5.4f \\ \hline
-		Accelerometer-Y (Secondary) & g & \%5.4f \\ \hline
-		Accelerometer-Z (Secondary) & g & \%5.4f \\ \hline
-		Gyroscope-X (Secondary) & °/s & \%5.4f \\ \hline
-		Gyroscope-Y (Secondary) & °/s & \%5.4f \\ \hline
-		Gyroscope-Z (Secondary) & °/s & \%5.4f \\ \hline
-	\end{tabular}
-	\caption{Sensor Data for String Format}
-	\label{tab:string_sensor} 
-\end{table}
+|Battery Voltage | V (or percentage) | %4.2f 
+|Accelerometer-X (Primary) | g | %5.4f
+|Accelerometer-Y (Primary) | g | %5.4f
+|Accelerometer-Z (Primary) | g | %5.4f
+|Gyroscope-X (Primary) | °/s | %5.4f
+|Gyroscope-Y (Primary) | °/s | %5.4f
+|Gyroscope-Z (Primary) | °/s | %5.4f
+|Accelerometer-X (Secondary) | g | %5.4f
+|Accelerometer-Y (Secondary) | g | %5.4f 
+|Accelerometer-Z (Secondary) | g | %5.4f
+|Gyroscope-X (Secondary) | °/s | %5.4f
+|Gyroscope-Y (Secondary) | °/s | %5.4f
+|Gyroscope-Z (Secondary) | °/s | \%5.4f
 
 Although this method works and has its benefits, there are some problems with sending all the data out in a string.  The main issue has to deal with the speed of sending.  Once the dsPIC receives the command to start the data transfer until completion was timed at about 60 ms.  This corresponds to roughly 16Hz if it was constantly streaming out data.  This is much slower than the 30Hz update rate desired for the user interface GUI.
 
