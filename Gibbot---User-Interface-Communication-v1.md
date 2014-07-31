@@ -68,3 +68,10 @@ Sensor Data | Units | Data Type | # of Bytes
 |**Total**|||**70**
 
 Although the data received is no longer human-readable, there is a huge improvement as to the data transfer speed.  The total time from when the start transfer command was received until completion was only 10 ms as compared to 60 ms when the string format was utilized.  This would allow for 100Hz if constantly streaming, thus meeting the 30Hz goal and allowing additional time for sending the command over.
+
+## Future Considerations
+When the robot detects that the battery voltage has dropped below the set threshold, the robot should send out some notification to the PC.  Once this occurs, the touchscreen window could change from the steel sheet - banana control panel to a "sleep" screen.  This could entail an animation of the gibbot sleeping in a small part of the screen and information about the gibbot (history, internal components, etc.) on a larger part of the screen.  This would allow for greater user interaction and better keep their interest during the periods of charging before user control can once again begin.  Additionally, since there is no real data being sent out, the PC does not need to be collecting data at 30Hz at this time.  Either that rate can be slowed or the PC can wait until the robot is charged-up.
+
+Once the robot is fully charged, another command should be sent from the robot to the PC to change back to the user control screen and to resume collecting data at 30Hz.
+
+The commands the robot would send to initiate these state changes have not yet been determined.
