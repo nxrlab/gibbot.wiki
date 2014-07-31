@@ -33,7 +33,7 @@ Sensor Data | Units | Data Type
 |Accelerometer-Z (Secondary) | g | %5.4f
 |Gyroscope-X (Secondary) | °/s | %5.4f
 |Gyroscope-Y (Secondary) | °/s | %5.4f
-|Gyroscope-Z (Secondary) | °/s | \%5.4f
+|Gyroscope-Z (Secondary) | °/s | %5.4f
 
 Although this method works and has its benefits, there are some problems with sending all the data out in a string.  The main issue has to deal with the speed of sending.  Once the dsPIC receives the command to start the data transfer until completion was timed at about 60 ms.  This corresponds to roughly 16Hz if it was constantly streaming out data.  This is much slower than the 30Hz update rate desired for the user interface GUI.
 
