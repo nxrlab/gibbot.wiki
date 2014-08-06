@@ -1,0 +1,9 @@
+## Board Changes
+* Possible add ferrite beads for motor
+* 30 degree angle for motor plug instead of 45 degree angle to allow for better fit without bending the wires as much
+* Battery charger/manager board should have mounting holes that match those on the control board to allow for stacking
+
+## Frame Changes
+* Switch to 10.5 in frame from current 9.4 in frame to allow room for motor wires.  Currently they have to be bent severely to get the motor into the frame which is not good for them.
+* proper hole positions on frame for PCB mounting screws
+* Add holes on cover plate for LEDs (or just have robot send notifications to computer)
