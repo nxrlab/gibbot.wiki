@@ -69,6 +69,18 @@ Sensor Data | Units | Data Type | # of Bytes
 
 Although the data received is no longer human-readable, there is a huge improvement as to the data transfer speed.  The total time from when the start transfer command was received until completion was only 10 ms as compared to 60 ms when the string format was utilized.  This would allow for 100Hz if constantly streaming, thus meeting the 30Hz goal and allowing additional time for sending the command over.
 
+## Data Being Sent
+Although a lot of data is being collected, not all of it is being used by the user interface GUI.  For that reason, there is another command besides 'q' and 'r' used for the methods above that return all the data.  For just the data needed for the GUI, the character 's' is sent to the robot.  The data returned is seen in the following table.
+
+Sensor Data | Units | Data Type | # of Bytes
+--- | --- | --- | ---
+|Motor Current | A | float | 4 
+|Motor Torque | mNm | float | 4 
+|Motor Temperature | °C | float | 4
+|Battery Voltage | V (or percentage) | float | 4
+|Gyroscope-Z (Primary) | °/s | float | 4
+|Gyroscope-Z (Secondary) | °/s | float | 4
+
 ## Future Considerations
 When the robot detects that the battery voltage has dropped below the set threshold, the robot should send out some notification to the PC.  Once this occurs, the touchscreen window could change from the steel sheet - banana control panel to a "sleep" screen.  This could entail an animation of the gibbot sleeping in a small part of the screen and information about the gibbot (history, internal components, etc.) on a larger part of the screen.  This would allow for greater user interaction and better keep their interest during the periods of charging before user control can once again begin.  Additionally, since there is no real data being sent out, the PC does not need to be collecting data at 30Hz at this time.  Either that rate can be slowed or the PC can wait until the robot is charged-up.
 
