@@ -80,6 +80,7 @@ Sensor Data | Units | Data Type | # of Bytes
 |Battery Voltage | V (or percentage) | float | 4
 |Gyroscope-Z (Primary) | °/s | float | 4
 |Gyroscope-Z (Secondary) | °/s | float | 4
+|**Total**|||**24**
 
 ## Future Considerations
 When the robot detects that the battery voltage has dropped below the set threshold, the robot should send out some notification to the PC.  Once this occurs, the touchscreen window could change from the steel sheet - banana control panel to a "sleep" screen.  This could entail an animation of the gibbot sleeping in a small part of the screen and information about the gibbot (history, internal components, etc.) on a larger part of the screen.  This would allow for greater user interaction and better keep their interest during the periods of charging before user control can once again begin.  Additionally, since there is no real data being sent out, the PC does not need to be collecting data at 30Hz at this time.  Either that rate can be slowed or the PC can wait until the robot is charged-up.
