@@ -70,7 +70,7 @@ Sensor Data | Units | Data Type | # of Bytes
 Although the data received is no longer human-readable, there is a huge improvement as to the data transfer speed.  The total time from when the start transfer command was received until completion was only 10 ms as compared to 60 ms when the string format was utilized.  This would allow for 100Hz if constantly streaming, thus meeting the 30Hz goal and allowing additional time for sending the command over.
 
 ## Data Being Sent
-Although a lot of data is being collected, not all of it is being used by the user interface GUI.  For that reason, there is another command besides 'q' and 'r' used for the methods above that return all the data.  For just the data needed for the GUI, the character 's' is sent to the robot.  The data returned is seen in the following table.
+Although a lot of data is being collected, not all of it is being used by the user interface GUI.  For that reason, there is another command besides 'q' and 'r' used for the methods above that return all the data.  For just the data needed by the GUI, the character 's' is sent to the robot.  The data returned is seen in the following table.
 
 Sensor Data | Units | Data Type | # of Bytes
 --- | --- | --- | ---
