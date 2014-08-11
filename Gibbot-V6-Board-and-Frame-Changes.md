@@ -5,5 +5,7 @@
 
 ## Frame Changes
 * Switch to 10.5 in frame from current 9.4 in frame to allow room for motor wires.  Currently they have to be bent severely to get the motor into the frame which is not good for them.
+** This will require that the channel for the wires have a flatter slope and be longer.
+** Alternatively, it may be possible to keep the 9.4 in frame and just cut out a channel in support to allow motor wires through.  This will cut the support in half though and make it less useful.
 * proper hole positions on frame for PCB mounting screws
 * Add holes on cover plate for LEDs (or just have robot send notifications to computer)
