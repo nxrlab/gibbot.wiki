@@ -4,7 +4,7 @@
 * Battery charger/manager board should have mounting holes that match those on the control board to allow for stacking
 
 ## Frame Changes
-* Switch to 10.5 in frame from current 9.4 in frame to allow room for motor wires.  Currently they have to be bent severely to get the motor into the frame which is not good for them.
+* Switch to 10.5 in frame from current 9.4 in frame to allow room for motor wires.  Currently they have to be bent severely to get the motor into the frame which is not good for them.  Additionally, the extra space will make it easier to fit the wires that go to the secondary board through the channel as the motor wires will not be blocking it as much.
    * This will require that the channel for the wires have a flatter slope and be longer.
    * Alternatively, it may be possible to keep the 9.4 in frame and just cut out a channel in support to allow motor wires through.  This will cut the support in half though and make it less useful.
 * proper hole positions on frame for PCB mounting screws
