@@ -20,7 +20,7 @@ Sensor Data | Units | Data Type
 |Top Magnet Angle | ° | %i
 |Motor Current | A | %05.2f
 |Motor Torque | mNm | %05.2f
-|Motor Temperature | °C | %5.2f
+|Motor Temperature | °F | %5.2f
 |Battery Voltage | V (or percentage) | %4.2f 
 |Accelerometer-X (Primary) | g | %5.4f
 |Accelerometer-Y (Primary) | g | %5.4f
@@ -51,7 +51,7 @@ Sensor Data | Units | Data Type | # of Bytes
 |Top Magnet Angle | ° | int | 2
 |Motor Current | A | float | 4 
 |Motor Torque | mNm | float | 4 
-|Motor Temperature | °C | float | 4
+|Motor Temperature | °F | float | 4
 |Battery Voltage | V (or percentage) | float | 4 
 |Accelerometer-X (Primary) | g | float | 4 
 |Accelerometer-Y (Primary) | g | float | 4
@@ -76,7 +76,7 @@ Sensor Data | Units | Data Type | # of Bytes
 --- | --- | --- | ---
 |Motor Current | A | float | 4 
 |Motor Torque | mNm | float | 4 
-|Motor Temperature | °C | float | 4
+|Motor Temperature | °F | float | 4
 |Battery Voltage | V (or percentage) | float | 4
 |Gyroscope-Z (Primary) | °/s | float | 4
 |Gyroscope-Z (Secondary) | °/s | float | 4
