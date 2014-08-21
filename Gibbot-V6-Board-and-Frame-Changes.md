@@ -9,4 +9,4 @@
    * Alternatively, it may be possible to keep the 9.4 in frame and just cut out a channel in support to allow motor wires through.  This will cut the support in half though and make it less useful.
 * proper hole positions on frame for PCB mounting screws
 * Add holes on cover plate for LEDs (or just have robot send notifications to computer)
-* Add space for rocker switch on side of frame (if desired) for turning the robot on/off.
+* Add space for (rocker/pushbutton) switch on side of frame (if desired) for turning the robot on/off.
