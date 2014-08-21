@@ -12,7 +12,7 @@ The second option (if no one in house can be found or time presents an issue) is
 Research was done on local companies that may be able to fabricate the frame.  Larger companies, as well as companies that specialize more so in smaller production runs and prototypes, were selected to provide a larger selection to choose from.  Additionally, some companies may not be apt to do a one-off project such as this, so a large selection may be necessary.  If this option is chosen, the best option would be to request a quote from the companies deemed the best options to see if they would be interested and to compare prices.  A list of some possible companies can be found below (in no particular order).
 
 ##### Possible Companies for Frame Fabrication
-* Chicago Metal Fabricators
+* [Chicago Metal Fabricators] (http://www.chicagometal.com/index.html)
 * GPI Prototyping & Manufacturing Services
 * Technox Machine & Manufacturing Inc.
 * D&J Metalcraft
