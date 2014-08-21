@@ -13,19 +13,19 @@ Research was done on local companies that may be able to fabricate the frame.  L
 
 ##### Possible Companies for Frame Fabrication
 * [Chicago Metal Fabricators] (http://www.chicagometal.com/index.html)
-* GPI Prototyping & Manufacturing Services
-* Technox Machine & Manufacturing Inc.
-* D&J Metalcraft
-* Ace Metal Crafts
-* Groth Manufacturing
-* Mister, Inc.
-* Panek Precision
-* Chicago CNC Machining Co.
-* Centerline Models
-* Paradigm Development Group
-* Scimitar Prototyping & Molding
-* Advanced Prototype Molding
-* Pro-Tech Metal Specialties Inc.
+* [GPI Prototyping & Manufacturing Services] (http://gpiprototype.com/)
+* [Technox Machine & Manufacturing Inc.] (http://www.technoxmachine.com/index.html)
+* [D&J Metalcraft] (http://www.djmetalcraft.com/)
+* [Ace Metal Crafts] (http://www.acemetal.com/)
+* [Groth Manufacturing] (http://www.grothmfg.com/)
+* [Mister, Inc.] (http://www.misterinc.com/)
+* [Panek Precision] (http://www.panekprecision.com/)
+* [Chicago CNC Machining Co.] (http://www.chicagocncmachining.com/)
+* [Centerline Models] (http://centerlinemodels.com/)
+* [Paradigm Development Group] (http://www.pardev.com/)
+* [Scimitar Prototyping & Molding] (http://www.sci-proto.com/default.aspx)
+* [Advanced Prototype Molding] (http://www.advancedprototype.com/index.html)
+* [Pro-Tech Metal Specialties Inc.] (http://www.ptechmetal.com/index.html)
 
 ### Out of House Design and Fabrication
 The final (and least desirable option) would be to have a company redesign the frame and then fabricate it.  This is essentially a last course of action, and would only be considered if the current frame design has to be completely scrapped for some reason.  If this happens, the circuit board, motor, magnet, etc. dimensions will be given to a company, that will then design a new frame that meets specifications.  Not only will this option be the most expensive, but it may also be the most time-consuming.  For this reason it is the last option.  If this course of action does get selected, more research must be done for finding a company that can provide the services needed.
