@@ -49,3 +49,7 @@ The power supply is only intended to supply up to 8A. According to [the motor da
 **Solution**
 
 The board will eventually powered by a stack of LiFePO4 rechargeable batteries. According to [the battery datasheet](http://www.all-battery.com/datasheet/30072-0_datasheet.pdf) the batteries have a maximum discharge rate of 25A, which is much closer to the 43.8A required by the motor. It is possible that this problem will not be an issue with the battery powered version of the board. 
+
+
+### Update
+The power spikes are still an issue despite electrically isolating the 5 V and 24 V planes.  This time the isolating DC/DC converter from 24 V to 5 V is being burnt out.  It could be that the motor is trying to draw power from the converter since it does store current in the transformer.  We plan on implementing a [reverse polarity protection circuit](http://provideyourown.com/2012/reverse-polarity-protection-circuits/).
