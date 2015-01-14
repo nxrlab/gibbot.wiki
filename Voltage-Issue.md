@@ -52,4 +52,4 @@ The board will eventually powered by a stack of LiFePO4 rechargeable batteries. 
 
 
 ### Update
-The power spikes are still an issue despite electrically isolating the 5 V and 24 V planes.  This time the isolating DC/DC converter from 24 V to 5 V is being burnt out.  It could be that the motor is trying to draw power from the converter since it does store current in the transformer.  We plan on implementing a [reverse polarity protection circuit](http://provideyourown.com/2012/reverse-polarity-protection-circuits/).
+The power spikes are still an issue despite electrically isolating the 5 V and 24 V planes and eliminating the 48 V plane.  This time the isolating DC/DC converter from 24 V to 5 V is being burnt out.  It could be that the motor is trying to draw power from the converter since it does store current in the transformer.  We plan on implementing a [reverse polarity protection circuit](http://provideyourown.com/2012/reverse-polarity-protection-circuits/).
