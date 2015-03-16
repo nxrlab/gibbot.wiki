@@ -56,8 +56,8 @@ Pinouts are for V8 boards.  Not all pins will be used for others.
 |22|LOW_MAGB|Magnet encoder channel B|
 |23|LOW_MAGA|Magnet encoder channel A|
 |30|LOW_MAG|Lower magnet control|
-|31|RX2|UART2 receive (to primary board and/or XBee)|
-|32|TX2|UART2 transmit|
+|31|RX1|UART1 receive (to XBee)|
+|32|TX1|UART1 transmit|
 |33|MOTB|Motor encoder channel B|
 |34|MOTA|Motor encoder channel A|
 |35|IMU_INT2|IMU interrupt|
@@ -68,6 +68,8 @@ Pinouts are for V8 boards.  Not all pins will be used for others.
 |44|LED2|LED2 control|
 |45|LED3|LED3 control|
 |46|LED4|LED4 control|
-|49|RTS|UART2 ready-to-send (to XBee)|
-|50|CTS|UART2 clear-to-send (to XBee)|
+|49|TX2|UART2 transmit (to primary board)|
+|50|RX2|UART2 receive|
+|54|RTS|UART1 ready-to-send|
+|55|CTS|UART1 clear-to-send|
 |62|Magnet Engagement|ADC input to verify magnet engagement has occurred|
